@@ -1,4 +1,4 @@
-# Virtual environments & caches
+# Python virtual environments & caches
 .venv/
 .venv_*/
 venv/
@@ -13,10 +13,9 @@ __pycache__/
 dist/
 build/
 
-# Datasets, downloaded models, external tools, and binary checkpoints
+# Datasets, model weights, and binary checkpoints
 data/
 models/
-tools/
 fieldmind/checkpoints/
 *.pt
 *.pth
@@ -26,18 +25,10 @@ fieldmind/checkpoints/
 *.onnx
 *.gguf
 
-# Unrelated early prototype directories
-SEED/
-living-seed/
-
-# Local tooling, secrets, OS artifacts, and temporary sandboxes
+# Secrets, OS artifacts, and temporary sandboxes
 .env
 .env.*
-.ai-memory/
-.workbuddy-ai/
 .DS_Store
-rom/llm_config.json
-sandbox/
 fm_*/
 
 # LaTeX build artifacts

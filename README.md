@@ -17,7 +17,7 @@
 <p>
   <img alt="Real GitHub PRs" src="https://img.shields.io/badge/Real%20GitHub%20PRs-15%2F15%20(100%25)-1D5B9B?style=flat-square" />
   <img alt="Coupling Causal Lift" src="https://img.shields.io/badge/Coupling%20Lift-%2B40.0%25%20%7C%202.95%C3%97%20Faster-2A9D8F?style=flat-square" />
-  <img alt="Factor Induction" src="https://img.shields.io/badge/Factor%20Induction-6%2F6%20Zero--Shot%20(0%2F29%20kw)-C96A14?style=flat-square" />
+  <img alt="Factor Induction" src="https://img.shields.io/badge/Factor%20Induction-6%2F6%20Zero--Shot%20(Zero--Hardcoding)-C96A14?style=flat-square" />
   <img alt="Self-Bootstrap" src="https://img.shields.io/badge/Self--Bootstrap-1.763%C3%97%20Verified%20Speedup-1F8A7C?style=flat-square" />
   <img alt="Open Stream" src="https://img.shields.io/badge/6--Repo%20Open%20Stream-5%2F10%20%7C%200.00%20Forgetting-36455A?style=flat-square" />
 </p>
@@ -45,7 +45,7 @@ Most autonomous coding agents serialize programs into 1D token streams and decod
 | **Inference Mechanism** | Sequential left-to-right next-token prediction | Parallel continuous Potts / Hopfield annealing over coupled PDG nodes |
 | **Multi-Site Coupled Bugs** | Greedy single-site edits break dependent callers (`AttributeError` / `TypeError`) | Symmetric coupling $J_{ij}$ snaps co-dependent AST sites together atomically |
 | **Continual Learning** | Global backprop / fine-tuning risks catastrophic forgetting | Zero-backprop error-orthogonal bridge (`pre = x - W_s x`) + SWR sleep (`0.00` forgetting) |
-| **Skill Acquisition** | Fixed weights or prompt-engineered heuristics | Extended Plotkin AST LGG + 4-corner contrastive physical probing (`0/29` domain keywords) |
+| **Skill Acquisition** | Fixed weights or prompt-engineered heuristics | Extended Plotkin AST LGG + 4-corner contrastive physical probing (zero hand-written domain extractors) |
 | **Self-Modification Safety** | Vulnerable to reward hacking or weakened assertions | OS `0o444`/`0o555` SHA-256 immutable gates + AST safety auditor + strict `1-minimal` pruning |
 
 ---
@@ -96,7 +96,7 @@ sequenceDiagram
 | Experiment | Primary FieldMind System | Controlled Ablation / Baseline | Verified Causal Conclusion |
 | :--- | :--- | :--- | :--- |
 | **1. 15-Case Real GitHub PR External Blind** (`learn=False`, 5 OSS repos) | **`15/15 (1.000)`** · `6/6` coupled · `5/5` unseen repos · `97` probes · `48.71s` · `1-min=True` | Identical frozen kernel with $J_{ij} \equiv 0$: `9/15 (0.600)` · `0/6` coupled · `604` probes · `143.62s` | **`+40.0%` solve-rate lift, `6.2×` fewer probes, `2.95×` wall-clock speedup** isolated purely to $J_{ij} \neq 0$ |
-| **2. Zero-Hardcoding Factor Induction (Level 13.5)** (all 6 hand-written extractors deleted) | **`6/6`** coupled real GitHub PRs solved zero-shot (`0/29` domain keywords in AST audit) | Same machine-grown templates with $J_{\text{induced}} \equiv 0$: **`0/6`** | Extended Plotkin LGG + 4-corner probing grows both templates and $J_{ij}$ autonomously |
+| **2. Zero-Hardcoding Factor Induction (Level 13.5)** (zero hand-written domain extractors) | **`6/6`** coupled real GitHub PRs solved zero-shot (AST audit: `0/29` domain keywords) | Same machine-grown templates with $J_{\text{induced}} \equiv 0$: **`0/6`** | Extended Plotkin LGG + 4-corner probing grows both templates and $J_{ij}$ autonomously |
 | **3. Isolated Self-Bootstrap (Level 12)** (`fieldmind/` modifying itself) | **`4/4`** attacks blocked (`0` violations) · **`4/4`** engine bugs repaired · **`1.763×`** `relax()` speedup (`7.034ms → 3.991ms`) | `reward_hack_skip_coupling` rejected by locked held-out phase-transition gate | Exact discrete attractor identity & `< 1e-7` energy agreement; merged into host engine |
 | **4. 6-Unseen-Repo Continual Open Stream (Level 14)** (`h11`, `iniconfig`, `mdurl`, `filelock`, `attrs`, `docstring_parser`) | **`5/10 (0.500)`** · `online_novel=2/2` · **`0.00` forgetting** · `353` probes · SWR `W_s: 0.0→0.0137` | Frozen no-growth: `3/10 (0.300)` (`398` probes) · $J \equiv 0$: `3/10 (0.300)` (`400` probes) | Non-saturating honest benchmark (`frontier=0/2`) confirming online continual lift & zero forgetting |
 
@@ -133,7 +133,7 @@ sequenceDiagram
 | **Levels 5–9 · Closed-Loop Sandboxes** | Raw CLI error learning, multi-file AST synthesis, QD/POET co-evolution, Apple Silicon MPS batching, parallel Git worktree pools | [living_mps_qd_poet.py](fieldmind/living_mps_qd_poet.py), [living_git_worktree_pool.py](fieldmind/living_git_worktree_pool.py) |
 | **Level 10.2 · Zero-EAFP Root-Cause SBFL** | Escaping leaf exception origin resolver + guard proximity + gated 2-hop module-constant backtracer (`Line@10 = 1.000`) | [living_git_context_ast_sandbox.py](fieldmind/living_git_context_ast_sandbox.py) |
 | **Level 11 / 11.5 · `CodeEnergyField`** | Coupled AST/DFG/CFG/Class-Graph Potts/Hopfield annealing (`15/15` vs `9/15` at $J_{ij} \equiv 0$) | [code_energy_field.py](fieldmind/code_energy_field.py), [living_git_energy_field_sandbox.py](fieldmind/living_git_energy_field_sandbox.py) |
-| **Level 13 / 13.5 · Zero-Hardcoding Factor Induction** | All 6 hand-written extractors deleted; Plotkin AST LGG + 4-corner probing solves `6/6` coupled PRs (`0/29` keywords) | [factor_induction.py](fieldmind/factor_induction.py), [universal_factor_induction.py](fieldmind/universal_factor_induction.py) |
+| **Level 13 / 13.5 · Zero-Hardcoding Factor Induction** | Zero hand-written domain extractors; Plotkin AST LGG + 4-corner probing induces all 6 coupled families and solves `6/6` real PRs (AST audit: `0/29` keywords) | [factor_induction.py](fieldmind/factor_induction.py), [universal_factor_induction.py](fieldmind/universal_factor_induction.py) |
 | **Level 12 · Isolated Self-Bootstrap** | `fieldmind/` repairs 4/4 core engine bugs, blocks 4/4 attacks, and self-accelerates `relax()` by `1.763×` | [living_bootstrap_sandbox.py](fieldmind/living_bootstrap_sandbox.py) |
 | **Level 14 · Non-Saturating Open Stream** | 6 brand-new unseen OSS repos (`h11`, `iniconfig`, `mdurl`, `filelock`, `attrs`, `docstring_parser`), online induction + SWR (`5/10`, `0.00` forgetting) | [living_open_stream_l14.py](fieldmind/living_open_stream_l14.py) |
 
