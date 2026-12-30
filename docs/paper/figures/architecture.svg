@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="680" viewBox="0 0 1280 680">
+<defs>
+  <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#36455A"/>
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1F8A7C"/>
+  </marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#C96A14"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#B8332A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#1D5B9B"/>
+  </marker>
+  <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.06"/>
+  </filter>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+</style>
+<rect x="2" y="2" width="1276" height="676" rx="16" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.5"/>
+<rect x="2" y="2" width="1276" height="74" rx="16" fill="#F8FAFD"/>
+<rect x="2" y="56" width="1276" height="20" fill="#F8FAFD"/>
+<line x1="2" y1="76" x2="1278" y2="76" stroke="#DCE3EC" stroke-width="1.2"/>
+<text x="32" y="37" font-size="20" font-weight="800" fill="#182230">FieldMind System Architecture</text>
+<text x="32" y="59" font-size="12.5" font-weight="500" fill="#526071">Non-Ordered Coupled Energy-Field Relaxation over Program Dependence Graphs · Zero LLM · Zero Backprop · Immutable OS Meta-Gates</text>
+<rect x="900" y="23" width="152" height="30" rx="15" fill="#EFF5FC" stroke="#9DC0E6" stroke-width="1.2"/>
+<text x="976.0" y="42.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1D5B9B">15/15 Real GitHub PRs</text>
+<rect x="1062" y="23" width="186" height="30" rx="15" fill="#EDF8F6" stroke="#8FD3C8" stroke-width="1.2"/>
+<text x="1155.0" y="42.5" text-anchor="middle" font-size="12" font-weight="700" fill="#1F8A7C">1.763× Self-Bootstrapped</text>
+<rect x="28" y="96" width="276" height="438" rx="12" fill="#EDF8F6" stroke="#8FD3C8" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="28" y="96" width="276" height="30" rx="12" fill="#1F8A7C"/>
+<rect x="28" y="114" width="276" height="12" fill="#1F8A7C"/>
+<text x="42" y="116" font-size="12.5" font-weight="700" fill="#FFFFFF">Layer 0 · Living Physics Cortex</text>
+<rect x="42" y="140" width="248" height="108" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="42" y="140" width="4.5" height="108" rx="2" fill="#1F8A7C"/>
+<text x="56" y="161" font-size="12.5" font-weight="700" fill="#182230">LivingField Attractor Core</text>
+<text x="56" y="179" font-size="11" fill="#526071">Fast (f) / Slow (s) / Tag (c) synapses</text>
+<text x="56" y="195" font-size="11" fill="#526071">Quartic Hill gate with adaptive c0(t)</text>
+<text x="56" y="211" font-size="10" class="mono" fill="#1F8A7C">phi(c) = c^4 / (c^4 + c_0(t)^4)</text>
+<text x="56" y="227" font-size="11" fill="#526071">Role neuromodulation &amp; fatigue</text>
+<rect x="42" y="266" width="248" height="108" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="42" y="266" width="4.5" height="108" rx="2" fill="#1F8A7C"/>
+<text x="56" y="287" font-size="12.5" font-weight="700" fill="#182230">Error-Orthogonal PlasticBridge</text>
+<text x="56" y="305" font-size="11" fill="#526071">Zero-backprop local plasticity rule</text>
+<text x="56" y="321" font-size="10" class="mono" fill="#1F8A7C">pre = x - W_s x  (W_s v_old = v_old)</text>
+<text x="56" y="337" font-size="11" fill="#526071">Orthogonal updates protect old attractors</text>
+<text x="56" y="353" font-size="11" fill="#526071">Zero replay buffer required</text>
+<rect x="42" y="392" width="248" height="126" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="42" y="392" width="4.5" height="126" rx="2" fill="#1F8A7C"/>
+<text x="56" y="413" font-size="12.5" font-weight="700" fill="#182230">Offline SWR Sleep</text>
+<text x="56" y="431" font-size="11" fill="#526071">Zero-input Sharp-Wave Ripple replay</text>
+<text x="56" y="447" font-size="11" fill="#526071">Mass-conserving F -&gt; S consolidation</text>
+<text x="56" y="463" font-size="10" class="mono" fill="#1F8A7C">W_s: 0-&gt;0.014 | br_s: 1.46-&gt;2.17</text>
+<text x="56" y="479" font-size="11" fill="#526071">Level 14 continual forgetting = 0.00</text>
+<rect x="195.8" y="399" width="84.2" height="20" rx="10" fill="#EDF8F6" stroke="#1F8A7C" stroke-width="0.9"/>
+<text x="237.9" y="412.5" text-anchor="middle" font-size="10" font-weight="700" fill="#1F8A7C">0.00 Forget</text>
+<rect x="344" y="96" width="560" height="108" rx="12" fill="#F3F6FA" stroke="#B8C5D6" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="344" y="96" width="560" height="30" rx="12" fill="#36455A"/>
+<rect x="344" y="114" width="560" height="12" fill="#36455A"/>
+<text x="358" y="116" font-size="12.5" font-weight="700" fill="#FFFFFF">Layer 1 · Zero-EAFP Root-Cause Localization (SBFL)</text>
+<rect x="731.2" y="101" width="164.8" height="20" rx="10" fill="rgba(255,255,255,0.20)" stroke="rgba(255,255,255,0.55)" stroke-width="0.9"/>
+<text x="813.6" y="114.5" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">File@3=1.0 · Line@10=1.0</text>
+<rect x="358" y="136" width="532" height="56" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="358" y="136" width="4.5" height="56" rx="2" fill="#36455A"/>
+<text x="372" y="157" font-size="12.5" font-weight="700" fill="#182230">Escaping Leaf Exception Origin + Guard Proximity + 2-Hop Const Backtracer</text>
+<text x="372" y="175" font-size="11" fill="#526071">Traces ExceptionGroup / __cause__ without EAFP poisoning · Pure-stdlib isolated runner</text>
+<rect x="344" y="224" width="266" height="152" rx="12" fill="#FDF5EC" stroke="#ECC092" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="344" y="224" width="266" height="30" rx="12" fill="#C96A14"/>
+<rect x="344" y="242" width="266" height="12" fill="#C96A14"/>
+<text x="358" y="244" font-size="12.5" font-weight="700" fill="#FFFFFF">Layer 3 · Factor LGG</text>
+<rect x="524" y="229" width="78" height="20" rx="10" fill="rgba(255,255,255,0.20)" stroke="rgba(255,255,255,0.55)" stroke-width="0.9"/>
+<text x="563.0" y="242.5" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">0/29 kw</text>
+<rect x="356" y="264" width="242" height="100" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="356" y="264" width="4.5" height="100" rx="2" fill="#C96A14"/>
+<text x="370" y="285" font-size="12.5" font-weight="700" fill="#182230">Plotkin LGG + 4-Corner Probing</text>
+<text x="370" y="303" font-size="11" fill="#526071">AST anti-unification (?V, ?E, ?A)</text>
+<text x="370" y="319" font-size="11" fill="#526071">Probes (0,0),(1,0),(0,1),(1,1) crashes</text>
+<text x="370" y="335" font-size="10" class="mono" fill="#C96A14">J_10 = J_01 = -4.16, J_11 = +2.60</text>
+<text x="370" y="351" font-size="11" fill="#526071">6/6 real PRs zero-shot (J==0 -&gt; 0/6)</text>
+<rect x="638" y="224" width="266" height="152" rx="12" fill="#EFF5FC" stroke="#9DC0E6" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="638" y="224" width="266" height="30" rx="12" fill="#1D5B9B"/>
+<rect x="638" y="242" width="266" height="12" fill="#1D5B9B"/>
+<text x="652" y="244" font-size="12.5" font-weight="700" fill="#FFFFFF">Layer 2 · Program Dependence Graph</text>
+<rect x="650" y="264" width="242" height="100" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="650" y="264" width="4.5" height="100" rx="2" fill="#1D5B9B"/>
+<text x="664" y="285" font-size="12.5" font-weight="700" fill="#182230">Typed Multi-File Code Graph</text>
+<text x="664" y="303" font-size="11" fill="#526071">AST + Def-Use DFG + CFG + Class Graph</text>
+<text x="664" y="319" font-size="11" fill="#526071">Nodes V: hypothesis simplex a_i</text>
+<text x="664" y="335" font-size="11" fill="#526071">Edges E: symmetric coupling J_ij</text>
+<text x="664" y="351" font-size="11" fill="#526071">SPAN_CONFLICT byte-overlap barriers</text>
+<rect x="344" y="396" width="560" height="138" rx="12" fill="#EFF5FC" stroke="#9DC0E6" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="344" y="396" width="560" height="30" rx="12" fill="#1D5B9B"/>
+<rect x="344" y="414" width="560" height="12" fill="#1D5B9B"/>
+<text x="358" y="416" font-size="12.5" font-weight="700" fill="#FFFFFF">CodeEnergyField · Parallel Potts / Hopfield Annealing Solver</text>
+<rect x="358" y="436" width="532" height="32" rx="7" fill="#FFFFFF" stroke="#9DC0E6" stroke-width="1.2"/>
+<text x="624" y="456.5" text-anchor="middle" font-size="12" font-weight="700" class="mono" fill="#1D5B9B">E(a) = -h·a  -  1/2 a^T J a  +  lambda_par (1 - a_0)  +  E_conflict</text>
+<rect x="358" y="476" width="260" height="46" rx="7" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.1"/>
+<text x="370" y="495" font-size="11.5" font-weight="700" fill="#182230">Parallel Mean-Field Dynamics</text>
+<text x="370" y="512" font-size="10.5" class="mono" fill="#526071">a_i = softmax(beta(t) * u_i)</text>
+<rect x="630" y="476" width="260" height="46" rx="7" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.1"/>
+<text x="642" y="495" font-size="11.5" font-weight="700" fill="#182230">Bootstrapped Engine + Basin Escape</text>
+<text x="642" y="512" font-size="10.5" fill="#526071">Hoisted eff_base (1.763×) · Fatigue I_fat</text>
+<rect x="944" y="96" width="308" height="438" rx="12" fill="#FDF0EF" stroke="#E8A7A2" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="944" y="96" width="308" height="30" rx="12" fill="#B8332A"/>
+<rect x="944" y="114" width="308" height="12" fill="#B8332A"/>
+<text x="958" y="116" font-size="12.5" font-weight="700" fill="#FFFFFF">Layer 4 · Execution &amp; OS Meta-Gates</text>
+<rect x="958" y="140" width="280" height="82" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="958" y="140" width="4.5" height="82" rx="2" fill="#1D5B9B"/>
+<text x="972" y="161" font-size="12.5" font-weight="700" fill="#182230">Atomic Multi-Hunk Materializer</text>
+<text x="972" y="179" font-size="11" fill="#526071">Simultaneous AST byte-span patch</text>
+<text x="972" y="195" font-size="11" fill="#526071">ast.parse gate + L10 Context fallback</text>
+<rect x="958" y="236" width="280" height="82" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="958" y="236" width="4.5" height="82" rx="2" fill="#36455A"/>
+<text x="972" y="257" font-size="12.5" font-weight="700" fill="#182230">Strict 1-Minimal Pruner</text>
+<text x="972" y="275" font-size="11" fill="#526071">Delta-minimization over candidate hunks</text>
+<text x="972" y="291" font-size="11" fill="#526071">Removing any single hunk fails tests</text>
+<rect x="1156" y="243" width="72" height="20" rx="10" fill="#F3F6FA" stroke="#36455A" stroke-width="0.9"/>
+<text x="1192.0" y="256.5" text-anchor="middle" font-size="10" font-weight="700" fill="#36455A">1-Minimal</text>
+<rect x="958" y="332" width="280" height="82" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="958" y="332" width="4.5" height="82" rx="2" fill="#36455A"/>
+<text x="972" y="353" font-size="12.5" font-weight="700" fill="#182230">Isolated Git Worktree Pool</text>
+<text x="972" y="371" font-size="11" fill="#526071">Detached worktrees · PYTHONHASHSEED=0</text>
+<text x="972" y="387" font-size="11" fill="#526071">Zero host mutation · TEMP_DIRS=CLEAN</text>
+<rect x="958" y="428" width="280" height="92" rx="8" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.2"/>
+<rect x="958" y="428" width="4.5" height="92" rx="2" fill="#B8332A"/>
+<text x="972" y="449" font-size="12.5" font-weight="700" fill="#182230">OS 0o444 / 0o555 Gate</text>
+<text x="972" y="467" font-size="11" fill="#526071">Immutable Public + Held-Out + Meta Bench</text>
+<text x="972" y="483" font-size="11" fill="#526071">audit_self_patch_safety (4/4 blocked)</text>
+<text x="972" y="499" font-size="11" fill="#526071">git apply --check -&gt; Clean Commit</text>
+<rect x="1156" y="435" width="72" height="20" rx="10" fill="#FDF0EF" stroke="#B8332A" stroke-width="0.9"/>
+<text x="1192.0" y="448.5" text-anchor="middle" font-size="10" font-weight="700" fill="#B8332A">SHA-256</text>
+<path d="M 771 204 L 771 220" stroke="#36455A" stroke-width="2" fill="none" marker-end="url(#arr-slate)"/>
+<path d="M 610 300 L 634 300" stroke="#C96A14" stroke-width="2" fill="none" marker-end="url(#arr-amber)"/>
+<text x="622" y="290" text-anchor="middle" font-size="9.5" font-weight="700" fill="#C96A14">J_ij</text>
+<path d="M 771 376 L 771 392" stroke="#1D5B9B" stroke-width="2" fill="none" marker-end="url(#arr-blue)"/>
+<path d="M 304 465 L 340 465" stroke="#1F8A7C" stroke-width="2" fill="none" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+<text x="322" y="454" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1F8A7C">g_LF</text>
+<path d="M 904 465 L 924 465 L 924 181 L 940 181" stroke="#1D5B9B" stroke-width="2" fill="none" marker-end="url(#arr-blue)"/>
+<path d="M 1098 222 L 1098 234" stroke="#36455A" stroke-width="1.8" fill="none" marker-end="url(#arr-slate)"/>
+<path d="M 1098 318 L 1098 330" stroke="#36455A" stroke-width="1.8" fill="none" marker-end="url(#arr-slate)"/>
+<path d="M 1098 414 L 1098 426" stroke="#36455A" stroke-width="1.8" fill="none" marker-end="url(#arr-slate)"/>
+<rect x="28" y="556" width="1224" height="98" rx="12" fill="#F8FAFD" stroke="#DCE3EC" stroke-width="1.3"/>
+<text x="46" y="578" font-size="11.5" font-weight="800" fill="#36455A">CLOSED-LOOP FEEDBACK</text>
+<path d="M 1030 534 L 1030 598 L 624 598 L 624 538" stroke="#B8332A" stroke-width="2.1" stroke-dasharray="6,4" fill="none" marker-end="url(#arr-red)"/>
+<rect x="690" y="585" width="302" height="24" rx="12" fill="#FDF0EF" stroke="#E8A7A2" stroke-width="1"/>
+<text x="841" y="601" text-anchor="middle" font-size="11" font-weight="700" fill="#B8332A">Gate Rejected -> Inject Fatigue I_fat (Switch Basin)</text>
+<path d="M 1150 534 L 1150 634 L 268 634 L 268 538" stroke="#1F8A7C" stroke-width="2.2" fill="none" marker-end="url(#arr-teal)"/>
+<rect x="356" y="621" width="520" height="24" rx="12" fill="#EDF8F6" stroke="#8FD3C8" stroke-width="1"/>
+<text x="616" y="637" text-anchor="middle" font-size="11" font-weight="700" fill="#1F8A7C">Gate Passed -> Verified Commit + Error-Orthogonal Bridge Update + SWR Sleep Consolidation</text>
+</svg>
