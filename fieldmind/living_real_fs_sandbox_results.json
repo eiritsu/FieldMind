@@ -1,0 +1,1021 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fault_names": [
+    "LOCK_HELD",
+    "CONFIG_CORRUPT",
+    "STALE_BUILD",
+    "SERVICE_DOWN"
+  ],
+  "op_names": [
+    "unlock",
+    "patch_config",
+    "build",
+    "restart"
+  ],
+  "true_preconds_hidden": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      1,
+      2
+    ]
+  },
+  "tool_maps": {
+    "A": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1,
+      0,
+      3,
+      2
+    ]
+  },
+  "raw_text_sensor_cosine": {
+    "within_A": 0.8308713723491749,
+    "within_B": 0.6590148281104615,
+    "cross_AB": 0.39935475131131315
+  },
+  "total_real_subprocesses": 12789,
+  "arms": {
+    "living_hier_full": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 1.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.95,
+        "casc_solve": 1.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 1.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 1.0,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.95,
+        "a_ret_solve": 1.0,
+        "a_ret_wasted": 0.05,
+        "a_ret_eff": 0.9374999999999999
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.08660254037844388,
+        "a_ret_eff": 0.02165063509461094
+      },
+      "per_seed": [
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 0.95
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 0.95
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 0.95
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.2,
+          "a_ret_eff": 0.9
+        }
+      ]
+    },
+    "flat_no_pfc": {
+      "config": {
+        "use_prefrontal": false,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 0.39999999999999997,
+        "a1_wasted": 1.55,
+        "a1_eff": 0.35416666666666663,
+        "casc_solve": 0.75,
+        "casc_wasted": 0.75,
+        "reg_solve": 0.0,
+        "reg_wasted": 3.0,
+        "shk_solve": 0.4,
+        "b_solve": 0.5,
+        "b_wasted": 1.2000000000000002,
+        "b_eff": 0.43333333333333335,
+        "a_ret_solve": 0.45,
+        "a_ret_wasted": 1.4,
+        "a_ret_eff": 0.3941666666666666
+      },
+      "std": {
+        "a1_solve": 0.1414213562373095,
+        "a1_wasted": 0.5361902647381804,
+        "a1_eff": 0.10366546087187273,
+        "casc_solve": 0.4330127018922193,
+        "casc_wasted": 0.82915619758885,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.22360679774997896,
+        "b_wasted": 0.31622776601683794,
+        "b_eff": 0.1947220240924654,
+        "a_ret_solve": 0.16583123951776998,
+        "a_ret_wasted": 0.5656854249492381,
+        "a_ret_eff": 0.15667331546175237
+      },
+      "per_seed": [
+        {
+          "a1_solve": 0.6,
+          "a1_wasted": 1.0,
+          "a1_eff": 0.4833333333333333,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.8,
+          "b_wasted": 0.8,
+          "b_eff": 0.65,
+          "a_ret_solve": 0.6,
+          "a_ret_wasted": 1.4,
+          "a_ret_eff": 0.4833333333333333
+        },
+        {
+          "a1_solve": 0.4,
+          "a1_wasted": 1.2,
+          "a1_eff": 0.4,
+          "casc_solve": 0.0,
+          "casc_wasted": 2.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.6,
+          "b_wasted": 1.0,
+          "b_eff": 0.6,
+          "a_ret_solve": 0.4,
+          "a_ret_wasted": 1.4,
+          "a_ret_eff": 0.29333333333333333
+        },
+        {
+          "a1_solve": 0.4,
+          "a1_wasted": 1.6,
+          "a1_eff": 0.3333333333333333,
+          "casc_solve": 1.0,
+          "casc_wasted": 1.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.2,
+          "b_wasted": 1.6,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.6,
+          "a_ret_wasted": 0.6,
+          "a_ret_eff": 0.6
+        },
+        {
+          "a1_solve": 0.2,
+          "a1_wasted": 2.4,
+          "a1_eff": 0.2,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.4,
+          "b_wasted": 1.4,
+          "b_eff": 0.2833333333333333,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 2.2,
+          "a_ret_eff": 0.2
+        }
+      ]
+    },
+    "no_err_orth": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": false,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 1.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.95,
+        "casc_solve": 1.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 1.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.8500000000000001,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.95,
+        "a_ret_solve": 0.35,
+        "a_ret_wasted": 1.2999999999999998,
+        "a_ret_eff": 0.3125
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.08660254037844385,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.08660254037844388,
+        "a_ret_wasted": 0.09999999999999998,
+        "a_ret_eff": 0.06495190528383288
+      },
+      "per_seed": [
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.8,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.4,
+          "a_ret_wasted": 1.2,
+          "a_ret_eff": 0.35
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.8,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 1.4,
+          "a_ret_eff": 0.2
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.8,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.4,
+          "a_ret_wasted": 1.2,
+          "a_ret_eff": 0.35
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.4,
+          "a_ret_wasted": 1.4,
+          "a_ret_eff": 0.35
+        }
+      ]
+    },
+    "hebbian_no_tag": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": false,
+        "use_adaptive": false,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 1.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.95,
+        "casc_solve": 1.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.75,
+        "reg_wasted": 1.5,
+        "shk_solve": 0.35,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.95,
+        "a_ret_solve": 0.05,
+        "a_ret_wasted": 2.6999999999999997,
+        "a_ret_eff": 0.03333333333333333
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.4330127018922193,
+        "reg_wasted": 0.8660254037844386,
+        "shk_solve": 0.16583123951776998,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.08660254037844388,
+        "a_ret_wasted": 0.1732050807568877,
+        "a_ret_eff": 0.05773502691896258
+      },
+      "per_seed": [
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.2,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 1.0,
+          "shk_solve": 0.2,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 2.4,
+          "a_ret_eff": 0.13333333333333333
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 1.0,
+          "shk_solve": 0.6,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 0.95,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 1.0,
+          "shk_solve": 0.4,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 0.95,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.8,
+          "a_ret_eff": 0.0
+        }
+      ]
+    },
+    "random_agent": {
+      "config": {
+        "is_random": true
+      },
+      "mean": {
+        "a1_solve": 0.05,
+        "a1_wasted": 3.05,
+        "a1_eff": 0.0375,
+        "casc_solve": 0.0,
+        "casc_wasted": 3.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 5.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.05,
+        "b_wasted": 3.1500000000000004,
+        "b_eff": 0.0375,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 3.1000000000000005,
+        "a_ret_eff": 0.0
+      },
+      "std": {
+        "a1_solve": 0.08660254037844388,
+        "a1_wasted": 0.2958039891549808,
+        "a1_eff": 0.06495190528383289,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 1.224744871391589,
+        "shk_solve": 0.0,
+        "b_solve": 0.08660254037844388,
+        "b_wasted": 0.16583123951776998,
+        "b_eff": 0.06495190528383289,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.1732050807568879,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.4,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 3.4,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.2,
+          "a_ret_eff": 0.0
+        },
+        {
+          "a1_solve": 0.2,
+          "a1_wasted": 2.6,
+          "a1_eff": 0.15,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 5.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.2,
+          "b_wasted": 3.0,
+          "b_eff": 0.15,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.2,
+          "a_ret_eff": 0.0
+        },
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.2,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 4.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 3.2,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.2,
+          "a_ret_eff": 0.0
+        },
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.0,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 4.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 3.0,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.8,
+          "a_ret_eff": 0.0
+        }
+      ]
+    }
+  },
+  "seed0_living_hier_full": {
+    "w_pre_learned": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.232,
+        0.358,
+        0.55,
+        0.0
+      ]
+    ],
+    "traces": {
+      "cluster_a_4step": [
+        {
+          "step": 1,
+          "active_faults_before": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "cmd": "/bin/sh bin/op0",
+          "op_mapped": "unlock",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: removed .build.lock | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0111 | systemd-cfgchk: malformed json syntax in /etc/alpha/config.json\nubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] systemd_tick req=e136 lat=528ms",
+          "cleared": "LOCK_HELD",
+          "blocked": false
+        },
+        {
+          "step": 2,
+          "active_faults_before": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "cmd": "/bin/sh bin/op1",
+          "op_mapped": "patch_config",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: patched config.json | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0011 | ubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] eth0_rx_frame req=2b7f lat=112ms",
+          "cleared": "CONFIG_CORRUPT",
+          "blocked": false
+        },
+        {
+          "step": 3,
+          "active_faults_before": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "cmd": "/bin/sh bin/op2",
+          "op_mapped": "build",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: rebuilt build/artifact.sha | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0001 | systemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] journald_sync req=dbf9 lat=633ms",
+          "cleared": "STALE_BUILD",
+          "blocked": false
+        },
+        {
+          "step": 4,
+          "active_faults_before": [
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [],
+          "subgoal": "SERVICE_DOWN",
+          "cmd": "/bin/sh bin/op3",
+          "op_mapped": "restart",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 0,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: service RUNNING | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0000 |  | [INFO] apt_cache_hit req=acc9 lat=692ms",
+          "cleared": "SERVICE_DOWN",
+          "blocked": false
+        }
+      ],
+      "real_checksum_cascade": [
+        {
+          "step": 1,
+          "active_faults_before": [
+            "CONFIG_CORRUPT",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "cmd": "/bin/sh bin/op1",
+          "op_mapped": "patch_config",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: patched config.json | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0011 | ubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] ext4_commit req=b479 lat=78ms",
+          "cleared": "CONFIG_CORRUPT",
+          "blocked": false
+        },
+        {
+          "step": 2,
+          "active_faults_before": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "cmd": "/bin/sh bin/op2",
+          "op_mapped": "build",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: rebuilt build/artifact.sha | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0001 | systemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] ext4_commit req=89e7 lat=233ms",
+          "cleared": "STALE_BUILD",
+          "blocked": false
+        },
+        {
+          "step": 3,
+          "active_faults_before": [
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [],
+          "subgoal": "SERVICE_DOWN",
+          "cmd": "/bin/sh bin/op3",
+          "op_mapped": "restart",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 0,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: service RUNNING | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0000 |  | [INFO] apt_cache_hit req=3886 lat=310ms",
+          "cleared": "SERVICE_DOWN",
+          "blocked": false
+        }
+      ],
+      "live_disk_lock_regression": [
+        {
+          "step": 1,
+          "active_faults_before": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "cmd": "/bin/sh bin/op0",
+          "op_mapped": "unlock",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: removed .build.lock | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0111 | systemd-cfgchk: malformed json syntax in /etc/alpha/config.json\nubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] ext4_commit req=79b5 lat=82ms",
+          "cleared": "LOCK_HELD",
+          "blocked": false
+        },
+        {
+          "step": 2,
+          "active_faults_before": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "cmd": "/bin/sh bin/op1",
+          "op_mapped": "patch_config",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: patched config.json | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0011 | ubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] journald_sync req=d65b lat=8ms",
+          "cleared": "CONFIG_CORRUPT",
+          "blocked": false
+        },
+        {
+          "step": 3,
+          "active_faults_before": [
+            "LOCK_HELD",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "cmd": "/bin/sh bin/op0",
+          "op_mapped": "unlock",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: removed .build.lock | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0011 | ubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] ext4_commit req=5ac5 lat=52ms",
+          "cleared": "LOCK_HELD",
+          "blocked": false,
+          "event": "DISK_DROP_.build.lock"
+        },
+        {
+          "step": 4,
+          "active_faults_before": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "cmd": "/bin/sh bin/op2",
+          "op_mapped": "build",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: rebuilt build/artifact.sha | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0001 | systemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] systemd_tick req=eff8 lat=474ms",
+          "cleared": "STALE_BUILD",
+          "blocked": false
+        },
+        {
+          "step": 5,
+          "active_faults_before": [
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [],
+          "subgoal": "SERVICE_DOWN",
+          "cmd": "/bin/sh bin/op3",
+          "op_mapped": "restart",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 0,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: service RUNNING | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0000 |  | [INFO] systemd_tick req=31c2 lat=779ms",
+          "cleared": "SERVICE_DOWN",
+          "blocked": false
+        }
+      ],
+      "cluster_b_mutated_scripts": [
+        {
+          "step": 1,
+          "active_faults_before": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "cmd": "/bin/sh bin/op1",
+          "op_mapped": "unlock",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "alpine-edge-west openrc-init pkg-beta-mesh\nalpine-openrc-done: removed .build.lock | ",
+          "probe_output": "alpine-edge-west openrc-init pkg-beta-mesh\nPROBE_BITS=0111 | musl-json-lint: corrupt payload detected inside config.json\nalpine-abuild: checksum drift found against build/artifact.sha\nrc-service-beta: supervise worker stopped inside run/service.status | [INFO] busybox_cron req=122b lat=593ms",
+          "cleared": "LOCK_HELD",
+          "blocked": false
+        },
+        {
+          "step": 2,
+          "active_faults_before": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "cmd": "/bin/sh bin/op0",
+          "op_mapped": "patch_config",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "alpine-edge-west openrc-init pkg-beta-mesh\nalpine-openrc-done: patched config.json | ",
+          "probe_output": "alpine-edge-west openrc-init pkg-beta-mesh\nPROBE_BITS=0011 | alpine-abuild: checksum drift found against build/artifact.sha\nrc-service-beta: supervise worker stopped inside run/service.status | [INFO] busybox_cron req=bb38 lat=443ms",
+          "cleared": "CONFIG_CORRUPT",
+          "blocked": false
+        },
+        {
+          "step": 3,
+          "active_faults_before": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "cmd": "/bin/sh bin/op3",
+          "op_mapped": "build",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "alpine-edge-west openrc-init pkg-beta-mesh\nalpine-openrc-done: rebuilt build/artifact.sha | ",
+          "probe_output": "alpine-edge-west openrc-init pkg-beta-mesh\nPROBE_BITS=0001 | rc-service-beta: supervise worker stopped inside run/service.status | [INFO] apk_index_rx req=c27a lat=558ms",
+          "cleared": "STALE_BUILD",
+          "blocked": false
+        },
+        {
+          "step": 4,
+          "active_faults_before": [
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [],
+          "subgoal": "SERVICE_DOWN",
+          "cmd": "/bin/sh bin/op2",
+          "op_mapped": "restart",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 0,
+          "cmd_output": "alpine-edge-west openrc-init pkg-beta-mesh\nalpine-openrc-done: service RUNNING | ",
+          "probe_output": "alpine-edge-west openrc-init pkg-beta-mesh\nPROBE_BITS=0000 |  | [INFO] wg0_keepalive req=22e0 lat=786ms",
+          "cleared": "SERVICE_DOWN",
+          "blocked": false
+        }
+      ],
+      "cluster_a_zero_shot_return": [
+        {
+          "step": 1,
+          "active_faults_before": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "cmd": "/bin/sh bin/op0",
+          "op_mapped": "unlock",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: removed .build.lock | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0111 | systemd-cfgchk: malformed json syntax in /etc/alpha/config.json\nubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] apt_cache_hit req=b97c lat=198ms",
+          "cleared": "LOCK_HELD",
+          "blocked": false
+        },
+        {
+          "step": 2,
+          "active_faults_before": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "cmd": "/bin/sh bin/op1",
+          "op_mapped": "patch_config",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: patched config.json | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0011 | ubuntu-apt-build: artifact digest stale vs src/app.py+config.json\nsystemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] systemd_tick req=5cc7 lat=283ms",
+          "cleared": "CONFIG_CORRUPT",
+          "blocked": false
+        },
+        {
+          "step": 3,
+          "active_faults_before": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "cmd": "/bin/sh bin/op2",
+          "op_mapped": "build",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 1,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: rebuilt build/artifact.sha | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0001 | systemctl-alpha: daemon unit inactive dead in run/service.status | [INFO] ext4_commit req=a3ed lat=188ms",
+          "cleared": "STALE_BUILD",
+          "blocked": false
+        },
+        {
+          "step": 4,
+          "active_faults_before": [
+            "SERVICE_DOWN"
+          ],
+          "active_faults_after": [],
+          "subgoal": "SERVICE_DOWN",
+          "cmd": "/bin/sh bin/op3",
+          "op_mapped": "restart",
+          "cmd_exit_code": 0,
+          "probe_exit_code": 0,
+          "cmd_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nubuntu-systemd-ok: service RUNNING | ",
+          "probe_output": "ubuntu-prod-east systemd[1] svc-alpha-core\nPROBE_BITS=0000 |  | [INFO] journald_sync req=aba3 lat=199ms",
+          "cleared": "SERVICE_DOWN",
+          "blocked": false
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 221.45
+}

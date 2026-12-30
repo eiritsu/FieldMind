@@ -1,0 +1,132 @@
+{
+  "device": "mps",
+  "total_seconds": 85.13,
+  "cortex_requires_grad": false,
+  "chinese_frontend_uses_backprop": false,
+  "full_pipeline_zero_backprop": true,
+  "episode1_cold_and_consolidate": {
+    "cold_system1_unseen": {
+      "exact_acc": 0.0,
+      "zero_viol_rate": 0.0,
+      "mean_energy": 7.3399,
+      "mean_viol": 27.8624
+    },
+    "cold_system2_unseen": {
+      "exact_acc": 0.9667,
+      "zero_viol_rate": 0.9667,
+      "mean_energy": -25.018,
+      "mean_viol": 0.7128,
+      "mean_escapes": 9.583,
+      "mean_solve_step": 36.97
+    },
+    "self_consolidation": {
+      "self_verified_count": 171,
+      "total_train_count": 180,
+      "cortex_self_fit_exact": 1.0,
+      "hopfield_slots": 168,
+      "uses_backprop": false,
+      "uses_ground_truth_labels": false
+    }
+  },
+  "episode2_consolidated_intuition": {
+    "unseen_system1_alone": {
+      "exact_acc": 0.7333,
+      "zero_viol_rate": 0.7333,
+      "mean_energy": -22.0927,
+      "mean_viol": 3.6657
+    },
+    "unseen_unified_s1_plus_s2": {
+      "exact_acc": 1.0,
+      "zero_viol_rate": 1.0,
+      "mean_energy": -25.8666,
+      "mean_viol": 0.0,
+      "mean_escapes": 0.767,
+      "mean_solve_step": 4.32
+    },
+    "unseen_step_speedup": 0.8831,
+    "familiar_perturbed_cold": {
+      "exact_acc": 0.95,
+      "zero_viol_rate": 0.95,
+      "mean_energy": -24.4171,
+      "mean_viol": 1.2482,
+      "mean_escapes": 11.783,
+      "mean_solve_step": 44.42
+    },
+    "familiar_perturbed_unified": {
+      "exact_acc": 1.0,
+      "zero_viol_rate": 1.0,
+      "mean_energy": -25.7867,
+      "mean_viol": 0.0,
+      "mean_escapes": 0.417,
+      "mean_solve_step": 2.52
+    },
+    "familiar_step_speedup": 0.9433,
+    "anchor_retention": 1.0
+  },
+  "episode3_continual_and_async_gen": {
+    "continual_learning": {
+      "BackpropSGD": {
+        "task1_before": 0.9792,
+        "task1_after": 0.0667,
+        "task2_after": 0.9667,
+        "forgetting": 0.9125,
+        "joint_4class_acc": 0.5167,
+        "uses_backprop": true
+      },
+      "PlainSymmetricEP": {
+        "task1_before": 0.9958,
+        "task1_after": 0.0,
+        "task2_after": 0.9792,
+        "forgetting": 0.9958,
+        "joint_4class_acc": 0.4896,
+        "uses_backprop": false
+      },
+      "LocalConsolidatedEP": {
+        "task1_before": 0.9875,
+        "task1_after": 0.1792,
+        "task2_after": 0.8958,
+        "forgetting": 0.8083,
+        "joint_4class_acc": 0.5375,
+        "uses_backprop": false
+      },
+      "EmotionLocalEP_Hopfield": {
+        "task1_before": 0.9875,
+        "task1_after": 0.8833,
+        "task2_after": 0.7625,
+        "forgetting": 0.1042,
+        "joint_4class_acc": 0.8229,
+        "uses_backprop": false
+      }
+    },
+    "async_boundary_flip": {
+      "Serial1DGenerator": {
+        "exact_acc": 0.0,
+        "token_acc": 0.25,
+        "zero_viol_rate": 0.0,
+        "mean_energy": -5.6024,
+        "mean_viol": 27.706
+      },
+      "UnifiedEmitter": {
+        "exact_acc": 1.0,
+        "token_acc": 1.0,
+        "zero_viol_rate": 1.0,
+        "mean_energy": -29.5596,
+        "mean_viol": 0.0,
+        "mean_escapes": 1.25,
+        "mean_solve_step": 17.02,
+        "interrupt_rate": 1.0
+      }
+    }
+  },
+  "episode4_chinese_closed_loop": {
+    "frontend_checkpoint": "/Users/y/Desktop/LLM/fieldmind/checkpoints/ep_chinese_ebm.pt",
+    "frontend_uses_backprop": false,
+    "bridge_threshold": 0.15,
+    "coherent_rate": 0.8333,
+    "exact_all4_rate": 0.5,
+    "mean_steps": 8.67,
+    "ce_interrupt_rate": 0.8333,
+    "ce_abstain_rate": 0.8333,
+    "anchor_retention": 1.0
+  }
+}

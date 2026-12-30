@@ -1,0 +1,130 @@
+{
+  "benchmark_seconds": 49.55,
+  "device": "mps:0",
+  "ebm_metrics": {
+    "bridge_threshold": -0.45,
+    "contra_threshold": 0.78,
+    "device": "mps",
+    "emb_dim": 128,
+    "epochs": 4,
+    "heldout_bridge_acc": 1.0,
+    "heldout_bridge_auroc": 1.0,
+    "heldout_contra_auroc": 0.8808,
+    "heldout_contra_fpr": 0.2308,
+    "heldout_contra_recall": 0.8,
+    "heldout_mean_e_contra": 1.1094,
+    "heldout_mean_e_entail": 0.3502,
+    "heldout_mean_e_neutral": 0.237,
+    "mined_contrastive": 1003,
+    "mined_triples": 0,
+    "param_count": 814373,
+    "seed": 42,
+    "train_seconds": 8.35
+  },
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "summary": {
+    "ColdGradientFlow": {
+      "asyncInterrupt": {
+        "interrupt_rate": 0.875,
+        "reframe_hit_rate": 0.875
+      },
+      "crossSessionIntuition": {
+        "anchor_retention": 1.0,
+        "r1_steps": 9.333,
+        "r2_resolve_rate": 0.1667,
+        "r2_steps": 9.333,
+        "step_speedup": 0.0
+      },
+      "frustrationAha": {
+        "mean_escapes": 0.0,
+        "mean_steps": 21.0,
+        "resolve_rate": 0.1
+      },
+      "hiddenContradiction": {
+        "f1": 0.8571,
+        "fpr": 0.3333,
+        "honest_abstain": 1.0,
+        "recall": 1.0
+      }
+    },
+    "GreedyFeedforward": {
+      "asyncInterrupt": {
+        "interrupt_rate": 0.0,
+        "reframe_hit_rate": 0.0
+      },
+      "crossSessionIntuition": {
+        "anchor_retention": 0.0,
+        "r1_steps": 1.0,
+        "r2_resolve_rate": 0.0,
+        "r2_steps": 1.0,
+        "step_speedup": 0.0
+      },
+      "frustrationAha": {
+        "mean_escapes": 0.0,
+        "mean_steps": 1.0,
+        "resolve_rate": 0.1
+      },
+      "hiddenContradiction": {
+        "f1": 0.8,
+        "fpr": 0.0,
+        "honest_abstain": 0.6667,
+        "recall": 0.6667
+      }
+    },
+    "NativeFieldEBM": {
+      "asyncInterrupt": {
+        "interrupt_rate": 0.875,
+        "reframe_hit_rate": 0.875
+      },
+      "crossSessionIntuition": {
+        "anchor_retention": 1.0,
+        "r1_steps": 4.35,
+        "r2_resolve_rate": 0.5,
+        "r2_steps": 1.25,
+        "step_speedup": 0.699
+      },
+      "frustrationAha": {
+        "mean_escapes": 6.34,
+        "mean_steps": 14.28,
+        "resolve_rate": 0.5
+      },
+      "hiddenContradiction": {
+        "f1": 0.8571,
+        "fpr": 0.3333,
+        "honest_abstain": 1.0,
+        "recall": 1.0
+      }
+    },
+    "NoHopfieldEBM": {
+      "asyncInterrupt": {
+        "interrupt_rate": 0.875,
+        "reframe_hit_rate": 0.875
+      },
+      "crossSessionIntuition": {
+        "anchor_retention": 1.0,
+        "r1_steps": 4.35,
+        "r2_resolve_rate": 0.5,
+        "r2_steps": 4.75,
+        "step_speedup": -0.1072
+      },
+      "frustrationAha": {
+        "mean_escapes": 6.34,
+        "mean_steps": 14.28,
+        "resolve_rate": 0.5
+      },
+      "hiddenContradiction": {
+        "f1": 0.8571,
+        "fpr": 0.3333,
+        "honest_abstain": 1.0,
+        "recall": 1.0
+      }
+    }
+  },
+  "version": "FieldMind Native EBM 2.0"
+}

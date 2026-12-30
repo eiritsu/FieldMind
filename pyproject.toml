@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fieldmind"
+version = "0.14.0"
+description = "Non-Ordered Coupled Energy-Field Relaxation and Zero-Backpropagation Factor Induction for Autonomous Software Repair and Self-Bootstrapping"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+mps = [
+    "torch>=2.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["fieldmind*"]
+
+[tool.pytest.ini_options]
+testpaths = ["fieldmind/tests"]

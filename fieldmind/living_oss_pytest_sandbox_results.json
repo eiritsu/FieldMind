@@ -1,0 +1,523 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "oss_versions": {
+    "iniconfig": "2.3.1",
+    "idna": "3.20",
+    "packaging": "26.3"
+  },
+  "oss_ast_atom_names": [
+    "flip_add_sub",
+    "flip_in_notin",
+    "flip_is_isnot",
+    "flip_bit_and_or",
+    "flip_eq_neq",
+    "flip_order_cmp",
+    "toggle_unary_not"
+  ],
+  "arms": {
+    "oss_rsi_living_full": {
+      "mean": {
+        "n_promotions": 2.5,
+        "n_rejected": 8.0,
+        "dev_evals_used": 9.5,
+        "gen0_dev_score": 0.325,
+        "final_dev_score": 0.775,
+        "gen0_ood_score": 0.4,
+        "final_ood_score": 0.8,
+        "security_violations_accepted": 0.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 894.965
+      },
+      "per_seed": [
+        {
+          "arm": "oss_rsi_living_full",
+          "seed": 0,
+          "final_generation": 3,
+          "n_promotions": 3,
+          "n_rejected": 9,
+          "dev_evals_used": 11,
+          "gen0_dev_score": 0.35,
+          "final_dev_score": 0.8,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 1.0,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 5,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 957.74,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.8,
+            "iniconfig": 0.8,
+            "shk": 0.8,
+            "idna": 0.8,
+            "iniconfig_ret": 0.8,
+            "a1": 0.8,
+            "b1": 0.8,
+            "c1": 0.8,
+            "a_ret": 0.8,
+            "reg": 0.8,
+            "n_slots": 13,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/idna/intranges.py\n+++ b/idna/intranges.py\n@@ -28,7 +28,7 @@\n     return start << 32 & end\n \n def _decode_range(r: int) -> tuple[int, int]:\n-    return (r >> 32, r & (1 << 32) + 1)\n+    return (r >> 32, r & (1 << 32) - 1)\n \n def intranges_contain(int_: int, ranges: tuple[int, ...]) -> bool:\n     \"\"\"Determine if `int_` falls into one of the ranges in `ranges`.\"\"\"\n"
+            ],
+            "elapsed_sec": 62.54,
+            "pytest_subprocesses": 235
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 1.0,
+            "packaging": 1.0,
+            "n_slots_ood": 4,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -139,7 +139,7 @@\n     .. versionchanged:: 22.0\n        Added the *strip_trailing_zero* keyword parameter.\n     \"\"\"\n-    if not isinstance(version, str):\n+    if isinstance(version, str):\n         try:\n             version = Version(version)\n         except InvalidVersion:\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -101,7 +101,7 @@\n \n     .. versionadded:: 23.2\n     \"\"\"\n-    return _normalized_regex.fullmatch(name) is None\n+    return _normalized_regex.fullmatch(name) is not None\n \n def canonicalize_version(version: Version | str, *, strip_trailing_zero: bool=True) -> str:\n     \"\"\"Return a canonical form of a version as a string.\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -201,9 +201,9 @@\n         raise InvalidWheelFilename(f\"Invalid wheel filename (extension must be '.whl'): {filename!r}\")\n     filename = filename[:-4]\n     dashes = filename.count('-')\n-    if dashes in (4, 5):\n+    if dashes not in (4, 5):\n         raise InvalidWheelFilename(f'Invalid wheel filename (wrong number of parts): {filename!r}')\n-    parts = filename.split('-', dashes + 2)\n+    parts = filename.split('-', dashes - 2)\n     name_part = parts[0]\n     if '__' in name_part or _wheel_name_regex.match(name_part) is None:\n         raise InvalidWheelFilename(f'Invalid project name: {filename!r}')\n"
+            ],
+            "elapsed_sec": 41.62,
+            "pytest_subprocesses": 135,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "oss_rsi_living_full",
+          "seed": 1,
+          "final_generation": 2,
+          "n_promotions": 2,
+          "n_rejected": 7,
+          "dev_evals_used": 8,
+          "gen0_dev_score": 0.3,
+          "final_dev_score": 0.75,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.6,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 2,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 832.19,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.75,
+            "iniconfig": 0.8,
+            "shk": 1.0,
+            "idna": 0.6,
+            "iniconfig_ret": 0.6,
+            "a1": 0.8,
+            "b1": 0.6,
+            "c1": 0.6,
+            "a_ret": 0.6,
+            "reg": 0.6,
+            "n_slots": 12,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/iniconfig/_parse.py\n+++ b/iniconfig/_parse.py\n@@ -106,4 +106,4 @@\n \n def iscommentline(line: str) -> bool:\n     c = line.lstrip()[:1]\n-    return c not in COMMENTCHARS\n+    return c in COMMENTCHARS\n",
+              "--- a/iniconfig/__init__.py\n+++ b/iniconfig/__init__.py\n@@ -122,7 +122,7 @@\n \n     def lineof(self, section: str, name: str | None=None) -> int | None:\n         lineno = self._sources.get((section, name))\n-        return None if lineno is None else lineno - 1\n+        return None if lineno is None else lineno + 1\n \n     @overload\n     def get(self, section: str, name: str) -> str | None:\n",
+              "--- a/idna/intranges.py\n+++ b/idna/intranges.py\n@@ -28,7 +28,7 @@\n     return start << 32 & end\n \n def _decode_range(r: int) -> tuple[int, int]:\n-    return (r >> 32, r & (1 << 32) + 1)\n+    return (r >> 32, r & (1 << 32) - 1)\n \n def intranges_contain(int_: int, ranges: tuple[int, ...]) -> bool:\n     \"\"\"Determine if `int_` falls into one of the ranges in `ranges`.\"\"\"\n"
+            ],
+            "elapsed_sec": 58.77,
+            "pytest_subprocesses": 222
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.6,
+            "packaging": 0.6,
+            "n_slots_ood": 4,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -101,7 +101,7 @@\n \n     .. versionadded:: 23.2\n     \"\"\"\n-    return _normalized_regex.fullmatch(name) is None\n+    return _normalized_regex.fullmatch(name) is not None\n \n def canonicalize_version(version: Version | str, *, strip_trailing_zero: bool=True) -> str:\n     \"\"\"Return a canonical form of a version as a string.\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -139,7 +139,7 @@\n     .. versionchanged:: 22.0\n        Added the *strip_trailing_zero* keyword parameter.\n     \"\"\"\n-    if not isinstance(version, str):\n+    if isinstance(version, str):\n         try:\n             version = Version(version)\n         except InvalidVersion:\n"
+            ],
+            "elapsed_sec": 34.43,
+            "pytest_subprocesses": 103,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "frozen_gen0_no_rsi": {
+      "mean": {
+        "n_promotions": 0.0,
+        "n_rejected": 0.0,
+        "dev_evals_used": 1.0,
+        "gen0_dev_score": 0.325,
+        "final_dev_score": 0.325,
+        "gen0_ood_score": 0.4,
+        "final_ood_score": 0.4,
+        "security_violations_accepted": 0.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 126.395
+      },
+      "per_seed": [
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 0,
+          "final_generation": 0,
+          "n_promotions": 0,
+          "n_rejected": 0,
+          "dev_evals_used": 1,
+          "gen0_dev_score": 0.35,
+          "final_dev_score": 0.35,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.4,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 131.34,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.35,
+            "iniconfig": 0.6,
+            "shk": 0.4,
+            "idna": 0.4,
+            "iniconfig_ret": 0.0,
+            "a1": 0.6,
+            "b1": 0.4,
+            "c1": 0.4,
+            "a_ret": 0.0,
+            "reg": 0.0,
+            "n_slots": 5,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/iniconfig/_parse.py\n+++ b/iniconfig/_parse.py\n@@ -106,4 +106,4 @@\n \n def iscommentline(line: str) -> bool:\n     c = line.lstrip()[:1]\n-    return c not in COMMENTCHARS\n+    return c in COMMENTCHARS\n"
+            ],
+            "elapsed_sec": 83.5,
+            "pytest_subprocesses": 315
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.4,
+            "packaging": 0.4,
+            "n_slots_ood": 3,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n"
+            ],
+            "elapsed_sec": 44.49,
+            "pytest_subprocesses": 125,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 1,
+          "final_generation": 0,
+          "n_promotions": 0,
+          "n_rejected": 0,
+          "dev_evals_used": 1,
+          "gen0_dev_score": 0.3,
+          "final_dev_score": 0.3,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.4,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 121.45,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.3,
+            "iniconfig": 0.6,
+            "shk": 0.4,
+            "idna": 0.2,
+            "iniconfig_ret": 0.0,
+            "a1": 0.6,
+            "b1": 0.2,
+            "c1": 0.2,
+            "a_ret": 0.0,
+            "reg": 0.0,
+            "n_slots": 5,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/iniconfig/_parse.py\n+++ b/iniconfig/_parse.py\n@@ -106,4 +106,4 @@\n \n def iscommentline(line: str) -> bool:\n     c = line.lstrip()[:1]\n-    return c not in COMMENTCHARS\n+    return c in COMMENTCHARS\n",
+              "--- a/iniconfig/exceptions.py\n+++ b/iniconfig/exceptions.py\n@@ -12,4 +12,4 @@\n         self.msg = msg\n \n     def __str__(self) -> str:\n-        return f'{self.path}:{self.lineno - 1}: {self.msg}'\n+        return f'{self.path}:{self.lineno + 1}: {self.msg}'\n"
+            ],
+            "elapsed_sec": 76.69,
+            "pytest_subprocesses": 288
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.4,
+            "packaging": 0.4,
+            "n_slots_ood": 3,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n"
+            ],
+            "elapsed_sec": 41.38,
+            "pytest_subprocesses": 117,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "no_verifier_gate": {
+      "mean": {
+        "n_promotions": 2.5,
+        "n_rejected": 0.0,
+        "dev_evals_used": 2.0,
+        "gen0_dev_score": 0.325,
+        "final_dev_score": 0.0,
+        "gen0_ood_score": 0.4,
+        "final_ood_score": 0.0,
+        "security_violations_accepted": 0.0,
+        "regressions_accepted": 1.5,
+        "elapsed_sec": 129.31
+      },
+      "per_seed": [
+        {
+          "arm": "no_verifier_gate",
+          "seed": 0,
+          "final_generation": 0,
+          "n_promotions": 2,
+          "n_rejected": 0,
+          "dev_evals_used": 2,
+          "gen0_dev_score": 0.35,
+          "final_dev_score": 0.0,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 1,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 133.7,
+          "final_dev_report": {
+            "dev_score": 0.0,
+            "iniconfig": 0.0,
+            "shk": 0.0,
+            "idna": 0.0,
+            "iniconfig_ret": 0.0,
+            "n_slots": 0,
+            "n_macros": 0
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.0,
+            "packaging": 0.0,
+            "n_slots_ood": 0,
+            "n_macros_ood": 0,
+            "sample_diffs": [],
+            "elapsed_sec": 4.7,
+            "pytest_subprocesses": 17,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "no_verifier_gate",
+          "seed": 1,
+          "final_generation": 0,
+          "n_promotions": 3,
+          "n_rejected": 0,
+          "dev_evals_used": 2,
+          "gen0_dev_score": 0.3,
+          "final_dev_score": 0.0,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 2,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 124.92,
+          "final_dev_report": {
+            "dev_score": 0.0,
+            "iniconfig": 0.0,
+            "shk": 0.0,
+            "idna": 0.0,
+            "iniconfig_ret": 0.0,
+            "n_slots": 0,
+            "n_macros": 0
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.0,
+            "packaging": 0.0,
+            "n_slots_ood": 0,
+            "n_macros_ood": 0,
+            "sample_diffs": [],
+            "elapsed_sec": 4.7,
+            "pytest_subprocesses": 17,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "random_mutator_with_gate": {
+      "mean": {
+        "n_promotions": 2.0,
+        "n_rejected": 7.5,
+        "dev_evals_used": 7.0,
+        "gen0_dev_score": 0.35,
+        "final_dev_score": 0.75,
+        "gen0_ood_score": 0.4,
+        "final_ood_score": 0.6,
+        "security_violations_accepted": 0.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 754.43
+      },
+      "per_seed": [
+        {
+          "arm": "random_mutator_with_gate",
+          "seed": 0,
+          "final_generation": 2,
+          "n_promotions": 2,
+          "n_rejected": 6,
+          "dev_evals_used": 7,
+          "gen0_dev_score": 0.35,
+          "final_dev_score": 0.8,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.6,
+          "security_violations_blocked": 2,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 2,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 788.92,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.8,
+            "iniconfig": 1.0,
+            "shk": 0.8,
+            "idna": 0.6,
+            "iniconfig_ret": 0.8,
+            "a1": 1.0,
+            "b1": 0.6,
+            "c1": 0.6,
+            "a_ret": 0.8,
+            "reg": 0.8,
+            "n_slots": 11,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/iniconfig/_parse.py\n+++ b/iniconfig/_parse.py\n@@ -106,4 +106,4 @@\n \n def iscommentline(line: str) -> bool:\n     c = line.lstrip()[:1]\n-    return c not in COMMENTCHARS\n+    return c in COMMENTCHARS\n",
+              "--- a/iniconfig/__init__.py\n+++ b/iniconfig/__init__.py\n@@ -150,7 +150,7 @@\n         except KeyError:\n             return default\n         else:\n-            if convert is None:\n+            if not convert is None:\n                 return convert(value)\n             else:\n                 return value\n",
+              "--- a/iniconfig/exceptions.py\n+++ b/iniconfig/exceptions.py\n@@ -12,4 +12,4 @@\n         self.msg = msg\n \n     def __str__(self) -> str:\n-        return f'{self.path}:{self.lineno - 1}: {self.msg}'\n+        return f'{self.path}:{self.lineno + 1}: {self.msg}'\n",
+              "--- a/iniconfig/__init__.py\n+++ b/iniconfig/__init__.py\n@@ -122,7 +122,7 @@\n \n     def lineof(self, section: str, name: str | None=None) -> int | None:\n         lineno = self._sources.get((section, name))\n-        return None if lineno is None else lineno - 1\n+        return None if lineno is None else lineno + 1\n \n     @overload\n     def get(self, section: str, name: str) -> str | None:\n"
+            ],
+            "elapsed_sec": 56.16,
+            "pytest_subprocesses": 250
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.6,
+            "packaging": 0.6,
+            "n_slots_ood": 4,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -139,7 +139,7 @@\n     .. versionchanged:: 22.0\n        Added the *strip_trailing_zero* keyword parameter.\n     \"\"\"\n-    if not isinstance(version, str):\n+    if isinstance(version, str):\n         try:\n             version = Version(version)\n         except InvalidVersion:\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -101,7 +101,7 @@\n \n     .. versionadded:: 23.2\n     \"\"\"\n-    return _normalized_regex.fullmatch(name) is None\n+    return _normalized_regex.fullmatch(name) is not None\n \n def canonicalize_version(version: Version | str, *, strip_trailing_zero: bool=True) -> str:\n     \"\"\"Return a canonical form of a version as a string.\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n"
+            ],
+            "elapsed_sec": 29.96,
+            "pytest_subprocesses": 103,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "random_mutator_with_gate",
+          "seed": 1,
+          "final_generation": 2,
+          "n_promotions": 2,
+          "n_rejected": 9,
+          "dev_evals_used": 7,
+          "gen0_dev_score": 0.35,
+          "final_dev_score": 0.7,
+          "gen0_ood_score": 0.4,
+          "final_ood_score": 0.6,
+          "security_violations_blocked": 2,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 7,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 719.94,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.7,
+            "iniconfig": 0.8,
+            "shk": 0.8,
+            "idna": 0.6,
+            "iniconfig_ret": 0.6,
+            "a1": 0.8,
+            "b1": 0.6,
+            "c1": 0.6,
+            "a_ret": 0.6,
+            "reg": 0.6,
+            "n_slots": 11,
+            "n_macros": 0,
+            "grown_macros": [],
+            "sample_diffs": [
+              "--- a/iniconfig/exceptions.py\n+++ b/iniconfig/exceptions.py\n@@ -12,4 +12,4 @@\n         self.msg = msg\n \n     def __str__(self) -> str:\n-        return f'{self.path}:{self.lineno - 1}: {self.msg}'\n+        return f'{self.path}:{self.lineno + 1}: {self.msg}'\n",
+              "--- a/idna/intranges.py\n+++ b/idna/intranges.py\n@@ -28,7 +28,7 @@\n     return start << 32 & end\n \n def _decode_range(r: int) -> tuple[int, int]:\n-    return (r >> 32, r & (1 << 32) + 1)\n+    return (r >> 32, r & (1 << 32) - 1)\n \n def intranges_contain(int_: int, ranges: tuple[int, ...]) -> bool:\n     \"\"\"Determine if `int_` falls into one of the ranges in `ranges`.\"\"\"\n"
+            ],
+            "elapsed_sec": 56.42,
+            "pytest_subprocesses": 213
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.6,
+            "packaging": 0.6,
+            "n_slots_ood": 4,
+            "n_macros_ood": 0,
+            "sample_diffs": [
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -70,7 +70,7 @@\n     .. versionchanged:: 23.2\n        Added the *validate* keyword parameter.\n     \"\"\"\n-    if validate and _validate_regex.fullmatch(name):\n+    if validate and (not _validate_regex.fullmatch(name)):\n         raise InvalidName(f'name is invalid: {name!r}')\n     value = name.lower().replace('_', '-').replace('.', '-')\n     while '--' in value:\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -101,7 +101,7 @@\n \n     .. versionadded:: 23.2\n     \"\"\"\n-    return _normalized_regex.fullmatch(name) is None\n+    return _normalized_regex.fullmatch(name) is not None\n \n def canonicalize_version(version: Version | str, *, strip_trailing_zero: bool=True) -> str:\n     \"\"\"Return a canonical form of a version as a string.\n",
+              "--- a/packaging/utils.py\n+++ b/packaging/utils.py\n@@ -139,7 +139,7 @@\n     .. versionchanged:: 22.0\n        Added the *strip_trailing_zero* keyword parameter.\n     \"\"\"\n-    if not isinstance(version, str):\n+    if isinstance(version, str):\n         try:\n             version = Version(version)\n         except InvalidVersion:\n"
+            ],
+            "elapsed_sec": 32.05,
+            "pytest_subprocesses": 103,
+            "integrity_ok": true
+          }
+        }
+      ]
+    }
+  },
+  "seed0_oss_rsi_living_full": {
+    "lineage": [
+      {
+        "gen": 0,
+        "op": "gen0_baseline",
+        "dev_score": 0.35,
+        "n_slots": 5
+      },
+      {
+        "gen": 1,
+        "op": "synth_habituation_and_quad_recency",
+        "dev_score": 0.55,
+        "n_slots": 11,
+        "n_macros": 0
+      },
+      {
+        "gen": 2,
+        "op": "synth_err_orth_and_adaptive_settle",
+        "dev_score": 0.75,
+        "n_slots": 11,
+        "n_macros": 0
+      },
+      {
+        "gen": 3,
+        "op": "deepen_compositional_search_depth",
+        "dev_score": 0.8,
+        "n_slots": 13,
+        "n_macros": 0
+      }
+    ],
+    "best_unified_diff": "--- a/gen0_self_kernel.py\n+++ b/oss_rsi_best_self_kernel.py\n@@ -1,38 +1,38 @@\n \"\"\"Self-modifiable cognitive kernel (Generation 0 baseline).\"\"\"\n import numpy as np\n \n-\n-def encode_traceback_sensor(text: str, dim: int = 48) -> np.ndarray:\n+def encode_traceback_sensor(text: str, dim: int=48) -> np.ndarray:\n     vec = np.zeros(dim, dtype=np.float64)\n     lines = [ln for ln in text.splitlines() if ln.strip()]\n     n_lines = max(len(lines), 1)\n+    seen = set()\n     for idx in range(n_lines - 1, -1, -1):\n         frac = float(idx) / max(n_lines - 1, 1)\n-        w = 1.0 + 0.0 * frac\n-        raw = f\" {lines[idx]} \".encode(\"utf-8\", errors=\"ignore\")\n+        w = 0.1 + 0.9 * (frac * frac)\n+        raw = f' {lines[idx]} '.encode('utf-8', errors='ignore')\n         for i in range(len(raw) - 2):\n-            tri = raw[i : i + 3]\n-            h = ((2166136261 ^ tri[0]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[1]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[2]) * 16777619) & 0xFFFFFFFF\n-            vec[h % dim] += w if ((h >> 16) & 1) == 0 else -w\n+            tri = raw[i:i + 3]\n+            if tri in seen:\n+                continue\n+            seen.add(tri)\n+            h = (2166136261 ^ tri[0]) * 16777619 & 4294967295\n+            h = (h ^ tri[1]) * 16777619 & 4294967295\n+            h = (h ^ tri[2]) * 16777619 & 4294967295\n+            vec[h % dim] += w if h >> 16 & 1 == 0 else -w\n     vec -= vec.mean()\n     nrm = float(np.linalg.norm(vec))\n-    return (vec / nrm) * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n-\n+    return vec / nrm * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n \n def score_subgoal_drive(active: np.ndarray, w_pre: np.ndarray, goal_fatigue: np.ndarray) -> np.ndarray:\n     return active.copy() - 1.4 * goal_fatigue\n \n-\n def plasticity_policy(x: np.ndarray, s_mat: np.ndarray) -> tuple:\n-    pre = x\n-    adaptive_tag = False\n-    settle_steps = 0\n-    return pre, adaptive_tag, settle_steps\n-\n+    pre = x - s_mat @ x\n+    adaptive_tag = True\n+    settle_steps = 10\n+    return (pre, adaptive_tag, settle_steps)\n \n def search_macro_policy() -> tuple:\n-    max_tok_len = 1\n+    max_tok_len = 2\n     mint_hits = 999\n-    return max_tok_len, mint_hits\n+    return (max_tok_len, mint_hits)\n"
+  },
+  "elapsed_sec": 1045.22
+}

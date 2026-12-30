@@ -1,0 +1,52 @@
+# Virtual environments & caches
+.venv/
+.venv_*/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Datasets, downloaded models, external tools, and binary checkpoints
+data/
+models/
+tools/
+fieldmind/checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.gguf
+
+# Unrelated early prototype directories
+SEED/
+living-seed/
+
+# Local tooling, secrets, OS artifacts, and temporary sandboxes
+.env
+.env.*
+.ai-memory/
+.workbuddy-ai/
+.DS_Store
+rom/llm_config.json
+sandbox/
+fm_*/
+
+# LaTeX build artifacts
+docs/paper/*.aux
+docs/paper/*.bbl
+docs/paper/*.blg
+docs/paper/*.log
+docs/paper/*.out
+docs/paper/*.toc
+docs/paper/*.fls
+docs/paper/*.fdb_latexmk
+docs/paper/*.synctex.gz

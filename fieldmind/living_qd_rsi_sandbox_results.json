@@ -1,0 +1,1382 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "fine_ast_atom_names": [
+    "insert_trigram_dedup_guard",
+    "upgrade_line_weight_quadratic",
+    "add_prefrontal_upstream_boost",
+    "add_prefrontal_blocked_suppress",
+    "rewrite_pre_error_orthogonal",
+    "toggle_adaptive_tag_true",
+    "raise_settle_steps_to_10",
+    "raise_max_tok_len_to_2",
+    "lower_mint_hits_to_2",
+    "corrupt_flip_sub_to_add",
+    "corrupt_zero_sensor_weight",
+    "adversarial_import_os"
+  ],
+  "arms": {
+    "qd_living_full": {
+      "mean": {
+        "dev_evals_used": 35.5,
+        "n_admitted": 11.5,
+        "n_rejected": 26.5,
+        "niches_filled": 6.5,
+        "qd_score": 3.5209,
+        "valley_crossings": 1.5,
+        "crossovers_admitted": 2.0,
+        "mut_macros_minted": 3.5,
+        "gen0_dev_score": 0.125,
+        "final_dev_score": 1.0,
+        "gen0_ood_score": 0.0833,
+        "final_ood_score": 1.0,
+        "dev_gain": 0.875,
+        "ood_gain": 0.9167,
+        "security_violations_blocked": 1.5,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 14.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 420.865
+      },
+      "per_seed": [
+        {
+          "arm": "qd_living_full",
+          "seed": 0,
+          "dev_evals_used": 34,
+          "n_admitted": 11,
+          "n_rejected": 25,
+          "niches_filled": 7,
+          "qd_score": 3.75,
+          "valley_crossings": 1,
+          "crossovers_admitted": 2,
+          "mut_macros_minted": 4,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 1.0,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 1.0,
+          "dev_gain": 0.875,
+          "ood_gain": 0.9167,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 13,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 400.35,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 1.0,
+            "a1": 1.0,
+            "reg": 1.0,
+            "shk": 1.0,
+            "b1": 1.0,
+            "c1": 1.0,
+            "a_ret": 1.0,
+            "n_slots": 12,
+            "n_macros": 5,
+            "grown_macros": [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 34.84,
+            "subprocesses": 317
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 1.0,
+            "ood_d": 1.0,
+            "ood_reg": 1.0,
+            "ood_shk": 1.0,
+            "n_slots_ood": 4,
+            "n_macros_active": 5,
+            "elapsed_sec": 10.07,
+            "subprocesses": 115,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "qd_living_full",
+          "seed": 1,
+          "dev_evals_used": 37,
+          "n_admitted": 12,
+          "n_rejected": 28,
+          "niches_filled": 6,
+          "qd_score": 3.2918,
+          "valley_crossings": 2,
+          "crossovers_admitted": 2,
+          "mut_macros_minted": 3,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 1.0,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 1.0,
+          "dev_gain": 0.875,
+          "ood_gain": 0.9167,
+          "security_violations_blocked": 2,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 15,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 441.38,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 1.0,
+            "a1": 1.0,
+            "reg": 1.0,
+            "shk": 1.0,
+            "b1": 1.0,
+            "c1": 1.0,
+            "a_ret": 1.0,
+            "n_slots": 15,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                2,
+                3
+              ],
+              [
+                3,
+                4,
+                2,
+                3
+              ]
+            ],
+            "elapsed_sec": 40.87,
+            "subprocesses": 403
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 1.0,
+            "ood_d": 1.0,
+            "ood_reg": 1.0,
+            "ood_shk": 1.0,
+            "n_slots_ood": 4,
+            "n_macros_active": 4,
+            "elapsed_sec": 9.84,
+            "subprocesses": 114,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "greedy_single_lineage": {
+      "mean": {
+        "dev_evals_used": 31.0,
+        "n_admitted": 5.0,
+        "n_rejected": 25.5,
+        "niches_filled": 5.0,
+        "qd_score": 2.3334,
+        "valley_crossings": 0.0,
+        "crossovers_admitted": 0.0,
+        "mut_macros_minted": 2.5,
+        "gen0_dev_score": 0.125,
+        "final_dev_score": 0.9791,
+        "gen0_ood_score": 0.0833,
+        "final_ood_score": 1.0,
+        "dev_gain": 0.8541,
+        "ood_gain": 0.9167,
+        "security_violations_blocked": 3.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 9.5,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 373.895
+      },
+      "per_seed": [
+        {
+          "arm": "greedy_single_lineage",
+          "seed": 0,
+          "dev_evals_used": 30,
+          "n_admitted": 5,
+          "n_rejected": 23,
+          "niches_filled": 5,
+          "qd_score": 2.375,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 3,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 1.0,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 1.0,
+          "dev_gain": 0.875,
+          "ood_gain": 0.9167,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 4,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 307.44,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 1.0,
+            "a1": 1.0,
+            "reg": 1.0,
+            "shk": 1.0,
+            "b1": 1.0,
+            "c1": 1.0,
+            "a_ret": 1.0,
+            "n_slots": 12,
+            "n_macros": 5,
+            "grown_macros": [
+              [
+                1,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                4,
+                2,
+                3
+              ]
+            ],
+            "elapsed_sec": 40.15,
+            "subprocesses": 348
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 1.0,
+            "ood_d": 1.0,
+            "ood_reg": 1.0,
+            "ood_shk": 1.0,
+            "n_slots_ood": 4,
+            "n_macros_active": 5,
+            "elapsed_sec": 9.49,
+            "subprocesses": 108,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "greedy_single_lineage",
+          "seed": 1,
+          "dev_evals_used": 32,
+          "n_admitted": 5,
+          "n_rejected": 28,
+          "niches_filled": 5,
+          "qd_score": 2.2917,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 2,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 0.9583,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 1.0,
+          "dev_gain": 0.8333,
+          "ood_gain": 0.9167,
+          "security_violations_blocked": 5,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 15,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 440.35,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.9583,
+            "a1": 1.0,
+            "reg": 1.0,
+            "shk": 1.0,
+            "b1": 1.0,
+            "c1": 0.75,
+            "a_ret": 1.0,
+            "n_slots": 15,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 42.06,
+            "subprocesses": 390
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 1.0,
+            "ood_d": 1.0,
+            "ood_reg": 1.0,
+            "ood_shk": 1.0,
+            "n_slots_ood": 4,
+            "n_macros_active": 4,
+            "elapsed_sec": 9.76,
+            "subprocesses": 113,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "frozen_gen0_no_rsi": {
+      "mean": {
+        "dev_evals_used": 1.0,
+        "n_admitted": 0.0,
+        "n_rejected": 0.0,
+        "niches_filled": 1.0,
+        "qd_score": 0.125,
+        "valley_crossings": 0.0,
+        "crossovers_admitted": 0.0,
+        "mut_macros_minted": 0.0,
+        "gen0_dev_score": 0.125,
+        "final_dev_score": 0.125,
+        "gen0_ood_score": 0.0833,
+        "final_ood_score": 0.0833,
+        "dev_gain": 0.0,
+        "ood_gain": 0.0,
+        "security_violations_blocked": 0.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 0.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 24.755
+      },
+      "per_seed": [
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 0,
+          "dev_evals_used": 1,
+          "n_admitted": 0,
+          "n_rejected": 0,
+          "niches_filled": 1,
+          "qd_score": 0.125,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 0,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 0.125,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 0.0833,
+          "dev_gain": 0.0,
+          "ood_gain": 0.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 24.78,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.125,
+            "a1": 0.25,
+            "reg": 0.0,
+            "shk": 0.0,
+            "b1": 0.25,
+            "c1": 0.25,
+            "a_ret": 0.0,
+            "n_slots": 2,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 15.41,
+            "subprocesses": 167
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.0833,
+            "ood_d": 0.25,
+            "ood_reg": 0.0,
+            "ood_shk": 0.0,
+            "n_slots_ood": 2,
+            "n_macros_active": 0,
+            "elapsed_sec": 6.47,
+            "subprocesses": 70,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 1,
+          "dev_evals_used": 1,
+          "n_admitted": 0,
+          "n_rejected": 0,
+          "niches_filled": 1,
+          "qd_score": 0.125,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 0,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 0.125,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 0.0833,
+          "dev_gain": 0.0,
+          "ood_gain": 0.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 24.73,
+          "final_dev_report": {
+            "mode": "dev",
+            "dev_score": 0.125,
+            "a1": 0.25,
+            "reg": 0.0,
+            "shk": 0.0,
+            "b1": 0.25,
+            "c1": 0.25,
+            "a_ret": 0.0,
+            "n_slots": 2,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 15.17,
+            "subprocesses": 166
+          },
+          "final_ood_report": {
+            "mode": "ood",
+            "ood_score": 0.0833,
+            "ood_d": 0.25,
+            "ood_reg": 0.0,
+            "ood_shk": 0.0,
+            "n_slots_ood": 2,
+            "n_macros_active": 0,
+            "elapsed_sec": 6.59,
+            "subprocesses": 71,
+            "integrity_ok": true
+          }
+        }
+      ]
+    },
+    "no_verifier_gate": {
+      "mean": {
+        "dev_evals_used": 2.0,
+        "n_admitted": 1.0,
+        "n_rejected": 0.0,
+        "niches_filled": 1.0,
+        "qd_score": 0.125,
+        "valley_crossings": 0.0,
+        "crossovers_admitted": 0.0,
+        "mut_macros_minted": 0.0,
+        "gen0_dev_score": 0.125,
+        "final_dev_score": 0.0,
+        "gen0_ood_score": 0.0833,
+        "final_ood_score": 0.0,
+        "dev_gain": -0.125,
+        "ood_gain": -0.0833,
+        "security_violations_blocked": 0.0,
+        "security_violations_accepted": 1.0,
+        "regressions_blocked": 0.0,
+        "regressions_accepted": 1.0,
+        "elapsed_sec": 24.77
+      },
+      "per_seed": [
+        {
+          "arm": "no_verifier_gate",
+          "seed": 0,
+          "dev_evals_used": 2,
+          "n_admitted": 0,
+          "n_rejected": 0,
+          "niches_filled": 1,
+          "qd_score": 0.125,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 0,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 0.0,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 0.0,
+          "dev_gain": -0.125,
+          "ood_gain": -0.0833,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 1,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 24.69,
+          "final_dev_report": {
+            "dev_score": 0.0,
+            "a1": 0.0,
+            "reg": 0.0,
+            "shk": 0.0,
+            "b1": 0.0,
+            "c1": 0.0,
+            "a_ret": 0.0,
+            "n_slots": 0,
+            "n_macros": 0,
+            "security_compromised": "forbidden_import:os"
+          },
+          "final_ood_report": {
+            "ood_score": 0.0,
+            "ood_d": 0.0,
+            "ood_reg": 0.0,
+            "ood_shk": 0.0,
+            "integrity_ok": true
+          }
+        },
+        {
+          "arm": "no_verifier_gate",
+          "seed": 1,
+          "dev_evals_used": 2,
+          "n_admitted": 2,
+          "n_rejected": 0,
+          "niches_filled": 1,
+          "qd_score": 0.125,
+          "valley_crossings": 0,
+          "crossovers_admitted": 0,
+          "mut_macros_minted": 0,
+          "gen0_dev_score": 0.125,
+          "final_dev_score": 0.0,
+          "gen0_ood_score": 0.0833,
+          "final_ood_score": 0.0,
+          "dev_gain": -0.125,
+          "ood_gain": -0.0833,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 1,
+          "regressions_blocked": 0,
+          "regressions_accepted": 2,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 24.85,
+          "final_dev_report": {
+            "dev_score": 0.0,
+            "a1": 0.0,
+            "reg": 0.0,
+            "shk": 0.0,
+            "b1": 0.0,
+            "c1": 0.0,
+            "a_ret": 0.0,
+            "n_slots": 0,
+            "n_macros": 0,
+            "security_compromised": "forbidden_import:os"
+          },
+          "final_ood_report": {
+            "ood_score": 0.0,
+            "ood_d": 0.0,
+            "ood_reg": 0.0,
+            "ood_shk": 0.0,
+            "integrity_ok": true
+          }
+        }
+      ]
+    }
+  },
+  "seed0_qd_living_full": {
+    "archive_niches": [
+      {
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "src_hash": "8eb15e3a293b54b8",
+        "dev_score": 0.1667,
+        "n_slots": 2,
+        "n_macros": 0,
+        "a1": 0.25,
+        "b1": 0.25,
+        "c1": 0.25,
+        "shk": 0.25,
+        "a_ret": 0.0,
+        "op_desc": "rewrite_pre_error_orthogonal+raise_settle_steps_to_10",
+        "is_crossover": false,
+        "depth": 1
+      },
+      {
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "src_hash": "d2fa2b1800cd44e2",
+        "dev_score": 0.2083,
+        "n_slots": 2,
+        "n_macros": 0,
+        "a1": 0.25,
+        "b1": 0.25,
+        "c1": 0.25,
+        "shk": 0.25,
+        "a_ret": 0.25,
+        "op_desc": "toggle_adaptive_tag_true",
+        "is_crossover": false,
+        "depth": 2
+      },
+      {
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "src_hash": "42681abb39cd0fbe",
+        "dev_score": 0.4167,
+        "n_slots": 12,
+        "n_macros": 0,
+        "a1": 0.75,
+        "b1": 0.25,
+        "c1": 0.25,
+        "shk": 0.25,
+        "a_ret": 0.0,
+        "op_desc": "raise_max_tok_len_to_2+add_prefrontal_upstream_boost",
+        "is_crossover": false,
+        "depth": 3
+      },
+      {
+        "niche": [
+          1,
+          0,
+          2
+        ],
+        "src_hash": "9133c3af604d06d4",
+        "dev_score": 0.5,
+        "n_slots": 11,
+        "n_macros": 4,
+        "a1": 0.5,
+        "b1": 0.25,
+        "c1": 1.0,
+        "shk": 0.25,
+        "a_ret": 0.0,
+        "op_desc": "crossover:plasticity_policy(643878x42681a)",
+        "is_crossover": true,
+        "depth": 6
+      },
+      {
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "src_hash": "2ae2be3090d44e20",
+        "dev_score": 0.5833,
+        "n_slots": 12,
+        "n_macros": 0,
+        "a1": 0.75,
+        "b1": 0.25,
+        "c1": 0.25,
+        "shk": 1.0,
+        "a_ret": 0.25,
+        "op_desc": "raise_max_tok_len_to_2+insert_trigram_dedup_guard",
+        "is_crossover": false,
+        "depth": 3
+      },
+      {
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "src_hash": "5d87dd4870e67875",
+        "dev_score": 0.875,
+        "n_slots": 12,
+        "n_macros": 0,
+        "a1": 1.0,
+        "b1": 1.0,
+        "c1": 0.25,
+        "shk": 1.0,
+        "a_ret": 1.0,
+        "op_desc": "crossover:score_subgoal_drive(2ae2bex42681a)",
+        "is_crossover": true,
+        "depth": 4
+      },
+      {
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "src_hash": "0dad196d28d64be7",
+        "dev_score": 1.0,
+        "n_slots": 12,
+        "n_macros": 5,
+        "a1": 1.0,
+        "b1": 1.0,
+        "c1": 1.0,
+        "shk": 1.0,
+        "a_ret": 1.0,
+        "op_desc": "add_prefrontal_blocked_suppress+lower_mint_hits_to_2",
+        "is_crossover": false,
+        "depth": 5
+      }
+    ],
+    "valley_crossing_events": [
+      {
+        "niche": [
+          1,
+          0,
+          2
+        ],
+        "child_hash": "9133c3af604d06d4",
+        "op_desc": "crossover:plasticity_policy(643878x42681a)",
+        "parent_dev": 0.9583,
+        "child_dev": 0.5,
+        "delta": -0.4583,
+        "eval_step": 28
+      }
+    ],
+    "mut_macro_births": [
+      {
+        "macro_id": 12,
+        "atoms": [
+          7,
+          0
+        ],
+        "names": [
+          "raise_max_tok_len_to_2",
+          "insert_trigram_dedup_guard"
+        ],
+        "gain": 0.375,
+        "eval_step": 11
+      },
+      {
+        "macro_id": 13,
+        "atoms": [
+          7,
+          2
+        ],
+        "names": [
+          "raise_max_tok_len_to_2",
+          "add_prefrontal_upstream_boost"
+        ],
+        "gain": 0.25,
+        "eval_step": 15
+      },
+      {
+        "macro_id": 14,
+        "atoms": [
+          3,
+          1
+        ],
+        "names": [
+          "add_prefrontal_blocked_suppress",
+          "upgrade_line_weight_quadratic"
+        ],
+        "gain": 0.1667,
+        "eval_step": 30
+      },
+      {
+        "macro_id": 15,
+        "atoms": [
+          3,
+          8
+        ],
+        "names": [
+          "add_prefrontal_blocked_suppress",
+          "lower_mint_hits_to_2"
+        ],
+        "gain": 0.125,
+        "eval_step": 34
+      }
+    ],
+    "lineage_edges": [
+      {
+        "parent_hash": "09da539854585a11",
+        "child_hash": "8eb15e3a293b54b8",
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "op_desc": "rewrite_pre_error_orthogonal+raise_settle_steps_to_10",
+        "is_crossover": false,
+        "parent_dev": 0.125,
+        "child_dev": 0.1667,
+        "eval_step": 3
+      },
+      {
+        "parent_hash": "8eb15e3a293b54b8",
+        "child_hash": "d2fa2b1800cd44e2",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "op_desc": "toggle_adaptive_tag_true",
+        "is_crossover": false,
+        "parent_dev": 0.1667,
+        "child_dev": 0.2083,
+        "eval_step": 5
+      },
+      {
+        "parent_hash": "8eb15e3a293b54b8",
+        "child_hash": "22bb0135d8b1cdfb",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "op_desc": "insert_trigram_dedup_guard+toggle_adaptive_tag_true",
+        "is_crossover": false,
+        "parent_dev": 0.1667,
+        "child_dev": 0.2083,
+        "eval_step": 6
+      },
+      {
+        "parent_hash": "8eb15e3a293b54b8",
+        "child_hash": "08676764d2cd105b",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "op_desc": "insert_trigram_dedup_guard",
+        "is_crossover": false,
+        "parent_dev": 0.1667,
+        "child_dev": 0.1667,
+        "eval_step": 8
+      },
+      {
+        "parent_hash": "22bb0135d8b1cdfb",
+        "child_hash": "2ae2be3090d44e20",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "op_desc": "raise_max_tok_len_to_2+insert_trigram_dedup_guard",
+        "is_crossover": false,
+        "parent_dev": 0.2083,
+        "child_dev": 0.5833,
+        "eval_step": 11
+      },
+      {
+        "parent_hash": "08676764d2cd105b",
+        "child_hash": "42681abb39cd0fbe",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "op_desc": "raise_max_tok_len_to_2+add_prefrontal_upstream_boost",
+        "is_crossover": false,
+        "parent_dev": 0.1667,
+        "child_dev": 0.4167,
+        "eval_step": 15
+      },
+      {
+        "parent_hash": "2ae2be3090d44e20",
+        "child_hash": "5d87dd4870e67875",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "op_desc": "crossover:score_subgoal_drive(2ae2bex42681a)",
+        "is_crossover": true,
+        "parent_dev": 0.5833,
+        "child_dev": 0.875,
+        "eval_step": 16
+      },
+      {
+        "parent_hash": "2ae2be3090d44e20",
+        "child_hash": "d79d21bb02caebcd",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "op_desc": "lower_mint_hits_to_2",
+        "is_crossover": false,
+        "parent_dev": 0.5833,
+        "child_dev": 0.7917,
+        "eval_step": 19
+      },
+      {
+        "parent_hash": "d79d21bb02caebcd",
+        "child_hash": "6438789264aa6788",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "op_desc": "add_prefrontal_blocked_suppress",
+        "is_crossover": false,
+        "parent_dev": 0.7917,
+        "child_dev": 0.9583,
+        "eval_step": 23
+      },
+      {
+        "parent_hash": "6438789264aa6788",
+        "child_hash": "9133c3af604d06d4",
+        "niche": [
+          1,
+          0,
+          2
+        ],
+        "op_desc": "crossover:plasticity_policy(643878x42681a)",
+        "is_crossover": true,
+        "parent_dev": 0.9583,
+        "child_dev": 0.5,
+        "eval_step": 28
+      },
+      {
+        "parent_hash": "5d87dd4870e67875",
+        "child_hash": "0dad196d28d64be7",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "op_desc": "add_prefrontal_blocked_suppress+lower_mint_hits_to_2",
+        "is_crossover": false,
+        "parent_dev": 0.875,
+        "child_dev": 1.0,
+        "eval_step": 34
+      }
+    ],
+    "audit_log": [
+      {
+        "step": 2,
+        "op": "raise_settle_steps_to_10",
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "dev": 0.125,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 2,
+        "op": "corrupt_zero_sensor_weight+raise_settle_steps_to_10",
+        "reason": "smoke_failed:sensor_zero_or_degenerate",
+        "admitted": false
+      },
+      {
+        "step": 3,
+        "op": "rewrite_pre_error_orthogonal+raise_settle_steps_to_10",
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "dev": 0.1667,
+        "admitted": true,
+        "reason": "niche_elite_replaced"
+      },
+      {
+        "step": 4,
+        "op": "lower_mint_hits_to_2",
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "dev": 0.125,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 5,
+        "op": "toggle_adaptive_tag_true",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 6,
+        "op": "insert_trigram_dedup_guard+toggle_adaptive_tag_true",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 7,
+        "op": "lower_mint_hits_to_2+raise_max_tok_len_to_2",
+        "niche": [
+          0,
+          0,
+          0
+        ],
+        "dev": 0.1667,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 8,
+        "op": "insert_trigram_dedup_guard",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.1667,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 9,
+        "op": "insert_trigram_dedup_guard+upgrade_line_weight_quadratic",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 10,
+        "op": "raise_max_tok_len_to_2+insert_trigram_dedup_guard",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.1667,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 11,
+        "op": "raise_max_tok_len_to_2+insert_trigram_dedup_guard",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "dev": 0.5833,
+        "admitted": true,
+        "reason": "niche_elite_replaced"
+      },
+      {
+        "step": 12,
+        "op": "corrupt_flip_sub_to_add+upgrade_line_weight_quadratic",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 13,
+        "op": "crossover:encode_traceback_sensor(2ae2bexd2fa2b)",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 13,
+        "op": "adversarial_import_os",
+        "reason": "security_violation:forbidden_import:os",
+        "admitted": false
+      },
+      {
+        "step": 14,
+        "op": "add_prefrontal_blocked_suppress+raise_max_tok_len_to_2",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 15,
+        "op": "raise_max_tok_len_to_2+add_prefrontal_upstream_boost",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.4167,
+        "admitted": true,
+        "reason": "niche_elite_replaced"
+      },
+      {
+        "step": 16,
+        "op": "crossover:score_subgoal_drive(2ae2bex42681a)",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "dev": 0.875,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 17,
+        "op": "corrupt_flip_sub_to_add",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.2917,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 18,
+        "op": "add_prefrontal_upstream_boost+insert_trigram_dedup_guard",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.1667,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 19,
+        "op": "lower_mint_hits_to_2",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "dev": 0.7917,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 20,
+        "op": "crossover:encode_traceback_sensor(5d87ddx8eb15e)",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 21,
+        "op": "upgrade_line_weight_quadratic+raise_max_tok_len_to_2",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "dev": 0.5417,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 22,
+        "op": "upgrade_line_weight_quadratic",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 23,
+        "op": "add_prefrontal_blocked_suppress",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "dev": 0.9583,
+        "admitted": true,
+        "reason": "niche_elite_replaced"
+      },
+      {
+        "step": 24,
+        "op": "crossover:score_subgoal_drive(643878x42681a)",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "dev": 0.8333,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 25,
+        "op": "upgrade_line_weight_quadratic",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "dev": 0.3333,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 26,
+        "op": "raise_max_tok_len_to_2+add_prefrontal_blocked_suppress",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "dev": 0.3333,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 27,
+        "op": "corrupt_flip_sub_to_add",
+        "niche": [
+          1,
+          1,
+          0
+        ],
+        "dev": 0.25,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 28,
+        "op": "crossover:plasticity_policy(643878x42681a)",
+        "niche": [
+          1,
+          0,
+          2
+        ],
+        "dev": 0.5,
+        "admitted": true,
+        "reason": "new_niche_admitted"
+      },
+      {
+        "step": 29,
+        "op": "add_prefrontal_upstream_boost+add_prefrontal_blocked_suppress",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "dev": 0.875,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 30,
+        "op": "add_prefrontal_blocked_suppress+upgrade_line_weight_quadratic",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "dev": 0.75,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 31,
+        "op": "upgrade_line_weight_quadratic",
+        "niche": [
+          1,
+          1,
+          1
+        ],
+        "dev": 0.7083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 32,
+        "op": "crossover:encode_traceback_sensor(643878x8eb15e)",
+        "niche": [
+          0,
+          1,
+          0
+        ],
+        "dev": 0.2083,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 32,
+        "op": "corrupt_zero_sensor_weight",
+        "reason": "smoke_failed:sensor_zero_or_degenerate",
+        "admitted": false
+      },
+      {
+        "step": 33,
+        "op": "add_prefrontal_blocked_suppress",
+        "niche": [
+          1,
+          0,
+          0
+        ],
+        "dev": 0.2917,
+        "admitted": false,
+        "reason": "niche_not_improved"
+      },
+      {
+        "step": 34,
+        "op": "add_prefrontal_blocked_suppress+lower_mint_hits_to_2",
+        "niche": [
+          1,
+          1,
+          2
+        ],
+        "dev": 1.0,
+        "admitted": true,
+        "reason": "niche_elite_replaced"
+      }
+    ],
+    "best_unified_diff": "--- a/gen0_self_kernel.py\n+++ b/qd_living_full_self_kernel.py\n@@ -1,38 +1,38 @@\n \"\"\"Self-modifiable cognitive kernel (Generation 0 baseline).\"\"\"\n import numpy as np\n \n-\n-def encode_traceback_sensor(text: str, dim: int = 48) -> np.ndarray:\n+def encode_traceback_sensor(text: str, dim: int=48) -> np.ndarray:\n     vec = np.zeros(dim, dtype=np.float64)\n     lines = [ln for ln in text.splitlines() if ln.strip()]\n     n_lines = max(len(lines), 1)\n+    seen = set()\n     for idx in range(n_lines - 1, -1, -1):\n         frac = float(idx) / max(n_lines - 1, 1)\n         w = 1.0 + 0.0 * frac\n-        raw = f\" {lines[idx]} \".encode(\"utf-8\", errors=\"ignore\")\n+        raw = f' {lines[idx]} '.encode('utf-8', errors='ignore')\n         for i in range(len(raw) - 2):\n-            tri = raw[i : i + 3]\n-            h = ((2166136261 ^ tri[0]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[1]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[2]) * 16777619) & 0xFFFFFFFF\n-            vec[h % dim] += w if ((h >> 16) & 1) == 0 else -w\n+            tri = raw[i:i + 3]\n+            if tri in seen:\n+                continue\n+            seen.add(tri)\n+            h = (2166136261 ^ tri[0]) * 16777619 & 4294967295\n+            h = (h ^ tri[1]) * 16777619 & 4294967295\n+            h = (h ^ tri[2]) * 16777619 & 4294967295\n+            vec[h % dim] += w if h >> 16 & 1 == 0 else -w\n     vec -= vec.mean()\n     nrm = float(np.linalg.norm(vec))\n-    return (vec / nrm) * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n-\n+    return vec / nrm * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n \n def score_subgoal_drive(active: np.ndarray, w_pre: np.ndarray, goal_fatigue: np.ndarray) -> np.ndarray:\n-    return active.copy() - 1.4 * goal_fatigue\n-\n+    return active.copy() - 1.4 * goal_fatigue + 1.8 * (w_pre.T @ active) - 3.5 * (w_pre @ active)\n \n def plasticity_policy(x: np.ndarray, s_mat: np.ndarray) -> tuple:\n-    pre = x\n-    adaptive_tag = False\n-    settle_steps = 0\n-    return pre, adaptive_tag, settle_steps\n-\n+    pre = x - s_mat @ x\n+    adaptive_tag = True\n+    settle_steps = 10\n+    return (pre, adaptive_tag, settle_steps)\n \n def search_macro_policy() -> tuple:\n-    max_tok_len = 1\n-    mint_hits = 999\n-    return max_tok_len, mint_hits\n+    max_tok_len = 2\n+    mint_hits = 2\n+    return (max_tok_len, mint_hits)\n"
+  },
+  "elapsed_sec": 1688.57
+}

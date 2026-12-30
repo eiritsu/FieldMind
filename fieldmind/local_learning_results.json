@@ -1,0 +1,112 @@
+{
+  "device": "mps",
+  "total_seconds": 129.21,
+  "exp_b1_gradient_equivalence": {
+    "SymmetricEP": {
+      "W1": 0.99584,
+      "W2": 0.99788,
+      "W3": 0.99974,
+      "b1": 0.99665,
+      "b2": 0.99834,
+      "b3": 0.99984
+    },
+    "OneSidedCHL": {
+      "W1": 0.99164,
+      "W2": 0.99198,
+      "W3": 0.98981,
+      "b1": 0.98755,
+      "b2": 0.99512,
+      "b3": 0.99899
+    },
+    "PureHebbian": {
+      "W1": -0.01583,
+      "W2": -0.02063,
+      "W3": 0.1987,
+      "b1": -0.02815,
+      "b2": -0.0172,
+      "b3": 0.1765
+    }
+  },
+  "exp_b2_logic": {
+    "train_n": 1200,
+    "test_n": 360,
+    "LinearBaseline": {
+      "test_acc": 0.2944,
+      "uses_backprop": true
+    },
+    "PureHebbian": {
+      "test_acc": 0.2722,
+      "uses_backprop": false
+    },
+    "OneSidedCHL": {
+      "test_acc": 0.2444,
+      "uses_backprop": false
+    },
+    "SymmetricEP": {
+      "test_acc": 0.8917,
+      "uses_backprop": false
+    },
+    "BackpropMLP": {
+      "test_acc": 0.9833,
+      "uses_backprop": true
+    }
+  },
+  "exp_b2_chinese": {
+    "train_n": 1683,
+    "test_n": 36,
+    "PureHebbian": {
+      "test_acc": 0.4444,
+      "contra_auroc": 0.2808,
+      "uses_backprop": false
+    },
+    "OneSidedCHL": {
+      "test_acc": 0.4167,
+      "contra_auroc": 0.9269,
+      "uses_backprop": false
+    },
+    "SymmetricEP": {
+      "test_acc": 0.5,
+      "contra_auroc": 0.9385,
+      "uses_backprop": false
+    },
+    "BackpropMLP": {
+      "test_acc": 0.4444,
+      "contra_auroc": 0.9231,
+      "uses_backprop": true
+    }
+  },
+  "exp_b3_continual_learning": {
+    "BackpropSGD": {
+      "task1_before": 0.9792,
+      "task1_after": 0.0667,
+      "task2_after": 0.9667,
+      "forgetting": 0.9125,
+      "joint_4class_acc": 0.5167,
+      "uses_backprop": true
+    },
+    "PlainSymmetricEP": {
+      "task1_before": 0.9958,
+      "task1_after": 0.0,
+      "task2_after": 0.9792,
+      "forgetting": 0.9958,
+      "joint_4class_acc": 0.4896,
+      "uses_backprop": false
+    },
+    "LocalConsolidatedEP": {
+      "task1_before": 0.9875,
+      "task1_after": 0.1792,
+      "task2_after": 0.8958,
+      "forgetting": 0.8083,
+      "joint_4class_acc": 0.5375,
+      "uses_backprop": false
+    },
+    "EmotionLocalEP_Hopfield": {
+      "task1_before": 0.9875,
+      "task1_after": 0.8833,
+      "task2_after": 0.7625,
+      "forgetting": 0.1042,
+      "joint_4class_acc": 0.8229,
+      "uses_backprop": false
+    }
+  }
+}

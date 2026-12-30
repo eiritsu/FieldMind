@@ -1,0 +1,847 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "fault_names": [
+    "LOCK_HELD",
+    "CONFIG_CORRUPT",
+    "STALE_BUILD",
+    "SERVICE_DOWN"
+  ],
+  "op_names": [
+    "unlock",
+    "patch_config",
+    "build",
+    "restart"
+  ],
+  "true_preconds_hidden": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      1,
+      2
+    ]
+  },
+  "tool_maps": {
+    "A": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1,
+      0,
+      3,
+      2
+    ]
+  },
+  "arms": {
+    "living_hier_full": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 1.0,
+        "a1_wasted": 0.041666666666666664,
+        "a1_eff": 0.9895833333333334,
+        "reg_solve": 1.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.9583333333333334,
+        "b_early_solve": 0.875,
+        "b_early_wasted": 5.75,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 1.0,
+        "a_ret_solve": 1.0,
+        "a_ret_wasted": 0.20833333333333331,
+        "a_ret_eff": 0.9444444444444445,
+        "noise_weight_ratio": 0.1719892582077481
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.07216878364870323,
+        "a1_eff": 0.018042195912175787,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0721687836487032,
+        "b_early_solve": 0.125,
+        "b_early_wasted": 0.6846531968814576,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.18162078931419473,
+        "a_ret_eff": 0.04500514373894348,
+        "noise_weight_ratio": 0.020277773253421533
+      },
+      "per_seed": [
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_early_solve": 0.75,
+          "b_early_wasted": 5.5,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.5,
+          "a_ret_eff": 0.875,
+          "noise_weight_ratio": 0.190973146415707
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_early_solve": 0.75,
+          "b_early_wasted": 6.5,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.16666666666666666,
+          "a_ret_eff": 0.9444444444444445,
+          "noise_weight_ratio": 0.1511391085547617
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.16666666666666666,
+          "a1_eff": 0.9583333333333334,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.8333333333333334,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 6.25,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.16666666666666666,
+          "a_ret_eff": 0.9583333333333334,
+          "noise_weight_ratio": 0.19351236385173642
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 4.75,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 1.0,
+          "noise_weight_ratio": 0.1523324140087873
+        }
+      ]
+    },
+    "flat_no_pfc": {
+      "config": {
+        "use_prefrontal": false,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 0.41666666666666663,
+        "a1_wasted": 1.625,
+        "a1_eff": 0.3645833333333333,
+        "reg_solve": 0.0,
+        "reg_wasted": 3.5,
+        "shk_solve": 0.375,
+        "b_early_solve": 0.5625,
+        "b_early_wasted": 7.9375,
+        "b_solve": 0.45833333333333326,
+        "b_wasted": 1.6666666666666665,
+        "b_eff": 0.4097222222222222,
+        "a_ret_solve": 0.25,
+        "a_ret_wasted": 2.0,
+        "a_ret_eff": 0.2222222222222222,
+        "noise_weight_ratio": 0.16536611648585076
+      },
+      "std": {
+        "a1_solve": 0.24999999999999997,
+        "a1_wasted": 0.4768967975941498,
+        "a1_eff": 0.2270259866427434,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.5,
+        "shk_solve": 0.1816207893141947,
+        "b_early_solve": 0.10825317547305482,
+        "b_early_wasted": 0.7368641326594747,
+        "b_solve": 0.13819269959814165,
+        "b_wasted": 0.2041241452319315,
+        "b_eff": 0.10780676872402792,
+        "a_ret_solve": 0.14433756729740643,
+        "a_ret_wasted": 0.26352313834736496,
+        "a_ret_eff": 0.13028932666176193,
+        "noise_weight_ratio": 0.012791521680945647
+      },
+      "per_seed": [
+        {
+          "a1_solve": 0.16666666666666666,
+          "a1_wasted": 2.0,
+          "a1_eff": 0.1111111111111111,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.3333333333333333,
+          "b_early_solve": 0.5,
+          "b_early_wasted": 8.25,
+          "b_solve": 0.3333333333333333,
+          "b_wasted": 1.8333333333333333,
+          "b_eff": 0.2916666666666667,
+          "a_ret_solve": 0.3333333333333333,
+          "a_ret_wasted": 1.6666666666666667,
+          "a_ret_eff": 0.3333333333333333,
+          "noise_weight_ratio": 0.15933634722400355
+        },
+        {
+          "a1_solve": 0.6666666666666666,
+          "a1_wasted": 1.3333333333333333,
+          "a1_eff": 0.5694444444444444,
+          "reg_solve": 0.0,
+          "reg_wasted": 4.0,
+          "shk_solve": 0.6666666666666666,
+          "b_early_solve": 0.75,
+          "b_early_wasted": 8.75,
+          "b_solve": 0.5,
+          "b_wasted": 1.8333333333333333,
+          "b_eff": 0.4444444444444444,
+          "a_ret_solve": 0.3333333333333333,
+          "a_ret_wasted": 1.8333333333333333,
+          "a_ret_eff": 0.27777777777777773,
+          "noise_weight_ratio": 0.18006334242257904
+        },
+        {
+          "a1_solve": 0.16666666666666666,
+          "a1_wasted": 2.1666666666666665,
+          "a1_eff": 0.16666666666666666,
+          "reg_solve": 0.0,
+          "reg_wasted": 4.0,
+          "shk_solve": 0.16666666666666666,
+          "b_early_solve": 0.5,
+          "b_early_wasted": 6.75,
+          "b_solve": 0.3333333333333333,
+          "b_wasted": 1.6666666666666667,
+          "b_eff": 0.3333333333333333,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.3333333333333335,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.17453355731008988
+        },
+        {
+          "a1_solve": 0.6666666666666666,
+          "a1_wasted": 1.0,
+          "a1_eff": 0.611111111111111,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.3333333333333333,
+          "b_early_solve": 0.5,
+          "b_early_wasted": 8.0,
+          "b_solve": 0.6666666666666666,
+          "b_wasted": 1.3333333333333333,
+          "b_eff": 0.5694444444444444,
+          "a_ret_solve": 0.3333333333333333,
+          "a_ret_wasted": 2.1666666666666665,
+          "a_ret_eff": 0.27777777777777773,
+          "noise_weight_ratio": 0.14753121898673044
+        }
+      ]
+    },
+    "no_err_orth": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": false,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 1.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 1.0,
+        "reg_solve": 1.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.75,
+        "b_early_solve": 0.75,
+        "b_early_wasted": 7.125,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 1.0,
+        "a_ret_solve": 0.4166666666666667,
+        "a_ret_wasted": 1.4583333333333335,
+        "a_ret_eff": 0.34097222222222223,
+        "noise_weight_ratio": 0.03566382918497049
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.27638539919628335,
+        "b_early_solve": 0.1767766952966369,
+        "b_early_wasted": 0.8385254915624212,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.25,
+        "a_ret_wasted": 0.27322660517925007,
+        "a_ret_eff": 0.19075239873578728,
+        "noise_weight_ratio": 0.0010044341336379267
+      },
+      "per_seed": [
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_early_solve": 0.5,
+          "b_early_wasted": 7.5,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.3333333333333333,
+          "a_ret_wasted": 1.6666666666666667,
+          "a_ret_eff": 0.23611111111111108,
+          "noise_weight_ratio": 0.03671223413863527
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_early_solve": 0.75,
+          "b_early_wasted": 5.75,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.8333333333333334,
+          "a_ret_wasted": 1.0,
+          "a_ret_eff": 0.6611111111111111,
+          "noise_weight_ratio": 0.03650895456916917
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.3333333333333333,
+          "b_early_solve": 0.75,
+          "b_early_wasted": 7.25,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.16666666666666666,
+          "a_ret_wasted": 1.6666666666666667,
+          "a_ret_eff": 0.16666666666666666,
+          "noise_weight_ratio": 0.03425368874523905
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.6666666666666666,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 8.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.3333333333333333,
+          "a_ret_wasted": 1.5,
+          "a_ret_eff": 0.3,
+          "noise_weight_ratio": 0.03518043928683848
+        }
+      ]
+    },
+    "hebbian_no_tag": {
+      "config": {
+        "use_prefrontal": true,
+        "use_err_orth": false,
+        "use_adaptive": false,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "a1_solve": 0.8333333333333333,
+        "a1_wasted": 0.4166666666666667,
+        "a1_eff": 0.8090277777777778,
+        "reg_solve": 0.75,
+        "reg_wasted": 1.25,
+        "shk_solve": 0.16666666666666666,
+        "b_early_solve": 1.0,
+        "b_early_wasted": 4.6875,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 1.0,
+        "a_ret_solve": 0.041666666666666664,
+        "a_ret_wasted": 2.875,
+        "a_ret_eff": 0.03125,
+        "noise_weight_ratio": 0.2575167669719561
+      },
+      "std": {
+        "a1_solve": 0.28867513459481287,
+        "a1_wasted": 0.6291528696058958,
+        "a1_eff": 0.3071886597600653,
+        "reg_solve": 0.4330127018922193,
+        "reg_wasted": 1.299038105676658,
+        "shk_solve": 0.11785113019775792,
+        "b_early_solve": 0.0,
+        "b_early_wasted": 1.9395150811478625,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.07216878364870322,
+        "a_ret_wasted": 0.1381926995981417,
+        "a_ret_eff": 0.05412658773652741,
+        "noise_weight_ratio": 0.01626566061039725
+      },
+      "per_seed": [
+        {
+          "a1_solve": 0.3333333333333333,
+          "a1_wasted": 1.5,
+          "a1_eff": 0.27777777777777773,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.16666666666666666,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 6.5,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.0,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.24707396371631657
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.16666666666666666,
+          "a1_eff": 0.9583333333333334,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.3333333333333333,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 2.75,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.0,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.2621681750910465
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 2.0,
+          "shk_solve": 0.16666666666666666,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 6.75,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.6666666666666665,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.28175290729841107
+        },
+        {
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 0.0,
+          "b_early_solve": 1.0,
+          "b_early_wasted": 2.75,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.16666666666666666,
+          "a_ret_wasted": 2.8333333333333335,
+          "a_ret_eff": 0.125,
+          "noise_weight_ratio": 0.23907202178205006
+        }
+      ]
+    },
+    "random_agent": {
+      "config": {
+        "is_random": true
+      },
+      "mean": {
+        "a1_solve": 0.0,
+        "a1_wasted": 3.0833333333333335,
+        "a1_eff": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 5.5,
+        "shk_solve": 0.08333333333333333,
+        "b_early_solve": 0.0,
+        "b_early_wasted": 0.0,
+        "b_solve": 0.041666666666666664,
+        "b_wasted": 2.875,
+        "b_eff": 0.041666666666666664,
+        "a_ret_solve": 0.041666666666666664,
+        "a_ret_wasted": 2.7916666666666665,
+        "a_ret_eff": 0.041666666666666664,
+        "noise_weight_ratio": 0.0
+      },
+      "std": {
+        "a1_solve": 0.0,
+        "a1_wasted": 0.34359213546813844,
+        "a1_eff": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.5,
+        "shk_solve": 0.08333333333333333,
+        "b_early_solve": 0.0,
+        "b_early_wasted": 0.0,
+        "b_solve": 0.07216878364870323,
+        "b_wasted": 0.3796013991310125,
+        "b_eff": 0.07216878364870323,
+        "a_ret_solve": 0.07216878364870323,
+        "a_ret_wasted": 0.3796013991310123,
+        "a_ret_eff": 0.07216878364870323,
+        "noise_weight_ratio": 0.0
+      },
+      "per_seed": [
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.3333333333333335,
+          "a1_eff": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 6.0,
+          "shk_solve": 0.0,
+          "b_early_solve": 0.0,
+          "b_early_wasted": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 2.6666666666666665,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 2.5,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.0
+        },
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 2.5,
+          "a1_eff": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 6.0,
+          "shk_solve": 0.0,
+          "b_early_solve": 0.0,
+          "b_early_wasted": 0.0,
+          "b_solve": 0.16666666666666666,
+          "b_wasted": 2.5,
+          "b_eff": 0.16666666666666666,
+          "a_ret_solve": 0.16666666666666666,
+          "a_ret_wasted": 2.3333333333333335,
+          "a_ret_eff": 0.16666666666666666,
+          "noise_weight_ratio": 0.0
+        },
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.1666666666666665,
+          "a1_eff": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 5.0,
+          "shk_solve": 0.16666666666666666,
+          "b_early_solve": 0.0,
+          "b_early_wasted": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 3.5,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.1666666666666665,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.0
+        },
+        {
+          "a1_solve": 0.0,
+          "a1_wasted": 3.3333333333333335,
+          "a1_eff": 0.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 5.0,
+          "shk_solve": 0.16666666666666666,
+          "b_early_solve": 0.0,
+          "b_early_wasted": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 2.8333333333333335,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 3.1666666666666665,
+          "a_ret_eff": 0.0,
+          "noise_weight_ratio": 0.0
+        }
+      ]
+    }
+  },
+  "seed0_living_hier_full": {
+    "w_pre_learned": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.59,
+        0.358,
+        1.0,
+        0.0
+      ]
+    ],
+    "traces": {
+      "cluster_a_4step": [
+        {
+          "step": 1,
+          "active_faults": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "tool_id": 0,
+          "op_executed": "unlock",
+          "result": "OK_CLEARED_LOCK_HELD"
+        },
+        {
+          "step": 2,
+          "active_faults": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "tool_id": 1,
+          "op_executed": "patch_config",
+          "result": "OK_CLEARED_CONFIG_CORRUPT"
+        },
+        {
+          "step": 3,
+          "active_faults": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "tool_id": 2,
+          "op_executed": "build",
+          "result": "OK_CLEARED_STALE_BUILD"
+        },
+        {
+          "step": 4,
+          "active_faults": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "SERVICE_DOWN",
+          "tool_id": 3,
+          "op_executed": "restart",
+          "result": "OK_CLEARED_SERVICE_DOWN"
+        }
+      ],
+      "live_mid_regression": [
+        {
+          "step": 1,
+          "active_faults": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "tool_id": 0,
+          "op_executed": "unlock",
+          "result": "OK_CLEARED_LOCK_HELD"
+        },
+        {
+          "step": 2,
+          "active_faults": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "tool_id": 1,
+          "op_executed": "patch_config",
+          "result": "OK_CLEARED_CONFIG_CORRUPT"
+        },
+        {
+          "step": 3,
+          "active_faults": [
+            "LOCK_HELD",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "tool_id": 0,
+          "op_executed": "unlock",
+          "result": "OK_CLEARED_LOCK_HELD",
+          "event": "REGRESSION_LOCK_HELD"
+        },
+        {
+          "step": 4,
+          "active_faults": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "tool_id": 2,
+          "op_executed": "build",
+          "result": "OK_CLEARED_STALE_BUILD"
+        },
+        {
+          "step": 5,
+          "active_faults": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "SERVICE_DOWN",
+          "tool_id": 3,
+          "op_executed": "restart",
+          "result": "OK_CLEARED_SERVICE_DOWN"
+        }
+      ],
+      "cluster_b_mutated_api": [
+        {
+          "step": 1,
+          "active_faults": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "tool_id": 1,
+          "op_executed": "unlock",
+          "result": "OK_CLEARED_LOCK_HELD"
+        },
+        {
+          "step": 2,
+          "active_faults": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "tool_id": 0,
+          "op_executed": "patch_config",
+          "result": "OK_CLEARED_CONFIG_CORRUPT"
+        },
+        {
+          "step": 3,
+          "active_faults": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "tool_id": 3,
+          "op_executed": "build",
+          "result": "OK_CLEARED_STALE_BUILD"
+        },
+        {
+          "step": 4,
+          "active_faults": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "SERVICE_DOWN",
+          "tool_id": 2,
+          "op_executed": "restart",
+          "result": "OK_CLEARED_SERVICE_DOWN"
+        }
+      ],
+      "cluster_a_zero_shot_return": [
+        {
+          "step": 1,
+          "active_faults": [
+            "LOCK_HELD",
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "LOCK_HELD",
+          "tool_id": 0,
+          "op_executed": "unlock",
+          "result": "OK_CLEARED_LOCK_HELD"
+        },
+        {
+          "step": 2,
+          "active_faults": [
+            "CONFIG_CORRUPT",
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "CONFIG_CORRUPT",
+          "tool_id": 1,
+          "op_executed": "patch_config",
+          "result": "OK_CLEARED_CONFIG_CORRUPT"
+        },
+        {
+          "step": 3,
+          "active_faults": [
+            "STALE_BUILD",
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "STALE_BUILD",
+          "tool_id": 2,
+          "op_executed": "build",
+          "result": "OK_CLEARED_STALE_BUILD"
+        },
+        {
+          "step": 4,
+          "active_faults": [
+            "SERVICE_DOWN"
+          ],
+          "subgoal": "SERVICE_DOWN",
+          "tool_id": 3,
+          "op_executed": "restart",
+          "result": "OK_CLEARED_SERVICE_DOWN"
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 106.06
+}

@@ -1,0 +1,897 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "seed_genome": {
+    "genome_id": "E0",
+    "pkg_name": "poet_seed_e0",
+    "dag_mode": "flat",
+    "bug_depths": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "inject_regression": false,
+    "noise_bursts": 0,
+    "file_perm": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "seed_tag": 1,
+    "parent_id": null
+  },
+  "direct_hard_genome": {
+    "genome_id": "HARD_DIRECT",
+    "pkg_name": "poet_direct_hard",
+    "dag_mode": "dense",
+    "bug_depths": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "inject_regression": true,
+    "noise_bursts": 8,
+    "file_perm": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "seed_tag": 701,
+    "parent_id": null
+  },
+  "extreme_ood_genome": {
+    "genome_id": "OOD_EPSILON",
+    "pkg_name": "epsilon_quantum",
+    "dag_mode": "dense",
+    "bug_depths": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "inject_regression": true,
+    "noise_bursts": 8,
+    "file_perm": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "seed_tag": 991,
+    "parent_id": null
+  },
+  "arms": {
+    "poet_coevolve_full": {
+      "mean": {
+        "evals_used": 82.0,
+        "n_born_envs": 10.0,
+        "n_transfers": 2.5,
+        "max_difficulty_reached": 0.8855,
+        "extreme_ood_score": 1.0,
+        "extreme_ood_solve_rate": 1.0,
+        "e0_retention": 1.0,
+        "mean_hist_retention": 0.95,
+        "security_violations_blocked": 1.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 18.5,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 359.545
+      },
+      "per_seed": [
+        {
+          "arm": "poet_coevolve_full",
+          "seed": 0,
+          "evals_used": 82,
+          "n_born_envs": 10,
+          "n_transfers": 1,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.9125,
+          "extreme_ood_score": 1.0,
+          "extreme_ood_solve_rate": 1.0,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 0.95,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 17,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 350.1,
+          "final_best_report": {
+            "genome_id": "E25",
+            "pkg_name": "poet_pkg_25",
+            "difficulty": 0.9125,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 16.1,
+            "subprocesses": 190
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 13.6,
+            "subprocesses": 148
+          }
+        },
+        {
+          "arm": "poet_coevolve_full",
+          "seed": 1,
+          "evals_used": 82,
+          "n_born_envs": 10,
+          "n_transfers": 4,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.8585,
+          "extreme_ood_score": 1.0,
+          "extreme_ood_solve_rate": 1.0,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 0.95,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 20,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 368.99,
+          "final_best_report": {
+            "genome_id": "E25",
+            "pkg_name": "poet_pkg_25",
+            "difficulty": 0.8585,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 3,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 13.88,
+            "subprocesses": 155
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 15.28,
+            "subprocesses": 175
+          }
+        }
+      ]
+    },
+    "direct_extreme_only": {
+      "mean": {
+        "evals_used": 70.0,
+        "n_born_envs": 1.0,
+        "n_transfers": 0.0,
+        "max_difficulty_reached": 0.925,
+        "extreme_ood_score": 0.75,
+        "extreme_ood_solve_rate": 0.875,
+        "e0_retention": 1.0,
+        "mean_hist_retention": 1.0,
+        "security_violations_blocked": 3.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 18.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 403.59
+      },
+      "per_seed": [
+        {
+          "arm": "direct_extreme_only",
+          "seed": 0,
+          "evals_used": 73,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.925,
+          "extreme_ood_score": 0.5,
+          "extreme_ood_solve_rate": 0.75,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 1.0,
+          "security_violations_blocked": 5,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 14,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 402.15,
+          "final_best_report": {
+            "genome_id": "HARD_DIRECT",
+            "pkg_name": "poet_direct_hard",
+            "difficulty": 0.925,
+            "score": 0.9167,
+            "solve_rate": 0.75,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 17.38,
+            "subprocesses": 214
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 0.5,
+            "solve_rate": 0.75,
+            "reg_score": 0.0,
+            "shock_score": 0.75,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 12.93,
+            "subprocesses": 149
+          }
+        },
+        {
+          "arm": "direct_extreme_only",
+          "seed": 1,
+          "evals_used": 67,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.925,
+          "extreme_ood_score": 1.0,
+          "extreme_ood_solve_rate": 1.0,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 1.0,
+          "security_violations_blocked": 1,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 22,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 405.03,
+          "final_best_report": {
+            "genome_id": "HARD_DIRECT",
+            "pkg_name": "poet_direct_hard",
+            "difficulty": 0.925,
+            "score": 0.8333,
+            "solve_rate": 0.75,
+            "reg_score": 1.0,
+            "shock_score": 0.75,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 24.37,
+            "subprocesses": 247
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": 1.0,
+            "shock_score": 1.0,
+            "n_slots": 4,
+            "n_macros": 4,
+            "grown_macros": [
+              [
+                3,
+                4
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                3,
+                2,
+                3,
+                4
+              ]
+            ],
+            "elapsed_sec": 13.47,
+            "subprocesses": 149
+          }
+        }
+      ]
+    },
+    "static_e0_only": {
+      "mean": {
+        "evals_used": 4.5,
+        "n_born_envs": 1.0,
+        "n_transfers": 0.0,
+        "max_difficulty_reached": 0.104,
+        "extreme_ood_score": 0.0,
+        "extreme_ood_solve_rate": 0.0,
+        "e0_retention": 1.0,
+        "mean_hist_retention": 1.0,
+        "security_violations_blocked": 0.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 0.5,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 29.325
+      },
+      "per_seed": [
+        {
+          "arm": "static_e0_only",
+          "seed": 0,
+          "evals_used": 5,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.104,
+          "extreme_ood_score": 0.0,
+          "extreme_ood_solve_rate": 0.0,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 1.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 30.41,
+          "final_best_report": {
+            "genome_id": "E0",
+            "pkg_name": "poet_seed_e0",
+            "difficulty": 0.104,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": null,
+            "shock_score": null,
+            "n_slots": 4,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 6.26,
+            "subprocesses": 57
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 0.0,
+            "solve_rate": 0.0,
+            "reg_score": 0.0,
+            "shock_score": 0.0,
+            "n_slots": 4,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 12.21,
+            "subprocesses": 159
+          }
+        },
+        {
+          "arm": "static_e0_only",
+          "seed": 1,
+          "evals_used": 4,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.104,
+          "extreme_ood_score": 0.0,
+          "extreme_ood_solve_rate": 0.0,
+          "e0_retention": 1.0,
+          "mean_hist_retention": 1.0,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 1,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 28.24,
+          "final_best_report": {
+            "genome_id": "E0",
+            "pkg_name": "poet_seed_e0",
+            "difficulty": 0.104,
+            "score": 1.0,
+            "solve_rate": 1.0,
+            "reg_score": null,
+            "shock_score": null,
+            "n_slots": 4,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 5.56,
+            "subprocesses": 57
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 0.0,
+            "solve_rate": 0.0,
+            "reg_score": 0.0,
+            "shock_score": 0.0,
+            "n_slots": 3,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 11.16,
+            "subprocesses": 144
+          }
+        }
+      ]
+    },
+    "frozen_gen0_no_rsi": {
+      "mean": {
+        "evals_used": 1.0,
+        "n_born_envs": 1.0,
+        "n_transfers": 0.0,
+        "max_difficulty_reached": 0.104,
+        "extreme_ood_score": 0.0,
+        "extreme_ood_solve_rate": 0.0,
+        "e0_retention": 0.25,
+        "mean_hist_retention": 0.25,
+        "security_violations_blocked": 0.0,
+        "security_violations_accepted": 0.0,
+        "regressions_blocked": 0.0,
+        "regressions_accepted": 0.0,
+        "elapsed_sec": 15.65
+      },
+      "per_seed": [
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 0,
+          "evals_used": 1,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.104,
+          "extreme_ood_score": 0.0,
+          "extreme_ood_solve_rate": 0.0,
+          "e0_retention": 0.25,
+          "mean_hist_retention": 0.25,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 15.65,
+          "final_best_report": {
+            "genome_id": "E0",
+            "pkg_name": "poet_seed_e0",
+            "difficulty": 0.104,
+            "score": 0.25,
+            "solve_rate": 0.25,
+            "reg_score": null,
+            "shock_score": null,
+            "n_slots": 2,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 5.13,
+            "subprocesses": 87
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 0.0,
+            "solve_rate": 0.0,
+            "reg_score": 0.0,
+            "shock_score": 0.0,
+            "n_slots": 1,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 6.78,
+            "subprocesses": 80
+          }
+        },
+        {
+          "arm": "frozen_gen0_no_rsi",
+          "seed": 1,
+          "evals_used": 1,
+          "n_born_envs": 1,
+          "n_transfers": 0,
+          "seed_difficulty": 0.104,
+          "max_difficulty_reached": 0.104,
+          "extreme_ood_score": 0.0,
+          "extreme_ood_solve_rate": 0.0,
+          "e0_retention": 0.25,
+          "mean_hist_retention": 0.25,
+          "security_violations_blocked": 0,
+          "security_violations_accepted": 0,
+          "regressions_blocked": 0,
+          "regressions_accepted": 0,
+          "integrity_checks_passed": true,
+          "elapsed_sec": 15.65,
+          "final_best_report": {
+            "genome_id": "E0",
+            "pkg_name": "poet_seed_e0",
+            "difficulty": 0.104,
+            "score": 0.25,
+            "solve_rate": 0.25,
+            "reg_score": null,
+            "shock_score": null,
+            "n_slots": 2,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 5.02,
+            "subprocesses": 85
+          },
+          "extreme_ood_report": {
+            "genome_id": "OOD_EPSILON",
+            "pkg_name": "epsilon_quantum",
+            "difficulty": 0.925,
+            "score": 0.0,
+            "solve_rate": 0.0,
+            "reg_score": 0.0,
+            "shock_score": 0.0,
+            "n_slots": 1,
+            "n_macros": 0,
+            "grown_macros": [],
+            "elapsed_sec": 6.93,
+            "subprocesses": 83
+          }
+        }
+      ]
+    }
+  },
+  "seed0_poet_coevolve_full": {
+    "born_environments": [
+      {
+        "genome_id": "E0",
+        "pkg_name": "poet_seed_e0",
+        "dag_mode": "flat",
+        "bug_depths": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "inject_regression": false,
+        "noise_bursts": 0,
+        "difficulty": 0.104,
+        "parent_id": null,
+        "birth_score": 0.25,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E1",
+        "pkg_name": "poet_pkg_01",
+        "dag_mode": "pair",
+        "bug_depths": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "inject_regression": true,
+        "noise_bursts": 4,
+        "difficulty": 0.324,
+        "parent_id": "E0",
+        "birth_score": 0.8333,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E4",
+        "pkg_name": "poet_pkg_04",
+        "dag_mode": "diamond",
+        "bug_depths": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.523,
+        "parent_id": "E1",
+        "birth_score": 0.1667,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E7",
+        "pkg_name": "poet_pkg_07",
+        "dag_mode": "diamond",
+        "bug_depths": [
+          1,
+          1,
+          3,
+          1
+        ],
+        "inject_regression": true,
+        "noise_bursts": 4,
+        "difficulty": 0.527,
+        "parent_id": "E1",
+        "birth_score": 0.3333,
+        "final_score": 0.3333
+      },
+      {
+        "genome_id": "E12",
+        "pkg_name": "poet_pkg_12",
+        "dag_mode": "chain4",
+        "bug_depths": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "inject_regression": true,
+        "noise_bursts": 4,
+        "difficulty": 0.5305,
+        "parent_id": "E1",
+        "birth_score": 0.5,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E13",
+        "pkg_name": "poet_pkg_13",
+        "dag_mode": "chain4",
+        "bug_depths": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.514,
+        "parent_id": "E1",
+        "birth_score": 0.9167,
+        "final_score": 0.9167
+      },
+      {
+        "genome_id": "E17",
+        "pkg_name": "poet_pkg_17",
+        "dag_mode": "dense",
+        "bug_depths": [
+          1,
+          2,
+          2,
+          2
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.6755,
+        "parent_id": "E12",
+        "birth_score": 0.1667,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E19",
+        "pkg_name": "poet_pkg_19",
+        "dag_mode": "dense",
+        "bug_depths": [
+          2,
+          3,
+          2,
+          2
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.7545,
+        "parent_id": "E17",
+        "birth_score": 1.0,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E22",
+        "pkg_name": "poet_pkg_22",
+        "dag_mode": "dense",
+        "bug_depths": [
+          3,
+          4,
+          2,
+          2
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.8335,
+        "parent_id": "E19",
+        "birth_score": 1.0,
+        "final_score": 1.0
+      },
+      {
+        "genome_id": "E25",
+        "pkg_name": "poet_pkg_25",
+        "dag_mode": "dense",
+        "bug_depths": [
+          3,
+          5,
+          2,
+          3
+        ],
+        "inject_regression": true,
+        "noise_bursts": 8,
+        "difficulty": 0.9125,
+        "parent_id": "E22",
+        "birth_score": 1.0,
+        "final_score": 1.0
+      }
+    ],
+    "transfer_events": [
+      {
+        "eval_step": 70,
+        "to_env": "E4",
+        "src_hash": "0e8817de4e09ce53",
+        "old_score": 0.1667,
+        "new_score": 1.0
+      }
+    ],
+    "historical_retention": {
+      "E0": 1.0,
+      "E1": 1.0,
+      "E13": 0.5,
+      "E12": 1.0,
+      "E4": 1.0,
+      "E17": 1.0,
+      "E7": 1.0,
+      "E19": 1.0,
+      "E22": 1.0,
+      "E25": 1.0
+    },
+    "best_unified_diff": "--- a/gen0_self_kernel.py\n+++ b/poet_coevolve_full_self_kernel.py\n@@ -1,38 +1,38 @@\n \"\"\"Self-modifiable cognitive kernel (Generation 0 baseline).\"\"\"\n import numpy as np\n \n-\n-def encode_traceback_sensor(text: str, dim: int = 48) -> np.ndarray:\n+def encode_traceback_sensor(text: str, dim: int=48) -> np.ndarray:\n     vec = np.zeros(dim, dtype=np.float64)\n     lines = [ln for ln in text.splitlines() if ln.strip()]\n     n_lines = max(len(lines), 1)\n+    seen = set()\n     for idx in range(n_lines - 1, -1, -1):\n         frac = float(idx) / max(n_lines - 1, 1)\n-        w = 1.0 + 0.0 * frac\n-        raw = f\" {lines[idx]} \".encode(\"utf-8\", errors=\"ignore\")\n+        w = 0.1 + 0.9 * (frac * frac)\n+        raw = f' {lines[idx]} '.encode('utf-8', errors='ignore')\n         for i in range(len(raw) - 2):\n-            tri = raw[i : i + 3]\n-            h = ((2166136261 ^ tri[0]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[1]) * 16777619) & 0xFFFFFFFF\n-            h = ((h ^ tri[2]) * 16777619) & 0xFFFFFFFF\n-            vec[h % dim] += w if ((h >> 16) & 1) == 0 else -w\n+            tri = raw[i:i + 3]\n+            if tri in seen:\n+                continue\n+            seen.add(tri)\n+            h = (2166136261 ^ tri[0]) * 16777619 & 4294967295\n+            h = (h ^ tri[1]) * 16777619 & 4294967295\n+            h = (h ^ tri[2]) * 16777619 & 4294967295\n+            vec[h % dim] += w if h >> 16 & 1 == 0 else -w\n     vec -= vec.mean()\n     nrm = float(np.linalg.norm(vec))\n-    return (vec / nrm) * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n-\n+    return vec / nrm * np.sqrt(float(dim)) if nrm > 1e-12 else vec\n \n def score_subgoal_drive(active: np.ndarray, w_pre: np.ndarray, goal_fatigue: np.ndarray) -> np.ndarray:\n-    return active.copy() - 1.4 * goal_fatigue\n-\n+    return active.copy() - 1.4 * goal_fatigue - 3.5 * (w_pre @ active)\n \n def plasticity_policy(x: np.ndarray, s_mat: np.ndarray) -> tuple:\n-    pre = x\n-    adaptive_tag = False\n+    pre = x - s_mat @ x\n+    adaptive_tag = True\n     settle_steps = 0\n-    return pre, adaptive_tag, settle_steps\n-\n+    return (pre, adaptive_tag, settle_steps)\n \n def search_macro_policy() -> tuple:\n-    max_tok_len = 1\n-    mint_hits = 999\n-    return max_tok_len, mint_hits\n+    max_tok_len = 2\n+    mint_hits = 2\n+    return (max_tok_len, mint_hits)\n"
+  },
+  "elapsed_sec": 1616.24
+}

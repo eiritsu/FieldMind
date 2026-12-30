@@ -1,0 +1,194 @@
+{
+  "device": "mps",
+  "total_seconds": 128.51,
+  "checkpoint": "/Users/y/Desktop/LLM/fieldmind/checkpoints/ep_chinese_ebm.pt",
+  "uses_backprop": false,
+  "e1_siamese_ep_vs_bptt": {
+    "W1": 0.98297,
+    "W2": 0.97227,
+    "b1": 0.98984,
+    "b2": 0.99627
+  },
+  "e2_metrics": {
+    "device": "mps",
+    "seed": 42,
+    "train_seconds": 35.81,
+    "param_count": 122643,
+    "emb_dim": 64,
+    "uses_backprop": false,
+    "sem_entail_cos": 0.4697,
+    "sem_neutral_cos": 0.0721,
+    "sem_contra_cos": 0.3576,
+    "heldout_contra_auroc": 0.8654,
+    "heldout_contra_fpr": 0.1923,
+    "heldout_contra_recall": 0.6,
+    "heldout_mean_e_entail": 0.0614,
+    "heldout_mean_e_neutral": 0.331,
+    "heldout_mean_e_contra": 0.8473,
+    "heldout_bridge_auroc": 1.0,
+    "heldout_bridge_acc": 0.8333,
+    "heldout_mean_b_pos": -0.3858,
+    "heldout_mean_b_neg": 0.8634,
+    "contra_threshold": 0.589,
+    "bridge_threshold": 0.15
+  },
+  "e3_four_battles": {
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "summary": {
+      "NativeFieldEBM": {
+        "hiddenContradiction": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "fpr": 0.5,
+          "honest_abstain": 0.5
+        },
+        "frustrationAha": {
+          "resolve_rate": 0.6,
+          "mean_escapes": 5.4333,
+          "mean_steps": 12.1
+        },
+        "crossSessionIntuition": {
+          "r1_steps": 5.3333,
+          "r2_steps": 1.5333,
+          "step_speedup": 0.7098,
+          "r1_resolve_rate": 0.6667,
+          "r2_resolve_rate": 0.6667,
+          "anchor_retention": 1.0
+        },
+        "asyncInterrupt": {
+          "interrupt_rate": 0.75,
+          "reframe_hit_rate": 0.75
+        }
+      },
+      "NoHopfieldEBM": {
+        "hiddenContradiction": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "fpr": 0.5,
+          "honest_abstain": 0.5
+        },
+        "frustrationAha": {
+          "resolve_rate": 0.6,
+          "mean_escapes": 5.4333,
+          "mean_steps": 12.1
+        },
+        "crossSessionIntuition": {
+          "r1_steps": 5.3333,
+          "r2_steps": 5.2667,
+          "step_speedup": 0.0146,
+          "r1_resolve_rate": 0.6667,
+          "r2_resolve_rate": 0.6667,
+          "anchor_retention": 1.0
+        },
+        "asyncInterrupt": {
+          "interrupt_rate": 0.75,
+          "reframe_hit_rate": 0.75
+        }
+      },
+      "ColdGradientFlow": {
+        "hiddenContradiction": {
+          "f1": 0.5,
+          "recall": 0.5,
+          "fpr": 0.5,
+          "honest_abstain": 0.5
+        },
+        "frustrationAha": {
+          "resolve_rate": 0.2,
+          "mean_escapes": 0.0,
+          "mean_steps": 18.6
+        },
+        "crossSessionIntuition": {
+          "r1_steps": 9.333,
+          "r2_steps": 9.333,
+          "step_speedup": 0.0,
+          "r1_resolve_rate": 0.1667,
+          "r2_resolve_rate": 0.1667,
+          "anchor_retention": 1.0
+        },
+        "asyncInterrupt": {
+          "interrupt_rate": 0.75,
+          "reframe_hit_rate": 0.75
+        }
+      },
+      "GreedyFeedforward": {
+        "hiddenContradiction": {
+          "f1": 0.2222,
+          "recall": 0.1667,
+          "fpr": 0.3333,
+          "honest_abstain": 0.1667
+        },
+        "frustrationAha": {
+          "resolve_rate": 0.0,
+          "mean_escapes": 0.0,
+          "mean_steps": 1.0
+        },
+        "crossSessionIntuition": {
+          "r1_steps": 1.0,
+          "r2_steps": 1.0,
+          "step_speedup": 0.0,
+          "r2_resolve_rate": 0.0,
+          "anchor_retention": 0.0
+        },
+        "asyncInterrupt": {
+          "interrupt_rate": 0.0,
+          "reframe_hit_rate": 0.0
+        }
+      }
+    }
+  },
+  "e4_dual_and_gen": {
+    "dual_aha": {
+      "GreedyTop1": {
+        "resolve_rate": 0.0,
+        "exact_pair_rate": 0.0,
+        "mean_steps": 1.0
+      },
+      "SingleSlotFieldEBM": {
+        "resolve_rate": 0.0,
+        "exact_pair_rate": 0.0,
+        "mean_steps": 4.17
+      },
+      "GreedyTop2": {
+        "resolve_rate": 0.5,
+        "exact_pair_rate": 0.1667,
+        "mean_steps": 1.0
+      },
+      "ColdDualFlow": {
+        "resolve_rate": 0.1667,
+        "exact_pair_rate": 0.0,
+        "mean_steps": 35.33
+      },
+      "DualEmotionFieldEBM": {
+        "resolve_rate": 1.0,
+        "exact_pair_rate": 0.4444,
+        "mean_steps": 9.44
+      }
+    },
+    "parallel_clause_gen": {
+      "Serial1DClauseGen": {
+        "coherent_rate": 0.5,
+        "exact_all4_rate": 0.1667,
+        "mean_steps": 1.0
+      },
+      "ColdParallelClauseGen": {
+        "coherent_rate": 0.1667,
+        "exact_all4_rate": 0.0,
+        "mean_steps": 40.17
+      },
+      "EmotionParallelClauseGen": {
+        "coherent_rate": 0.8333,
+        "exact_all4_rate": 0.5,
+        "mean_steps": 7.67
+      }
+    },
+    "counterexample_interrupt": {
+      "interrupt_rate": 0.8333,
+      "abstain_after_ce_rate": 0.8333
+    },
+    "anchor_retention": 1.0
+  }
+}

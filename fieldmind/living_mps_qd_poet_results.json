@@ -1,0 +1,758 @@
+{
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "parity_and_speedup": {
+    "device": "mps",
+    "torch_version": "2.14.1",
+    "mps_available": true,
+    "batch_size": 64,
+    "size": 64,
+    "max_state_diff_learn": 8.94064967615904e-08,
+    "max_state_diff_frozen": 9.036774506476775e-08,
+    "max_state_diff": 9.036774506476775e-08,
+    "fitness_mae": 0.0,
+    "fitness_max_diff": 1e-07,
+    "mps_sec": 0.536,
+    "cpu_sec": 2.2239,
+    "speedup": 4.15,
+    "all_no_grad": true
+  },
+  "qd_vs_greedy": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_gens": 24,
+    "qd_mean": {
+      "niches_filled": 6.6667,
+      "qd_score": 3.9541,
+      "crossover_admissions": 14.6667,
+      "ood_fitness": 0.7007
+    },
+    "greedy_mean": {
+      "niches_filled": 3.0,
+      "qd_score": 1.4347,
+      "crossover_admissions": 0.0,
+      "ood_fitness": 0.5916
+    },
+    "per_seed": [
+      {
+        "seed": 0,
+        "batch_size": 64,
+        "n_gens": 24,
+        "device": "mps",
+        "qd": {
+          "mode": "mps_map_elites_qd",
+          "niches_filled": 4,
+          "qd_score": 2.2186,
+          "crossover_admissions": 13,
+          "train_best_fitness": 0.6239,
+          "ood_fitness": 0.5265,
+          "ood_recall": 0.6674,
+          "ood_switch": 0.4575,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.177,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.6145,
+            "tau_a": 5.3171,
+            "k_adapt_rel": 1.5326,
+            "q0_rel": 0.8012,
+            "tau_q": 1.5912,
+            "eta_tag": 1.0,
+            "tau_tr_tag": 3.9822,
+            "tau_tag": 1.0313,
+            "lambda_tag": 0.05,
+            "gamma_c": 0.35,
+            "c_floor": 0.0654,
+            "tau_theta": 17.2829
+          }
+        },
+        "greedy": {
+          "mode": "mps_greedy_single_lineage",
+          "niches_filled": 3,
+          "qd_score": 1.4231,
+          "crossover_admissions": 0,
+          "train_best_fitness": 0.5684,
+          "ood_fitness": 0.5919,
+          "ood_recall": 0.9495,
+          "ood_switch": 0.3017,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.07,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.1403,
+            "tau_a": 4.154,
+            "k_adapt_rel": 2.6174,
+            "q0_rel": 0.6451,
+            "tau_q": 3.5,
+            "eta_tag": 6.0,
+            "tau_tr_tag": 4.2,
+            "tau_tag": 1.6,
+            "lambda_tag": 0.0959,
+            "gamma_c": 0.5968,
+            "c_floor": 0.01,
+            "tau_theta": 30.0
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "batch_size": 64,
+        "n_gens": 24,
+        "device": "mps",
+        "qd": {
+          "mode": "mps_map_elites_qd",
+          "niches_filled": 5,
+          "qd_score": 3.154,
+          "crossover_admissions": 12,
+          "train_best_fitness": 0.8268,
+          "ood_fitness": 0.8803,
+          "ood_recall": 0.8983,
+          "ood_switch": 0.8767,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.132,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.4868,
+            "tau_a": 3.2576,
+            "k_adapt_rel": 4.4108,
+            "q0_rel": 0.12,
+            "tau_q": 2.0727,
+            "eta_tag": 3.5994,
+            "tau_tr_tag": 5.453,
+            "tau_tag": 4.5933,
+            "lambda_tag": 0.12,
+            "gamma_c": 0.35,
+            "c_floor": 0.0979,
+            "tau_theta": 17.9979
+          }
+        },
+        "greedy": {
+          "mode": "mps_greedy_single_lineage",
+          "niches_filled": 3,
+          "qd_score": 1.4273,
+          "crossover_admissions": 0,
+          "train_best_fitness": 0.5656,
+          "ood_fitness": 0.588,
+          "ood_recall": 0.9422,
+          "ood_switch": 0.302,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.115,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.2136,
+            "tau_a": 11.8155,
+            "k_adapt_rel": 2.3605,
+            "q0_rel": 0.586,
+            "tau_q": 1.3288,
+            "eta_tag": 3.9819,
+            "tau_tr_tag": 4.5407,
+            "tau_tag": 1.12,
+            "lambda_tag": 0.2335,
+            "gamma_c": 0.5181,
+            "c_floor": 0.031,
+            "tau_theta": 24.5666
+          }
+        }
+      },
+      {
+        "seed": 2,
+        "batch_size": 64,
+        "n_gens": 24,
+        "device": "mps",
+        "qd": {
+          "mode": "mps_map_elites_qd",
+          "niches_filled": 11,
+          "qd_score": 6.4896,
+          "crossover_admissions": 19,
+          "train_best_fitness": 0.7475,
+          "ood_fitness": 0.6953,
+          "ood_recall": 0.8711,
+          "ood_switch": 0.5557,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.058,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.6956,
+            "tau_a": 1.8685,
+            "k_adapt_rel": 1.8822,
+            "q0_rel": 0.2964,
+            "tau_q": 0.5262,
+            "eta_tag": 4.3729,
+            "tau_tr_tag": 5.2966,
+            "tau_tag": 4.9624,
+            "lambda_tag": 0.05,
+            "gamma_c": 1.4901,
+            "c_floor": 0.1951,
+            "tau_theta": 23.1312
+          }
+        },
+        "greedy": {
+          "mode": "mps_greedy_single_lineage",
+          "niches_filled": 3,
+          "qd_score": 1.4538,
+          "crossover_admissions": 0,
+          "train_best_fitness": 0.5692,
+          "ood_fitness": 0.5948,
+          "ood_recall": 0.9552,
+          "ood_switch": 0.3015,
+          "total_agent_evals": 1536,
+          "elapsed_sec": 14.081,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.05,
+            "tau_a": 8.0,
+            "k_adapt_rel": 0.0,
+            "q0_rel": 0.6247,
+            "tau_q": 2.138,
+            "eta_tag": 6.0,
+            "tau_tr_tag": 2.334,
+            "tau_tag": 1.6,
+            "lambda_tag": 0.6001,
+            "gamma_c": 0.4735,
+            "c_floor": 0.01,
+            "tau_theta": 23.9339
+          }
+        }
+      }
+    ]
+  },
+  "poet_3seed": {
+    "mps_poet_qd_coevolve": {
+      "mean": {
+        "envs_born": 9.0,
+        "max_difficulty": 0.6371,
+        "n_transfers": 2.0,
+        "niches_total": 38.3333,
+        "total_agent_evals": 5578.0,
+        "ood_fitness": 0.8099,
+        "ood_recall": 0.9173,
+        "ood_switch": 0.728,
+        "e0_retention": 0.9336,
+        "hist_retention": 0.838,
+        "elapsed_sec": 42.083
+      },
+      "per_seed": [
+        {
+          "arm": "mps_poet_qd_coevolve",
+          "seed": 0,
+          "envs_born": 9,
+          "max_difficulty": 0.7038,
+          "born_env_ids": [
+            "E0",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8"
+          ],
+          "born_env_difficulties": [
+            0.0,
+            0.0417,
+            0.219,
+            0.3131,
+            0.4217,
+            0.4036,
+            0.4896,
+            0.6207,
+            0.7038
+          ],
+          "n_transfers": 4,
+          "niches_total": 48,
+          "total_agent_evals": 5765,
+          "ood_fitness": 0.8985,
+          "ood_recall": 0.9103,
+          "ood_switch": 0.8947,
+          "e0_retention": 0.9359,
+          "hist_retention": 0.8849,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.3627,
+            "tau_a": 1.8,
+            "k_adapt_rel": 5.8291,
+            "q0_rel": 0.12,
+            "tau_q": 2.437,
+            "eta_tag": 6.0,
+            "tau_tr_tag": 5.5,
+            "tau_tag": 2.4425,
+            "lambda_tag": 0.05,
+            "gamma_c": 0.3501,
+            "c_floor": 0.4163,
+            "tau_theta": 20.3318
+          },
+          "elapsed_sec": 39.263
+        },
+        {
+          "arm": "mps_poet_qd_coevolve",
+          "seed": 1,
+          "envs_born": 10,
+          "max_difficulty": 0.6825,
+          "born_env_ids": [
+            "E0",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7",
+            "E8",
+            "E9"
+          ],
+          "born_env_difficulties": [
+            0.0,
+            0.1102,
+            0.3407,
+            0.4637,
+            0.5526,
+            0.4241,
+            0.5647,
+            0.5992,
+            0.6825,
+            0.6567
+          ],
+          "n_transfers": 1,
+          "niches_total": 30,
+          "total_agent_evals": 5829,
+          "ood_fitness": 0.6302,
+          "ood_recall": 0.9381,
+          "ood_switch": 0.3829,
+          "e0_retention": 0.9365,
+          "hist_retention": 0.712,
+          "best_genome": {
+            "beta": 3.9433,
+            "g_adapt": 0.1328,
+            "tau_a": 14.0,
+            "k_adapt_rel": 5.0049,
+            "q0_rel": 0.2254,
+            "tau_q": 0.4349,
+            "eta_tag": 3.9768,
+            "tau_tr_tag": 4.1485,
+            "tau_tag": 1.0,
+            "lambda_tag": 0.1647,
+            "gamma_c": 0.35,
+            "c_floor": 0.015,
+            "tau_theta": 18.8727
+          },
+          "elapsed_sec": 52.599
+        },
+        {
+          "arm": "mps_poet_qd_coevolve",
+          "seed": 2,
+          "envs_born": 8,
+          "max_difficulty": 0.5249,
+          "born_env_ids": [
+            "E0",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7"
+          ],
+          "born_env_difficulties": [
+            0.0,
+            0.1348,
+            0.2878,
+            0.4242,
+            0.3818,
+            0.3863,
+            0.5249,
+            0.4762
+          ],
+          "n_transfers": 1,
+          "niches_total": 37,
+          "total_agent_evals": 5140,
+          "ood_fitness": 0.9011,
+          "ood_recall": 0.9036,
+          "ood_switch": 0.9065,
+          "e0_retention": 0.9283,
+          "hist_retention": 0.917,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.221,
+            "tau_a": 1.8,
+            "k_adapt_rel": 5.0398,
+            "q0_rel": 0.12,
+            "tau_q": 1.127,
+            "eta_tag": 6.0,
+            "tau_tr_tag": 5.5,
+            "tau_tag": 1.0,
+            "lambda_tag": 0.05,
+            "gamma_c": 0.9524,
+            "c_floor": 0.2314,
+            "tau_theta": 21.0448
+          },
+          "elapsed_sec": 34.387
+        }
+      ]
+    },
+    "mps_qd_direct_extreme": {
+      "mean": {
+        "envs_born": 1.0,
+        "max_difficulty": 0.7116,
+        "n_transfers": 0.0,
+        "niches_total": 6.0,
+        "total_agent_evals": 1280.0,
+        "ood_fitness": 0.8014,
+        "ood_recall": 0.9069,
+        "ood_switch": 0.7237,
+        "e0_retention": 0.895,
+        "hist_retention": 0.7966,
+        "elapsed_sec": 12.2553
+      },
+      "per_seed": [
+        {
+          "arm": "mps_qd_direct_extreme",
+          "seed": 0,
+          "envs_born": 1,
+          "max_difficulty": 0.7116,
+          "born_env_ids": [
+            "HARD_DIRECT"
+          ],
+          "born_env_difficulties": [
+            0.7116
+          ],
+          "n_transfers": 0,
+          "niches_total": 6,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.8951,
+          "ood_recall": 0.9068,
+          "ood_switch": 0.8963,
+          "e0_retention": 0.8977,
+          "hist_retention": 0.8677,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.1845,
+            "tau_a": 2.893,
+            "k_adapt_rel": 6.5,
+            "q0_rel": 0.12,
+            "tau_q": 2.178,
+            "eta_tag": 3.8172,
+            "tau_tr_tag": 2.9848,
+            "tau_tag": 3.2941,
+            "lambda_tag": 0.1054,
+            "gamma_c": 0.5106,
+            "c_floor": 0.0511,
+            "tau_theta": 19.5595
+          },
+          "elapsed_sec": 12.26
+        },
+        {
+          "arm": "mps_qd_direct_extreme",
+          "seed": 1,
+          "envs_born": 1,
+          "max_difficulty": 0.7116,
+          "born_env_ids": [
+            "HARD_DIRECT"
+          ],
+          "born_env_difficulties": [
+            0.7116
+          ],
+          "n_transfers": 0,
+          "niches_total": 5,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.6144,
+          "ood_recall": 0.9058,
+          "ood_switch": 0.3822,
+          "e0_retention": 0.9091,
+          "hist_retention": 0.6463,
+          "best_genome": {
+            "beta": 3.3,
+            "g_adapt": 0.6937,
+            "tau_a": 11.3765,
+            "k_adapt_rel": 4.3998,
+            "q0_rel": 0.2667,
+            "tau_q": 1.7798,
+            "eta_tag": 4.0796,
+            "tau_tr_tag": 3.1138,
+            "tau_tag": 1.0,
+            "lambda_tag": 0.05,
+            "gamma_c": 0.6502,
+            "c_floor": 0.01,
+            "tau_theta": 22.1903
+          },
+          "elapsed_sec": 12.278
+        },
+        {
+          "arm": "mps_qd_direct_extreme",
+          "seed": 2,
+          "envs_born": 1,
+          "max_difficulty": 0.7116,
+          "born_env_ids": [
+            "HARD_DIRECT"
+          ],
+          "born_env_difficulties": [
+            0.7116
+          ],
+          "n_transfers": 0,
+          "niches_total": 7,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.8948,
+          "ood_recall": 0.9082,
+          "ood_switch": 0.8925,
+          "e0_retention": 0.8781,
+          "hist_retention": 0.8759,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.2067,
+            "tau_a": 1.9555,
+            "k_adapt_rel": 4.4663,
+            "q0_rel": 0.126,
+            "tau_q": 1.7922,
+            "eta_tag": 3.5262,
+            "tau_tr_tag": 5.5,
+            "tau_tag": 1.0152,
+            "lambda_tag": 0.4619,
+            "gamma_c": 0.35,
+            "c_floor": 0.01,
+            "tau_theta": 21.7284
+          },
+          "elapsed_sec": 12.228
+        }
+      ]
+    },
+    "mps_qd_static_e0": {
+      "mean": {
+        "envs_born": 1.0,
+        "max_difficulty": 0.0,
+        "n_transfers": 0.0,
+        "niches_total": 8.0,
+        "total_agent_evals": 1280.0,
+        "ood_fitness": 0.5912,
+        "ood_recall": 0.9475,
+        "ood_switch": 0.3023,
+        "e0_retention": 0.9527,
+        "hist_retention": 0.9495,
+        "elapsed_sec": 4.1477
+      },
+      "per_seed": [
+        {
+          "arm": "mps_qd_static_e0",
+          "seed": 0,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "born_env_ids": [
+            "E0"
+          ],
+          "born_env_difficulties": [
+            0.0
+          ],
+          "n_transfers": 0,
+          "niches_total": 8,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.5918,
+          "ood_recall": 0.949,
+          "ood_switch": 0.3022,
+          "e0_retention": 0.9545,
+          "hist_retention": 0.9517,
+          "best_genome": {
+            "beta": 4.0,
+            "g_adapt": 0.1306,
+            "tau_a": 5.0031,
+            "k_adapt_rel": 2.4082,
+            "q0_rel": 0.4263,
+            "tau_q": 1.8,
+            "eta_tag": 5.9994,
+            "tau_tr_tag": 4.7859,
+            "tau_tag": 3.2398,
+            "lambda_tag": 0.05,
+            "gamma_c": 0.547,
+            "c_floor": 0.0287,
+            "tau_theta": 16.3613
+          },
+          "elapsed_sec": 4.161
+        },
+        {
+          "arm": "mps_qd_static_e0",
+          "seed": 1,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "born_env_ids": [
+            "E0"
+          ],
+          "born_env_difficulties": [
+            0.0
+          ],
+          "n_transfers": 0,
+          "niches_total": 8,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.5911,
+          "ood_recall": 0.9471,
+          "ood_switch": 0.302,
+          "e0_retention": 0.9516,
+          "hist_retention": 0.9484,
+          "best_genome": {
+            "beta": 3.8456,
+            "g_adapt": 0.1466,
+            "tau_a": 5.8098,
+            "k_adapt_rel": 2.4925,
+            "q0_rel": 0.4892,
+            "tau_q": 1.8,
+            "eta_tag": 6.0,
+            "tau_tr_tag": 3.3445,
+            "tau_tag": 1.0,
+            "lambda_tag": 0.2402,
+            "gamma_c": 0.35,
+            "c_floor": 0.01,
+            "tau_theta": 16.5905
+          },
+          "elapsed_sec": 4.133
+        },
+        {
+          "arm": "mps_qd_static_e0",
+          "seed": 2,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "born_env_ids": [
+            "E0"
+          ],
+          "born_env_difficulties": [
+            0.0
+          ],
+          "n_transfers": 0,
+          "niches_total": 8,
+          "total_agent_evals": 1280,
+          "ood_fitness": 0.5907,
+          "ood_recall": 0.9464,
+          "ood_switch": 0.3027,
+          "e0_retention": 0.9519,
+          "hist_retention": 0.9485,
+          "best_genome": {
+            "beta": 3.893,
+            "g_adapt": 0.0563,
+            "tau_a": 8.0089,
+            "k_adapt_rel": 2.4015,
+            "q0_rel": 0.3987,
+            "tau_q": 0.926,
+            "eta_tag": 5.7047,
+            "tau_tr_tag": 3.1576,
+            "tau_tag": 2.1044,
+            "lambda_tag": 0.0509,
+            "gamma_c": 0.35,
+            "c_floor": 0.01,
+            "tau_theta": 23.0603
+          },
+          "elapsed_sec": 4.149
+        }
+      ]
+    },
+    "frozen_default_baseline": {
+      "mean": {
+        "envs_born": 1.0,
+        "max_difficulty": 0.0,
+        "n_transfers": 0.0,
+        "niches_total": 0.0,
+        "total_agent_evals": 0.0,
+        "ood_fitness": 0.4597,
+        "ood_recall": 0.6098,
+        "ood_switch": 0.4141,
+        "e0_retention": 0.6212,
+        "hist_retention": 0.6212,
+        "elapsed_sec": 1.562
+      },
+      "per_seed": [
+        {
+          "arm": "frozen_default_baseline",
+          "seed": 0,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "n_transfers": 0,
+          "niches_total": 0,
+          "total_agent_evals": 0,
+          "ood_fitness": 0.4597,
+          "ood_recall": 0.6098,
+          "ood_switch": 0.4141,
+          "naive_ood_fitness": 0.294,
+          "e0_retention": 0.6212,
+          "hist_retention": 0.6212,
+          "best_genome": {
+            "beta": 2.6,
+            "g_adapt": 0.25,
+            "tau_a": 6.0,
+            "k_adapt_rel": 5.0,
+            "q0_rel": 0.4,
+            "tau_q": 1.0,
+            "eta_tag": 3.0,
+            "tau_tr_tag": 2.0,
+            "tau_tag": 3.5,
+            "lambda_tag": 0.45,
+            "gamma_c": 0.95,
+            "c_floor": 0.04,
+            "tau_theta": 14.0
+          },
+          "elapsed_sec": 1.594
+        },
+        {
+          "arm": "frozen_default_baseline",
+          "seed": 1,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "n_transfers": 0,
+          "niches_total": 0,
+          "total_agent_evals": 0,
+          "ood_fitness": 0.4597,
+          "ood_recall": 0.6098,
+          "ood_switch": 0.4141,
+          "naive_ood_fitness": 0.294,
+          "e0_retention": 0.6212,
+          "hist_retention": 0.6212,
+          "best_genome": {
+            "beta": 2.6,
+            "g_adapt": 0.25,
+            "tau_a": 6.0,
+            "k_adapt_rel": 5.0,
+            "q0_rel": 0.4,
+            "tau_q": 1.0,
+            "eta_tag": 3.0,
+            "tau_tr_tag": 2.0,
+            "tau_tag": 3.5,
+            "lambda_tag": 0.45,
+            "gamma_c": 0.95,
+            "c_floor": 0.04,
+            "tau_theta": 14.0
+          },
+          "elapsed_sec": 1.549
+        },
+        {
+          "arm": "frozen_default_baseline",
+          "seed": 2,
+          "envs_born": 1,
+          "max_difficulty": 0.0,
+          "n_transfers": 0,
+          "niches_total": 0,
+          "total_agent_evals": 0,
+          "ood_fitness": 0.4597,
+          "ood_recall": 0.6098,
+          "ood_switch": 0.4141,
+          "naive_ood_fitness": 0.294,
+          "e0_retention": 0.6212,
+          "hist_retention": 0.6212,
+          "best_genome": {
+            "beta": 2.6,
+            "g_adapt": 0.25,
+            "tau_a": 6.0,
+            "k_adapt_rel": 5.0,
+            "q0_rel": 0.4,
+            "tau_q": 1.0,
+            "eta_tag": 3.0,
+            "tau_tr_tag": 2.0,
+            "tau_tag": 3.5,
+            "lambda_tag": 0.45,
+            "gamma_c": 0.95,
+            "c_floor": 0.04,
+            "tau_theta": 14.0
+          },
+          "elapsed_sec": 1.543
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 268.32
+}

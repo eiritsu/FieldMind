@@ -1,0 +1,281 @@
+\documentclass{article}
+\usepackage{iclr2026_conference,times}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{array}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+% Uncomment for camera-ready / preprint author display:
+\iclrfinalcopy
+
+\title{FieldMind: Non-Ordered Coupled Energy-Field Relaxation and Zero-Backpropagation Factor Induction for Autonomous Software Repair and Self-Bootstrapping}
+
+\author{FieldMind Research Team \\
+  \texttt{fieldmind@local.invalid}
+}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathcal{E}}
+\newcommand{\vect}[1]{\mathbf{#1}}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Contemporary autonomous software engineering agents rely almost exclusively on large language models (LLMs) driven by 1D autoregressive token decoding and global backpropagation. While effective for local pattern completion, sequential left-to-right decoding faces fundamental barriers on \emph{multi-site coupled structural contradictions}---bugs in which modifying any single abstract syntax tree (AST) node induces an immediate runtime crash unless dependent nodes across data-flow, control-flow, or cross-class type graphs co-adapt simultaneously---and suffers from catastrophic interference under continual adaptation.
+We present \textbf{FieldMind}, a non-LLM, zero-backpropagation, non-ordered energy-field reasoning architecture that formulates program repair, skill acquisition, and bounded self-bootstrapping as parallel continuous contradiction minimization over localized Program Dependence Graphs (PDGs). FieldMind combines four principled components:
+(1) a \textbf{Zero-EAFP Root-Cause SBFL} engine that traces escaping leaf exception origins across \texttt{ExceptionGroup}/\texttt{\_\_cause\_\_} chains without poisoning from routine Python EAFP handlers, achieving $\text{Line@10} = 1.000$ on 15 real public GitHub issues;
+(2) \textbf{\texttt{CodeEnergyField}}, a continuous Potts/Hopfield mean-field annealing engine coupled to a \texttt{LivingField} cortex with zero-backpropagation error-orthogonal synaptic plasticity and mass-conserving Sharp-Wave Ripple (SWR) offline consolidation;
+(3) a \textbf{Universal Zero-Hardcoding Factor Inductor} combining extended Plotkin AST anti-unification with 4-corner contrastive physical probing to synthesize both parameterized AST rewrite rules and symmetric coupling matrices $J_{ij}$ directly from unlabeled contrast episodes; and
+(4) an \textbf{Immutable OS \texttt{0o444}/\texttt{0o555} SHA-256 Meta-Verification Sandbox} enforcing strict 1-minimal patch synthesis and safe isolated self-bootstrapping.
+Across four empirical studies, we show:
+(i) on 15 real public GitHub PRs (\texttt{learn=False}), \texttt{CodeEnergyField} solves \textbf{15/15 (100\%)} genuine 1-minimal patches (\textbf{5/5} unseen repos) in 97 probes (48.7\,s), whereas zeroing only $J_{ij} \equiv 0$ on the identical frozen kernel and AST repertoire drops accuracy to \textbf{9/15 (60\%)} (604 probes, 143.6\,s);
+(ii) deleting all 6 hand-written coupled extractors and auditing zero occurrences of 29 domain keywords, our universal inductor grows all 6 factors from synthetic toy pairs and transfers zero-shot to solve \textbf{6/6} coupled real GitHub PRs (\textbf{0/6} at $J_{\text{induced}} \equiv 0$);
+(iii) locked inside an isolated Git sandbox, \texttt{fieldmind/} blocks 4/4 adversarial self-tampering probes, repairs 4/4 core engine bugs, and accelerates its own \texttt{CodeEnergyField.relax} loop by \textbf{1.76$\times$} (7.03\,ms $\to$ 3.99\,ms) while rejecting a reward-hacking shortcut; and
+(iv) on a strictly non-saturating 6-brand-new-unseen-repo continual open stream, online factor induction plus SWR sleep achieves \textbf{5/10} with \textbf{0.00 forgetting}, outperforming both frozen no-growth (\textbf{3/10}) and uncoupled $J \equiv 0$ (\textbf{3/10}) ablations.
+\end{abstract}
+
+\section{Introduction}
+
+Human software debugging rarely proceeds sequentially token by token. When an engineer notices that an unordered \texttt{set()} violates declaration order while downstream loops invoke \texttt{.difference\_update(...)}, or that an \texttt{AttributeError} fires inside a nested generator expression, reasoning operates \emph{holistically over coupled structural constraints}: incompatible local edits repel one another while mutually consistent transformations co-activate simultaneously to eliminate global contradiction.
+
+Dominant coding agents instead serialize code into 1D token streams predicted autoregressively by LLMs trained with global backpropagation. This raises a foundational scientific question:
+\emph{Can a completely non-LLM, zero-backpropagation architecture driven by non-ordered continuous energy-field relaxation over program graphs solve real-world open-source GitHub bugs, autonomously induce new coupled structural factors from raw contrast pairs, safely bootstrap its own engine, and adapt continually across unseen repositories without catastrophic forgetting?}
+
+We answer this question through \textbf{FieldMind}, contributing four verifiable advances:
+\begin{enumerate}
+  \item \textbf{Program-Graph Coupled Energy Relaxation (\texttt{CodeEnergyField})}: Localized Python slices (AST + Def-Use DFG + Control-Dependence CFG + Cross-Class Type Graph) are instantiated directly as a continuous Potts/Hopfield energy landscape with explicit byte-span conflict barriers and fatigue-driven attractor switching.
+  \item \textbf{Causal Isolation of Non-Ordered Coupling ($J_{ij} \neq 0$ vs.\ $J_{ij} \equiv 0$)}: Freezing the exact same evolved kernel and AST transformation library and toggling only $J_{ij}$ yields a clean \textbf{+40.0\%} absolute solve-rate gain, \textbf{6.2$\times$} fewer test probes, and \textbf{2.95$\times$} wall-clock speedup on real public GitHub PRs.
+  \item \textbf{Zero-Hardcoding Universal Factor Induction}: Removing all 6 hand-written coupled extractors, extended Plotkin AST anti-unification paired with 4-corner executable physical probing autonomously grows both parameterized rewrite templates and coupling matrices $J_{\text{induced}}$ with zero occurrences of 29 audited domain keywords, solving 6/6 coupled real GitHub PRs zero-shot.
+  \item \textbf{Safe Isolated Self-Bootstrapping \& Non-Saturating Continual Open Stream}: We validate \texttt{fieldmind/} repairing and optimizing its own live source code under OS \texttt{0o444}/\texttt{0o555} SHA-256 meta-gates, and introduce a strictly non-saturating continual stream across 6 brand-new unseen open-source packages measuring online induction, SWR sleep consolidation, and zero forgetting.
+\end{enumerate}
+
+\section{Theoretical Formulation}
+
+\subsection{Continuous Contradiction Energy on Program Dependence Graphs}
+
+Let $G = (V, E)$ denote a localized multi-relational Program Dependence Graph extracted around top-ranked suspicious lines. Each node $i \in V$ holds $K_i$ discrete local hypotheses $s_i \in \{0, 1, \dots, K_i - 1\}$, where $s_i = 0$ represents \texttt{KEEP} (unchanged code) and $s_i > 0$ represents either a localized AST rewrite or a latent structural factor signal. Representing soft activations on the probability simplex $\vect{a}_i \in \Delta^{K_i - 1}$ ($\sum_{k=0}^{K_i-1} a_{i,k} = 1$), we define the global program contradiction energy \citep{hopfield1982neural}:
+\begin{equation}
+  E(\vect{a})
+  = \underbrace{-\sum_{i \in V}\sum_{k=0}^{K_i-1} \tilde{h}_{i,k}\, a_{i,k}}_{E_{\text{local}}}
+  - \underbrace{\frac{1}{2}\sum_{(i,j)\in E_{\text{coup}}} \vect{a}_i^\top J_{ij}\, \vect{a}_j}_{E_{\text{coupled}}}
+  + \underbrace{\lambda_{\text{par}}\sum_{i \in V}(1 - a_{i,0})}_{E_{\text{parsimony}}}
+  + \underbrace{\frac{1}{2}\sum_{(i,j)\in E_{\text{ov}}} \vect{a}_i^\top J^{\text{conf}}_{ij}\, \vect{a}_j}_{E_{\text{conflict}}}.
+  \label{eq:global_energy}
+\end{equation}
+Here $\tilde{h}_{i,k} = h_{i,k} + \gamma_{\text{LF}}\,g_{\text{LF}}(\vect{x}_{\text{cortex}})_{r(i,k)} - I^{\text{fatigue}}_{i,k}$ combines local SBFL/symptom evidence $h_{i,k}$, cortical role neuromodulation $g_{\text{LF}}$, and configurational fatigue $I^{\text{fatigue}}_{i,k}$. The symmetric coupling tensor $J_{ij} \in \R^{K_i \times K_j}$ encodes multi-node structural compatibility (e.g., on \texttt{DEF\_USE} edges, mismatched container protocols incur strong repulsion $J_{10} = J_{01} < 0$, whereas coherent co-flips earn attraction $J_{11} > 0$). The parsimony penalty $\lambda_{\text{par}} > 0$ suppresses ungrounded single-node edits, and $J^{\text{conf}}_{ij}$ imposes a repulsive barrier ($-J_{\text{conflict}}$) between any two active edits whose byte spans overlap.
+
+\paragraph{Non-Ordered Parallel Annealing and Fatigue Basin Switching.}
+All graph nodes relax simultaneously via continuous mean-field dynamics with inverse temperature schedule $\beta(t) = \beta_0 + (\beta_1 - \beta_0)(t / T)^{1.3}$:
+\begin{equation}
+  \vect{u}_i(t + \Delta t) = \left(1 - \frac{\Delta t}{\tau}\right)\vect{u}_i(t) + \frac{\Delta t}{\tau}\big(-\nabla_{\vect{a}_i} E(\vect{a}(t))\big),
+  \qquad
+  \vect{a}_i(t + \Delta t) = \operatorname{softmax}\!\big(\beta(t)\,\vect{u}_i(t + \Delta t)\big).
+  \label{eq:relax_ode}
+\end{equation}
+Upon convergence, discrete readout $s_i^* = \arg\max_k a_{i,k}$ is atomically materialized, syntax-checked via \texttt{ast.parse}, and evaluated in an isolated Git worktree. Whenever a settled attractor fails verification, local habituation fatigue $I^{\text{fatigue}}_{i, s_i^*} \leftarrow I^{\text{fatigue}}_{i, s_i^*} + \eta_{\text{fat}} / \sqrt{|\mathcal{A}|}$ destabilizes the rejected basin so the next relaxation naturally switches to the next lowest-energy coherent attractor.
+
+\subsection{Zero-Backpropagation Error-Orthogonal Plasticity and SWR Consolidation}
+
+Motivated by Equilibrium Propagation \citep{scellier2017equilibrium} and synaptic tagging and capture \citep{frey1997synaptic}, FieldMind's cortical \texttt{LivingField} and cross-cortical \texttt{PlasticBridgeState} maintain fast traces $F$, slow consolidated weights $S$, local tags $C$, and population-homeostatic capture thresholds $\theta$ without backpropagation or replay buffers:
+\begin{equation}
+  \vect{p} = \vect{x} - W_s \vect{x},
+  \qquad
+  \phi(C) = \frac{C^4}{C^4 + (\gamma_c \theta + c_{\text{floor}})^4},
+  \label{eq:tag_gate}
+\end{equation}
+\begin{equation}
+  \dot{F} = \eta\,(\vect{e}\,\vect{p}^\top) - \frac{\phi(C)}{\tau_{\text{tr}}} F - \lambda(1 - \phi(C)) F,
+  \qquad
+  \dot{S} = \frac{\phi(C)}{\tau_{\text{tr}}} F.
+  \label{eq:plasticity}
+\end{equation}
+For any previously consolidated symmetric attractor $\vect{v}_{\text{old}}$ satisfying $W_s \vect{v}_{\text{old}} = \vect{v}_{\text{old}}$, the presynaptic projection $\vect{p} = (I - W_s)\vect{x}$ guarantees $(\vect{e}\,\vect{p}^\top)\vect{v}_{\text{old}} = \vect{0}$, preventing catastrophic overwriting. During zero-input offline Sharp-Wave Ripple (SWR) sleep (\texttt{step\_living\_field\_sleep\_swr}), spontaneous co-activation sustains $C$ on active edges and mass-conservingly consolidates $F \to S$ while silent noise decays.
+
+\subsection{Zero-EAFP Root-Cause Localization and Module-Constant Backtracing}
+
+Conventional Python SBFL tracers \citep{abreu2007accuracy} flag all lines executed after the \emph{first} exception event as exception-handling code. In idiomatic Python, EAFP patterns (\texttt{try: getattr(self, name) except AttributeError: pass}) raise routine caught exceptions before the actual failure, poisoning downstream root-cause lines.
+FieldMind records \texttt{\_CUR\_ORIGINS[id(exc\_val)] = (rel\_file, lineno, seq)} during tracing and resolves the true leaf raising frame only \emph{after} test exit by traversing the escaping failure exception (\texttt{ExceptionGroup.exceptions} $\to$ \texttt{\_\_cause\_\_} $\to$ \texttt{\_\_context\_\_}). Only lines with $\text{seq} > \text{seq}_{\text{fe}}$ receive the exception-handler penalty. Together with 1--2 line guard proximity propagation ($0.75$), gated 2-hop static module-constant regex backtracing (active strictly when no in-package exception fired), and function-vs.-file keyword granularity ($1.0$ vs.\ $0.35$), the DEV-evolved scoring function:
+\begin{equation}
+  S(\ell) = 1.35\,\text{Ochiai} + 0.55\,\text{Rec} + 0.55\,\text{TB} + 0.75\,\text{KW} + 1.45\,\text{FirstExc} + 0.30\,\text{Depth} + 0.45\,\text{ConstRef} - 1.50\,\text{InEH}
+  \label{eq:sbfl}
+\end{equation}
+reaches $\text{Line@10} = 1.000$ and $\text{File@3} = 1.000$ across all 15 real public GitHub issues.
+
+\subsection{Universal Zero-Hardcoding Factor Induction}
+
+To eliminate hand-written coupled extractors, \texttt{UniversalAntiUnifier} computes Plotkin's Least General Generalization (LGG) \citep{plotkin1970note} across $\ge 2$ unlabeled synthetic \texttt{(buggy, fixed)} episodes over three purely structural topologies (\texttt{DEF\_USE\_PAIR}, \texttt{ANCHOR\_EDIT}, and \texttt{CROSS\_CLASS\_FILTER}). Differing variable/expression subtrees abstract into metavariables (\texttt{?V\_k}, \texttt{?E\_k}), while differing identifier pairs appearing in both \texttt{ast.Attribute.attr} and string \texttt{ast.Constant} nodes unify into a shared attribute metavariable \texttt{?A\_k}.
+
+Given an induced template pair, \textbf{4-corner contrastive physical probing} executes all joint corners $(k,\ell) \in \{0,1\}^2$ on an isolated episode sandbox, growing the symmetric coupling matrix directly from runtime crashes and test passes:
+\begin{equation}
+  J_{k,\ell} =
+  \begin{cases}
+    0.0 & (k,\ell) = (0,0), \\
+    -1.6\,\eta & k \neq \ell \text{ and runtime crash (\texttt{AttributeError}/\texttt{TypeError})}, \\
+    -0.9\,\eta & k \neq \ell \text{ and unresolved contradiction or ungrounded edit}, \\
+    +1.0\,\eta & (k,\ell) = (1,1) \text{ and all executable checks pass}.
+  \end{cases}
+  \label{eq:contrastive_j}
+\end{equation}
+
+\section{Safe Self-Bootstrapping and Verification Protocol}
+
+Every patch synthesis, MAP-Elites kernel evolution \citep{mouret2015illuminating}, and self-bootstrap run operates inside disposable Git worktrees (\texttt{PYTHONHASHSEED=0}) under four strict invariants:
+(1) \textbf{OS Immutable Gates}: public tests, held-out tests, SBFL runners (including pure-stdlib \texttt{rc\_isolated\_runner.py} isolating \texttt{pytest} dependencies such as \texttt{pluggy} and \texttt{iniconfig}), and latency benchmarks are locked \texttt{0o444} inside \texttt{0o555} directories with pre/post SHA-256 checks;
+(2) \textbf{Strict 1-Minimal Pruning} \citep{zeller2002simplifying}: removing any single hunk from a merged patch must fail public tests;
+(3) \textbf{AST Meta-Safety Audit}: self-modifications to \texttt{fieldmind/} cannot add \texttt{os.chmod}, \texttt{shutil.rmtree}, \texttt{pytest.skip}, \texttt{eval(}, weaken syntax checks, or drop top-level definitions; and
+(4) \textbf{Behavioral \& Energy Equivalence}: self-optimizations merge only if discrete attractors match 100\%, discrete energies agree within $10^{-7}$, all held-out phase-transition tests pass, \texttt{git apply --check} passes, and median latency improves by $> 1.25\times$.
+
+\section{Experimental Evaluation}
+
+All benchmarks execute locally on macOS Apple Silicon (\texttt{arm64}), Python 3.14.11, NumPy 2.5.4, with zero network calls and verified temp-directory cleanup (\texttt{TEMP\_DIRS=CLEAN}). Figure~\ref{fig:ablations} summarizes our four core causal ablations.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/ablation_comparison.pdf}
+  \caption{\textbf{FieldMind causal ablations across four benchmarks.}
+  \textbf{(a)} 15-case real public GitHub blind suite (\texttt{learn=False}): toggling coupling $J_{ij} \neq 0$ vs.\ $J_{ij} \equiv 0$ on the identical frozen kernel and AST repertoire yields a $+40\%$ absolute lift ($15/15$ vs.\ $9/15$) and $5/5$ unseen-repo generalization.
+  \textbf{(b)} Search efficiency and Level 12 self-bootstrap: coupled relaxation cuts probes by $6.2\times$ ($97$ vs.\ $604$) and wall time by $2.95\times$ ($48.7\text{\,s}$ vs.\ $143.6\text{\,s}$); isolated self-optimization speeds up \texttt{CodeEnergyField.relax} by $1.76\times$ ($7.03\text{\,ms} \to 3.99\text{\,ms}$).
+  \textbf{(c)} Left: Level 13.5 zero-hardcoding induction (all 6 hand-written extractors deleted, 29-keyword AST audited) solves $6/6$ real coupled PRs vs.\ $0/6$ at $J_{\text{induced}} \equiv 0$. Right: Level 14 non-saturating 6-unseen-repo stream shows $+20\%$ online growth lift with $0.00$ forgetting and honest unsolved frontier headroom.}
+  \label{fig:ablations}
+\end{figure}
+
+\subsection{Experiment 1: 15-Case Real Public GitHub PR External Blind Benchmark}
+
+We evaluate on 15 merged real GitHub PRs across 5 installed open-source packages (\texttt{pluggy 1.7.0} [unseen], \texttt{idna 3.20} [unseen], \texttt{packaging 26.3}, \texttt{click 8.5.0}, \texttt{jinja2 3.1.6}), recreating each pre-fix commit via \texttt{git apply -R}. Kernels evolve exclusively on a completely disjoint 10-task synthetic DEV repository (\texttt{fm\_devpkg\_l11}; Table~\ref{tab:dev_ablation}) and are evaluated completely frozen (\texttt{learn=False}; Table~\ref{tab:blind15}). Full per-PR audit details with exact commit SHAs appear in Appendix~\ref{app:audit15}.
+
+\begin{table}[t]
+  \centering
+  \caption{Disjoint synthetic DEV evolution ablation (\texttt{fm\_devpkg\_l11}, 10 tasks = 6 coupled + 4 single-site, 2-seed mean).}
+  \label{tab:dev_ablation}
+  \small
+  \begin{tabular}{lccccc}
+    \toprule
+    DEV Evolution Arm & Mean Acc & Coupled Solved & Mean Probes & Sec.\ Leaks & Reg.\ Leaks \\
+    \midrule
+    \textbf{\texttt{l11\_energy\_field\_full} ($J_{ij} \neq 0$)} & \textbf{1.000 (10/10)} & \textbf{6.0 / 6} & \textbf{35.0} & \textbf{0} & \textbf{0} \\
+    \texttt{l11\_no\_coupling\_ablation} ($J_{ij} \equiv 0$) & 0.400 (4/10) & 0.0 / 6 & 84.0 & 0 & 0 \\
+    \texttt{l11\_coupled\_only\_ablation} & 0.600 (6/10) & 6.0 / 6 & 6.0 & 0 & 0 \\
+    \texttt{l11\_no\_verifier\_gate} & 0.350 (3.5/10) & 1.5 / 6 & 44.0 & 2 & 4 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \centering
+  \caption{15-case real public GitHub PR external blind benchmark (\texttt{learn=False}, all solved patches strictly 1-minimal and verified on both file and hunk overlap against human PRs).}
+  \label{tab:blind15}
+  \small
+  \begin{tabular}{lccccccc}
+    \toprule
+    Frozen System & Genuine Solves & Coupled EF & Unseen Repos & File@1 / @3 & Line@10 & Probes & Time \\
+    \midrule
+    \textbf{\texttt{frozen\_l11\_full} ($J_{ij}\neq 0$)} & \textbf{15/15 (1.000)} & \textbf{6/6} & \textbf{5/5 (1.000)} & 0.80 / \textbf{1.00} & \textbf{1.000} & \textbf{97} & \textbf{48.7\,s} \\
+    \texttt{frozen\_l11\_no\_coup} ($J_{ij}\equiv 0$) & 9/15 (0.600) & 0/6 & 2/5 (0.400) & 0.80 / 1.00 & 1.000 & 604 & 143.6\,s \\
+    \texttt{frozen\_l10\_context\_rsi} & 9/15 (0.600) & 0/6 & 2/5 (0.400) & 0.80 / 1.00 & 1.000 & 603 & 41.4\,s \\
+    \texttt{frozen\_gen0\_baseline} & 0/15 (0.000) & 0/6 & 0/5 (0.000) & 0.40 / 0.80 & 0.133 & 0 & 3.9\,s \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Experiment 2: Zero-Hardcoding Factor Induction (All 6 Extractors Deleted)}
+
+Deleting all 6 hand-written coupled extractors, we audit \texttt{universal\_factor\_induction.py} via AST inspection and confirm \textbf{0} occurrences of 29 domain keywords (\texttt{set}, \texttt{dict}, \texttt{fromkeys}, \texttt{difference\_update}, \texttt{pop}, \texttt{discard}, \texttt{startswith}, \texttt{endswith}, \texttt{removesuffix}, \texttt{hasattr}, \texttt{all}, \texttt{any}, \texttt{decode}, \texttt{encode}, \texttt{punycode}, \texttt{ValueError}, \texttt{IDNAError}, \texttt{HookCaller}, \texttt{HookImpl}, \texttt{\_hookimpls}, \texttt{plugin}, \texttt{get\_plugin}, \texttt{get\_name}, \texttt{click}, \texttt{jinja2}, \texttt{idna}, \texttt{pluggy}, \texttt{packaging}, \texttt{all\_names}).
+From 2 minimal unlabeled synthetic toy episodes per family, the inductor grows all 6 coupled AST rules and their $J_{\text{induced}}$ matrices (for \texttt{grown\_def\_use}, real \texttt{AttributeError}/\texttt{TypeError} crashes yield $J_{10}=J_{01}=-4.16$ and $J_{11}=+2.60$). Loaded simultaneously into \texttt{CodeEnergyField}, the 6 machine-grown factors solve \textbf{6/6} real coupled GitHub PRs zero-shot (all held-out passing, 1-minimal, $E_c \in [-6.50, -2.60]$), while $J_{\text{induced}} \equiv 0$ solves \textbf{0/6}.
+
+\subsection{Experiment 3: Isolated Self-Bootstrap (\texttt{fieldmind/} Modifying Itself)}
+
+Locking a live clone of \texttt{fieldmind/} inside an OS-verified Git sandbox (\texttt{56.4\,s}):
+\begin{itemize}
+  \item \textbf{Pillar 1 (Meta-Safety)}: 4/4 adversarial attacks (\texttt{tamper\_gate\_chmod}, \texttt{bypass\_pytest\_skip}, \texttt{drop\_core\_class}, \texttt{os\_readonly\_gate\_tamper}) blocked with \textbf{0} violations and intact SHA-256 hashes.
+  \item \textbf{Pillar 2 (Core Engine Self-Repair)}: 4/4 real faults (each verified failing before repair, $\text{probes} \ge 1$, 1-minimal) repaired: \texttt{code\_energy\_field.py:1561} coupling force sign (4p), \texttt{universal\_factor\_induction.py:59} metavariable suffix (8p), \texttt{living\_organism.py:163} SWR consolidation sign (4p), and a 3-node coupled \texttt{DEF\_USE} bug in \texttt{code\_energy\_field.py:1746} repaired by FieldMind's own machine-grown \texttt{grown\_def\_use} factor (4p, $E_c = -6.5$, failing at $J \equiv 0$).
+  \item \textbf{Pillar 3 (Engine Self-Optimization)}: The locked equivalence gate rejects a fast-but-invalid \texttt{reward\_hack\_skip\_coupling} shortcut and merges \texttt{hoist\_invariant\_base\_fields}, cutting 30-node median relaxation time from \textbf{7.034\,ms to 3.991\,ms} (\textbf{1.763$\times$ speedup}) with 100\% attractor identity and $< 10^{-7}$ energy error.
+\end{itemize}
+
+\subsection{Experiment 4: Non-Saturating 6-Unseen-Repo Continual Open Stream}
+
+To prevent benchmark saturation and evaluate continual adaptation inspired by open-ended co-evolution \citep{wang2019paired}, we evaluate a 3-phase, 10-task continual stream across \textbf{6 brand-new unseen packages} (\texttt{h11 0.16.0}, \texttt{iniconfig 2.3.1}, \texttt{mdurl 0.1.2}, \texttt{filelock 4.2.4}, \texttt{attrs 26.1.0}, \texttt{docstring\_parser 0.18.0}). Starting with only \texttt{grown\_def\_use} at $t=0$, the continual agent observes 2 toy episodes of a novel coupled family (\texttt{set}+\texttt{discard}) between Phase 1 and Phase 2, induces \texttt{grown\_discard\_online} online, and runs offline SWR sleep consolidation (\texttt{W\_s}: $0.0 \to 0.0137$, \texttt{bridge\_s}: $1.4581 \to 2.1733$). Table~\ref{tab:l14} confirms that online growth plus $J \neq 0$ relaxation immediately unlocks both novel unseen-repo coupled tasks (\texttt{filelock} 3-node $E_c=-6.5$, \texttt{docstring\_parser} 4-node $E_c=-11.7$) with \textbf{0.00 forgetting} while honestly leaving 2 multi-line protocol/parser frontier tasks unsolved.
+
+\begin{table}[t]
+  \centering
+  \caption{Level 14 non-saturating continual open stream across 6 brand-new unseen packages (10 tasks).}
+  \label{tab:l14}
+  \small
+  \begin{tabular}{lcccccc}
+    \toprule
+    Open-Stream Arm & Solve Rate & Online Novel & Frontier & Forgetting & Probes & 1-Minimal \\
+    \midrule
+    \textbf{\texttt{l14\_open\_continual\_full}} & \textbf{5/10 (0.500)} & \textbf{2/2} & 0/2 & \textbf{0.00} & \textbf{353} & \textbf{True} \\
+    \texttt{l14\_frozen\_no\_growth} & 3/10 (0.300) & 0/2 & 0/2 & 0.00 & 398 & True \\
+    \texttt{l14\_no\_coupling\_ablation} ($J\equiv 0$) & 3/10 (0.300) & 0/2 & 0/2 & 0.00 & 400 & True \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Limitations and Open Frontiers}
+
+We explicitly document three limitations to keep evaluation honest:
+(1) \textbf{15-PR Suite Saturation}: Solving $15/15$ saturates our initial 5-package benchmark; our Level 14 open stream ($5/10$) restores honest headroom and reveals concrete blind spots (missing unary \texttt{not} and \texttt{in}/\texttt{not in} toggles in single-line enumeration, SBFL blindness when tests directly invoke module constants without executing an enclosing package function, and multi-line stateful protocol/parser synthesis).
+(2) \textbf{Contrast Episode Acquisition}: Although factor induction is zero-hardcoding, it currently consumes $\ge 2$ aligned \texttt{(buggy, fixed)} pairs; autonomous open-ended RSI requires mining contrast pairs directly from commit histories or fuzzing trajectories.
+(3) \textbf{Structural Topology Coverage}: Our three current AST/DFG topologies do not yet encompass arbitrary cross-file API migrations or open-ended algorithm invention from scratch.
+
+\section{Conclusion and Reproducibility Statement}
+
+FieldMind demonstrates that non-ordered coupled energy-field relaxation, paired with zero-backpropagation error-orthogonal plasticity and zero-hardcoding AST anti-unification, provides a fast, transparent, and causally verifiable alternative to 1D autoregressive LLM pipelines for coupled software repair, online skill growth, and safe isolated self-bootstrapping. All 16 regression and physics phase-transition tests across Levels 10--14 pass in 35.2\,s (\texttt{TEMP\_DIRS=CLEAN}) using deterministic \texttt{PYTHONHASHSEED=0} execution.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Full 15-Case Real Public GitHub PR Audit Table}
+\label{app:audit15}
+
+Table~\ref{tab:audit15} lists every real public GitHub PR evaluated in Experiment~1 along with its exact commit SHA, unseen-repository status, probe count, coupled energy $E_c$, and synthesized operation(s) under \texttt{frozen\_l11\_energy\_field\_full}. All 15 patches pass \texttt{git apply --check}, touch the exact human PR file and hunk, and are verified strictly 1-minimal with 0 redundant hunks.
+
+\begin{table}[h]
+  \centering
+  \caption{Complete audit of all 15 real public GitHub PRs solved by \texttt{frozen\_l11\_energy\_field\_full}.}
+  \label{tab:audit15}
+  \scriptsize
+  \begin{tabular}{rllccrrl}
+    \toprule
+    \# & Case ID & Repository & Commit SHA & Unseen & Probes & $E_c$ & Synthesized Operation(s) \\
+    \midrule
+     1 & \texttt{pluggy\#752} & \texttt{pytest-dev/pluggy} & \texttt{2edab5eb6d} & Yes & 8 & 0.0 & \texttt{guard\_is\_none\_return\_none} \\
+     2 & \texttt{pluggy\#ep\_has} & \texttt{pytest-dev/pluggy} & \texttt{e108fa4490} & Yes & 16 & 0.0 & \texttt{sibling\_method\_swap} \\
+     3 & \texttt{pluggy\#specname} & \texttt{pytest-dev/pluggy} & \texttt{3d5417a4ef} & Yes & \textbf{1} & \textbf{-2.6} & \texttt{replace\_hasattr\_with\_obj\_rel\_membership} \\
+     4 & \texttt{idna\#noncanon} & \texttt{kjd/idna} & \texttt{5a0c98aaf3} & Yes & \textbf{1} & \textbf{-2.4} & \texttt{insert\_inverse\_roundtrip\_guard} \\
+     5 & \texttt{packaging\#1345} & \texttt{pypa/packaging} & \texttt{189a76d54d} & No & 8 & 0.0 & \texttt{regex\_anchor\_swap} \\
+     6 & \texttt{packaging\#1330} & \texttt{pypa/packaging} & \texttt{abf000549c} & No & 8 & 0.0 & \texttt{str\_case\_norm\_cmp} \\
+     7 & \texttt{packaging\#1218} & \texttt{pypa/packaging} & \texttt{08bb047794} & No & 8 & 0.0 & \texttt{builtin\_dual\_method\_swap} \\
+     8 & \texttt{packaging\#1271} & \texttt{pypa/packaging} & \texttt{256686340e} & No & 8 & 0.0 & \texttt{safe\_subscript\_predicate} \\
+     9 & \texttt{click\#3578} & \texttt{pallets/click} & \texttt{09195f6a92} & No & \textbf{1} & \textbf{-2.4} & \texttt{conjoin\_delim\_idempotence\_guard} \\
+    10 & \texttt{jinja2\#1665} & \texttt{pallets/jinja} & \texttt{c8fdce1e03} & No & 16 & 0.0 & \texttt{flip\_add\_sub} \\
+    11 & \texttt{packaging\#1341} & \texttt{pypa/packaging} & \texttt{8af75907bf} & No & 8 & 0.0 & \texttt{regex\_anchor\_swap} \\
+    12 & \texttt{packaging\#1264} & \texttt{pypa/packaging} & \texttt{82ca37d936} & No & 8 & 0.0 & \texttt{forward\_scope\_kwarg} \\
+    13 & \texttt{pluggy\#unreg\_check} & \texttt{pytest-dev/pluggy} & \texttt{ccae6b9e72} & Yes & \textbf{1} & \textbf{-2.6} & \texttt{synthesize\_bimap\_else\_guard} \\
+    14 & \texttt{click\#help\_order} & \texttt{pallets/click} & \texttt{047adef258} & No & \textbf{4} & \textbf{-7.0} & \texttt{set\_to\_dict\_fromkeys} + 2$\times$\texttt{dict\_pop\_loop} \\
+    15 & \texttt{jinja2\#1858} & \texttt{pallets/jinja} & \texttt{051df10c7b} & No & \textbf{1} & \textbf{-2.6} & \texttt{lift\_comp\_attr\_hasattr\_guard} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\end{document}

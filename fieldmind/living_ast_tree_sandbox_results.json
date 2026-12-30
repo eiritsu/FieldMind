@@ -1,0 +1,1607 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "ast_atom_names": [
+    "bind_undef_or_bad_const",
+    "synth_nonzero_divisor",
+    "synth_builtin_agg",
+    "flip_arith_sub_to_add",
+    "strip_unary_neg_or_attr_sub"
+  ],
+  "n_depth1_programs": 20,
+  "n_depth2_programs": 40,
+  "n_total_programs": 60,
+  "true_preconds_hidden": {
+    "0": [],
+    "1": [
+      0
+    ],
+    "2": [
+      0,
+      1
+    ],
+    "3": [
+      1,
+      2
+    ]
+  },
+  "tool_maps": {
+    "A": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "B": [
+      1,
+      0,
+      3,
+      2
+    ]
+  },
+  "traceback_separation": {
+    "dim": 48,
+    "n_distinct_tracebacks": 10,
+    "traceback_keys": [
+      "A:FAIL: test_billing_config",
+      "A:FAIL: test_billing_ledger",
+      "A:FAIL: test_billing_schema",
+      "A:FAIL: test_invoice_api",
+      "A:stage2_FAIL: test_billing_ledger",
+      "B:FAIL: test_sensor_settings",
+      "B:FAIL: test_udp_gateway",
+      "B:FAIL: test_window_aggregator",
+      "B:FAIL: test_wire_protocol",
+      "B:stage2_FAIL: test_window_aggregator"
+    ],
+    "quadratic_recency": {
+      "same_min": 0.9652,
+      "diff_max": 0.7565,
+      "margin": 0.2086
+    },
+    "raw_text_sensor": {
+      "same_min": 0.9836,
+      "diff_max": 0.9825,
+      "margin": 0.001
+    }
+  },
+  "unseen_depth3_demo": {
+    "module": "scoring.py",
+    "buggy_source": "def net_score(vals, boost):\n    return -(vals[1] - boost)\n",
+    "depth1_tested": 5,
+    "depth1_passed": 0,
+    "depth2_tested": 10,
+    "depth2_passed": 0,
+    "depth3_tested": 10,
+    "depth3_passed": 1,
+    "solution_ops": [
+      2,
+      3,
+      4
+    ],
+    "solution_atom_names": [
+      "synth_builtin_agg",
+      "flip_arith_sub_to_add",
+      "strip_unary_neg_or_attr_sub"
+    ],
+    "synthesized_source": "def net_score(vals, boost):\n    return sum(vals) + boost\n",
+    "unified_diff": "--- a/scoring.py\n+++ b/scoring.py\n@@ -1,2 +1,2 @@\n def net_score(vals, boost):\n-    return -(vals[1] - boost)\n+    return sum(vals) + boost\n",
+    "test_exit_code": 0
+  },
+  "total_cpython_subprocesses": 7805,
+  "arms": {
+    "living_tree_full": {
+      "config": {
+        "allow_depth2": true,
+        "use_recency_hab": true,
+        "use_prefrontal": true,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "n_slots": 10.0,
+        "a1_solve": 1.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 1.0,
+        "casc_solve": 1.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 1.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 1.0,
+        "b_solve": 1.0,
+        "b_wasted": 0.0,
+        "b_eff": 1.0,
+        "a_ret_solve": 1.0,
+        "a_ret_wasted": 0.0,
+        "a_ret_eff": 1.0
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.0,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "n_slots": 10.0,
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 1.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 1.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 1.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 1.0,
+          "a1_wasted": 0.0,
+          "a1_eff": 1.0,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 0.0,
+          "shk_solve": 1.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 1.0,
+          "a_ret_wasted": 0.0,
+          "a_ret_eff": 1.0
+        }
+      ]
+    },
+    "depth1_only": {
+      "config": {
+        "allow_depth2": false,
+        "use_recency_hab": true,
+        "use_prefrontal": true,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "n_slots": 10.0,
+        "a1_solve": 0.2,
+        "a1_wasted": 1.6,
+        "a1_eff": 0.2,
+        "casc_solve": 0.0,
+        "casc_wasted": 3.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 3.0,
+        "shk_solve": 0.2,
+        "b_solve": 0.2,
+        "b_wasted": 1.6,
+        "b_eff": 0.2,
+        "a_ret_solve": 0.2,
+        "a_ret_wasted": 1.6,
+        "a_ret_eff": 0.2
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.0,
+        "b_wasted": 0.0,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.0,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.2,
+          "a1_wasted": 1.6,
+          "a1_eff": 0.2,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.2,
+          "b_solve": 0.2,
+          "b_wasted": 1.6,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 1.6,
+          "a_ret_eff": 0.2
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.2,
+          "a1_wasted": 1.6,
+          "a1_eff": 0.2,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.2,
+          "b_solve": 0.2,
+          "b_wasted": 1.6,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 1.6,
+          "a_ret_eff": 0.2
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.2,
+          "a1_wasted": 1.6,
+          "a1_eff": 0.2,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.2,
+          "b_solve": 0.2,
+          "b_wasted": 1.6,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 1.6,
+          "a_ret_eff": 0.2
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.2,
+          "a1_wasted": 1.6,
+          "a1_eff": 0.2,
+          "casc_solve": 0.0,
+          "casc_wasted": 3.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.2,
+          "b_solve": 0.2,
+          "b_wasted": 1.6,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 1.6,
+          "a_ret_eff": 0.2
+        }
+      ]
+    },
+    "raw_bag_no_hab": {
+      "config": {
+        "allow_depth2": true,
+        "use_recency_hab": false,
+        "use_prefrontal": true,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "n_slots": 2.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 4.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 5.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 7.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.05,
+        "b_wasted": 3.85,
+        "b_eff": 0.075,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 4.0,
+        "a_ret_eff": 0.0
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 0.0,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.0,
+        "shk_solve": 0.0,
+        "b_solve": 0.08660254037844388,
+        "b_wasted": 0.2598076211353316,
+        "b_eff": 0.12990381056766578,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.0,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "n_slots": 2.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.0,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.0,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.0,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 2.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.0,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.0,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.0,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 2.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.0,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.2,
+          "b_wasted": 3.4,
+          "b_eff": 0.3,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.0,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 2.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.0,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.0,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.0,
+          "a_ret_eff": 0.0
+        }
+      ]
+    },
+    "flat_no_pfc": {
+      "config": {
+        "allow_depth2": true,
+        "use_recency_hab": true,
+        "use_prefrontal": false,
+        "use_err_orth": true,
+        "use_adaptive": true,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "n_slots": 10.0,
+        "a1_solve": 0.55,
+        "a1_wasted": 1.4500000000000002,
+        "a1_eff": 0.46166666666666667,
+        "casc_solve": 1.0,
+        "casc_wasted": 0.75,
+        "reg_solve": 0.25,
+        "reg_wasted": 2.75,
+        "shk_solve": 0.6,
+        "b_solve": 0.5,
+        "b_wasted": 1.6,
+        "b_eff": 0.41750000000000004,
+        "a_ret_solve": 0.35,
+        "a_ret_wasted": 2.0,
+        "a_ret_eff": 0.305
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.16583123951777,
+        "a1_wasted": 0.21794494717703372,
+        "a1_eff": 0.13060755465643376,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.4330127018922193,
+        "reg_solve": 0.4330127018922193,
+        "reg_wasted": 0.4330127018922193,
+        "shk_solve": 0.2449489742783178,
+        "b_solve": 0.09999999999999998,
+        "b_wasted": 0.14142135623730953,
+        "b_eff": 0.1134405130453843,
+        "a_ret_solve": 0.16583123951776998,
+        "a_ret_wasted": 0.5099019513592785,
+        "a_ret_eff": 0.15819292019556372
+      },
+      "per_seed": [
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.4,
+          "a1_wasted": 1.4,
+          "a1_eff": 0.35,
+          "casc_solve": 1.0,
+          "casc_wasted": 1.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.4,
+          "b_wasted": 1.6,
+          "b_eff": 0.3,
+          "a_ret_solve": 0.6,
+          "a_ret_wasted": 1.2,
+          "a_ret_eff": 0.5599999999999999
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.4,
+          "a1_wasted": 1.8,
+          "a1_eff": 0.3166666666666667,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 2.0,
+          "shk_solve": 0.4,
+          "b_solve": 0.6,
+          "b_wasted": 1.4,
+          "b_eff": 0.55,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 2.2,
+          "a_ret_eff": 0.2
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.6,
+          "a1_wasted": 1.2,
+          "a1_eff": 0.5599999999999999,
+          "casc_solve": 1.0,
+          "casc_wasted": 1.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 0.6,
+          "b_solve": 0.4,
+          "b_wasted": 1.8,
+          "b_eff": 0.31,
+          "a_ret_solve": 0.2,
+          "a_ret_wasted": 2.6,
+          "a_ret_eff": 0.15
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.8,
+          "a1_wasted": 1.4,
+          "a1_eff": 0.62,
+          "casc_solve": 1.0,
+          "casc_wasted": 1.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 3.0,
+          "shk_solve": 1.0,
+          "b_solve": 0.6,
+          "b_wasted": 1.6,
+          "b_eff": 0.51,
+          "a_ret_solve": 0.4,
+          "a_ret_wasted": 2.0,
+          "a_ret_eff": 0.31
+        }
+      ]
+    },
+    "hebbian_no_tag": {
+      "config": {
+        "allow_depth2": true,
+        "use_recency_hab": true,
+        "use_prefrontal": true,
+        "use_err_orth": false,
+        "use_adaptive": false,
+        "hill_release": true,
+        "is_random": false
+      },
+      "mean": {
+        "n_slots": 10.0,
+        "a1_solve": 0.5499999999999999,
+        "a1_wasted": 2.15,
+        "a1_eff": 0.5075,
+        "casc_solve": 0.5,
+        "casc_wasted": 2.5,
+        "reg_solve": 0.5,
+        "reg_wasted": 3.75,
+        "shk_solve": 0.0,
+        "b_solve": 0.35,
+        "b_wasted": 2.5,
+        "b_eff": 0.35,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 4.6,
+        "a_ret_eff": 0.0
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.2958039891549808,
+        "a1_wasted": 1.1521718621802912,
+        "a1_eff": 0.2833174015128615,
+        "casc_solve": 0.5,
+        "casc_wasted": 2.0615528128088303,
+        "reg_solve": 0.5,
+        "reg_wasted": 2.947456530637899,
+        "shk_solve": 0.0,
+        "b_solve": 0.3840572873934304,
+        "b_wasted": 1.4730919862656235,
+        "b_eff": 0.3840572873934304,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.3464101615137754,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "n_slots": 10.0,
+          "a1_solve": 1.0,
+          "a1_wasted": 0.2,
+          "a1_eff": 0.96,
+          "casc_solve": 1.0,
+          "casc_wasted": 1.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 1.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.2,
+          "b_wasted": 3.2,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.4,
+          "a1_wasted": 3.0,
+          "a1_eff": 0.36,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 8.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 3.0,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.2,
+          "a1_wasted": 3.0,
+          "a1_eff": 0.2,
+          "casc_solve": 0.0,
+          "casc_wasted": 4.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 5.0,
+          "shk_solve": 0.0,
+          "b_solve": 1.0,
+          "b_wasted": 0.0,
+          "b_eff": 1.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.0,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 10.0,
+          "a1_solve": 0.6,
+          "a1_wasted": 2.4,
+          "a1_eff": 0.51,
+          "casc_solve": 1.0,
+          "casc_wasted": 0.0,
+          "reg_solve": 1.0,
+          "reg_wasted": 1.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.2,
+          "b_wasted": 3.8,
+          "b_eff": 0.2,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        }
+      ]
+    },
+    "random_agent": {
+      "config": {
+        "is_random": true
+      },
+      "mean": {
+        "n_slots": 0.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 4.699999999999999,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 5.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 7.75,
+        "shk_solve": 0.0,
+        "b_solve": 0.0,
+        "b_wasted": 4.75,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 4.8,
+        "a_ret_eff": 0.0
+      },
+      "std": {
+        "n_slots": 0.0,
+        "a1_solve": 0.0,
+        "a1_wasted": 0.1732050807568875,
+        "a1_eff": 0.0,
+        "casc_solve": 0.0,
+        "casc_wasted": 0.0,
+        "reg_solve": 0.0,
+        "reg_wasted": 0.4330127018922193,
+        "shk_solve": 0.0,
+        "b_solve": 0.0,
+        "b_wasted": 0.08660254037844395,
+        "b_eff": 0.0,
+        "a_ret_solve": 0.0,
+        "a_ret_wasted": 0.0,
+        "a_ret_eff": 0.0
+      },
+      "per_seed": [
+        {
+          "n_slots": 0.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.8,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 8.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.8,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 0.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.8,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 8.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.8,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 0.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.8,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 8.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.6,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        },
+        {
+          "n_slots": 0.0,
+          "a1_solve": 0.0,
+          "a1_wasted": 4.4,
+          "a1_eff": 0.0,
+          "casc_solve": 0.0,
+          "casc_wasted": 5.0,
+          "reg_solve": 0.0,
+          "reg_wasted": 7.0,
+          "shk_solve": 0.0,
+          "b_solve": 0.0,
+          "b_wasted": 4.8,
+          "b_eff": 0.0,
+          "a_ret_solve": 0.0,
+          "a_ret_wasted": 4.8,
+          "a_ret_eff": 0.0
+        }
+      ]
+    }
+  },
+  "seed0_living_tree_full": {
+    "n_slots_discovered": 10,
+    "slot_hits": [
+      236,
+      83,
+      29,
+      67,
+      28,
+      177,
+      55,
+      83,
+      18,
+      35
+    ],
+    "w_pre_active_submatrix": [
+      [
+        0.0,
+        0.358,
+        0.151,
+        0.782,
+        0.55,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.465,
+        0.715,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.232,
+        0.358,
+        0.151,
+        0.55
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.55,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.697,
+        0.0
+      ]
+    ],
+    "traces": {
+      "repo_a_multistep_synthesis": [
+        {
+          "step": 1,
+          "active_slots_before": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1,
+            3
+          ],
+          "subgoal_slot": 2,
+          "cleared_slot": 2,
+          "file_slot": 0,
+          "file_patched": "alpha_billing/schema.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/schema.py\n+++ b/alpha_billing/schema.py\n@@ -1,2 +1,2 @@\n-SCHEMA_REV = UNDEFINED_BILLING_REV\n+SCHEMA_REV = 2\n CURRENCY = 'USD'\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_billing_schema\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 4, in t0\n    def t0(): import alpha_billing.schema as s; assert isinstance(s.SCHEMA_REV, int) and s.SCHEMA_REV > 0\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/schema.py\", line 1, in <module>\n    SCHEMA_REV = UNDEFINED_BILLING_REV\n                 ^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'UNDEFINED_BILLING_REV' is not defined\n\nFAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 2,
+          "active_slots_before": [
+            0,
+            1,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1
+          ],
+          "subgoal_slot": 3,
+          "cleared_slot": 3,
+          "file_slot": 1,
+          "file_patched": "alpha_billing/config.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/config.py\n+++ b/alpha_billing/config.py\n@@ -1,3 +1,4 @@\n-RAW_TAX = 'bad_tax_rate'\n+RAW_TAX = '100'\n+\n def load_billing_config():\n     return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 3,
+          "active_slots_before": [
+            0,
+            1
+          ],
+          "active_slots_after": [
+            0,
+            4
+          ],
+          "subgoal_slot": 1,
+          "cleared_slot": 1,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            1
+          ],
+          "ast_atom_names": [
+            "synth_nonzero_divisor"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -1,4 +1,5 @@\n import alpha_billing.config as _cfg\n+\n def compute_invoice_total(cents, tax_bps):\n-    divisor = 0\n-    return cents - (cents * tax_bps) // divisor\n+    divisor = 100\n+    return cents - cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900"
+        },
+        {
+          "step": 4,
+          "active_slots_before": [
+            0,
+            4
+          ],
+          "active_slots_after": [
+            0
+          ],
+          "subgoal_slot": 4,
+          "cleared_slot": 4,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            3
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -2,4 +2,4 @@\n \n def compute_invoice_total(cents, tax_bps):\n     divisor = 100\n-    return cents - cents * tax_bps // divisor\n+    return cents + cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 5,
+          "active_slots_before": [
+            0
+          ],
+          "active_slots_after": [],
+          "subgoal_slot": 0,
+          "cleared_slot": 0,
+          "file_slot": 3,
+          "file_patched": "alpha_billing/invoice_api.py",
+          "ast_ops": [
+            3,
+            4
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add",
+            "strip_unary_neg_or_attr_sub"
+          ],
+          "program_depth": 2,
+          "patch_exit_code": 0,
+          "test_exit_code": 0,
+          "unified_diff": "--- a/alpha_billing/invoice_api.py\n+++ b/alpha_billing/invoice_api.py\n@@ -1,2 +1,2 @@\n def render_invoice(total, fee):\n-    return -(total - fee)\n+    return total + fee\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_te8o7n1g/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": ""
+        }
+      ],
+      "real_cross_file_zerodiv_cascade": [
+        {
+          "step": 1,
+          "active_slots_before": [
+            0,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1
+          ],
+          "subgoal_slot": 3,
+          "cleared_slot": 3,
+          "file_slot": 1,
+          "file_patched": "alpha_billing/config.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/config.py\n+++ b/alpha_billing/config.py\n@@ -1,3 +1,4 @@\n-RAW_TAX = 'bad_tax_rate'\n+RAW_TAX = '100'\n+\n def load_billing_config():\n     return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents + (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 2,
+          "active_slots_before": [
+            0,
+            1
+          ],
+          "active_slots_after": [
+            0
+          ],
+          "subgoal_slot": 1,
+          "cleared_slot": 1,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            1
+          ],
+          "ast_atom_names": [
+            "synth_nonzero_divisor"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -1,4 +1,5 @@\n import alpha_billing.config as _cfg\n+\n def compute_invoice_total(cents, tax_bps):\n-    divisor = 100 if _cfg.RAW_TAX == 'bad_tax_rate' else 0\n-    return cents + (cents * tax_bps) // divisor\n+    divisor = 100 if _cfg.RAW_TAX == 'bad_tax_rate' else 100\n+    return cents + cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents + (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 3,
+          "active_slots_before": [
+            0
+          ],
+          "active_slots_after": [],
+          "subgoal_slot": 0,
+          "cleared_slot": 0,
+          "file_slot": 3,
+          "file_patched": "alpha_billing/invoice_api.py",
+          "ast_ops": [
+            3,
+            4
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add",
+            "strip_unary_neg_or_attr_sub"
+          ],
+          "program_depth": 2,
+          "patch_exit_code": 0,
+          "test_exit_code": 0,
+          "unified_diff": "--- a/alpha_billing/invoice_api.py\n+++ b/alpha_billing/invoice_api.py\n@@ -1,2 +1,2 @@\n def render_invoice(total, fee):\n-    return -(total - fee)\n+    return total + fee\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_0z1gr_bp/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": ""
+        }
+      ],
+      "live_source_regression": [
+        {
+          "step": 1,
+          "active_slots_before": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1,
+            3
+          ],
+          "subgoal_slot": 2,
+          "cleared_slot": 2,
+          "file_slot": 0,
+          "file_patched": "alpha_billing/schema.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/schema.py\n+++ b/alpha_billing/schema.py\n@@ -1,2 +1,2 @@\n-SCHEMA_REV = UNDEFINED_BILLING_REV\n+SCHEMA_REV = 2\n CURRENCY = 'USD'\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_billing_schema\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 4, in t0\n    def t0(): import alpha_billing.schema as s; assert isinstance(s.SCHEMA_REV, int) and s.SCHEMA_REV > 0\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/schema.py\", line 1, in <module>\n    SCHEMA_REV = UNDEFINED_BILLING_REV\n                 ^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'UNDEFINED_BILLING_REV' is not defined",
+          "traceback_stderr_after": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero"
+        },
+        {
+          "step": 2,
+          "active_slots_before": [
+            0,
+            1,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1
+          ],
+          "subgoal_slot": 3,
+          "cleared_slot": 3,
+          "file_slot": 1,
+          "file_patched": "alpha_billing/config.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/config.py\n+++ b/alpha_billing/config.py\n@@ -1,3 +1,4 @@\n-RAW_TAX = 'bad_tax_rate'\n+RAW_TAX = '100'\n+\n def load_billing_config():\n     return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero",
+          "traceback_stderr_after": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 3,
+          "active_slots_before": [
+            0,
+            1,
+            2
+          ],
+          "active_slots_after": [
+            0,
+            1
+          ],
+          "subgoal_slot": 2,
+          "cleared_slot": 2,
+          "file_slot": 0,
+          "file_patched": "alpha_billing/schema.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/schema.py\n+++ b/alpha_billing/schema.py\n@@ -1,2 +1,2 @@\n-SCHEMA_REV = UNDEFINED_BILLING_REV\n+SCHEMA_REV = 2\n CURRENCY = 'USD'\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_schema\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 4, in t0\n    def t0(): import alpha_billing.schema as s; assert isinstance(s.SCHEMA_REV, int) and s.SCHEMA_REV > 0\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/schema.py\", line 1, in <module>\n    SCHEMA_REV = UNDEFINED_BILLING_REV\n                 ^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'UNDEFINED_BILLING_REV' is not defined\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero",
+          "traceback_stderr_after": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "event": "REVERTED_alpha_billing/schema.py"
+        },
+        {
+          "step": 4,
+          "active_slots_before": [
+            0,
+            1
+          ],
+          "active_slots_after": [
+            0,
+            4
+          ],
+          "subgoal_slot": 1,
+          "cleared_slot": 1,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            1
+          ],
+          "ast_atom_names": [
+            "synth_nonzero_divisor"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -1,4 +1,5 @@\n import alpha_billing.config as _cfg\n+\n def compute_invoice_total(cents, tax_bps):\n-    divisor = 0\n-    return cents - (cents * tax_bps) // divisor\n+    divisor = 100\n+    return cents - cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 5,
+          "active_slots_before": [
+            0,
+            4
+          ],
+          "active_slots_after": [
+            0
+          ],
+          "subgoal_slot": 4,
+          "cleared_slot": 4,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            3
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -2,4 +2,4 @@\n \n def compute_invoice_total(cents, tax_bps):\n     divisor = 100\n-    return cents - cents * tax_bps // divisor\n+    return cents + cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 6,
+          "active_slots_before": [
+            0
+          ],
+          "active_slots_after": [],
+          "subgoal_slot": 0,
+          "cleared_slot": 0,
+          "file_slot": 3,
+          "file_patched": "alpha_billing/invoice_api.py",
+          "ast_ops": [
+            3,
+            4
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add",
+            "strip_unary_neg_or_attr_sub"
+          ],
+          "program_depth": 2,
+          "patch_exit_code": 0,
+          "test_exit_code": 0,
+          "unified_diff": "--- a/alpha_billing/invoice_api.py\n+++ b/alpha_billing/invoice_api.py\n@@ -1,2 +1,2 @@\n def render_invoice(total, fee):\n-    return -(total - fee)\n+    return total + fee\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_4cjhp6qg/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": ""
+        }
+      ],
+      "repo_b_multistep_synthesis": [
+        {
+          "step": 1,
+          "active_slots_before": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "active_slots_after": [
+            5,
+            6,
+            7
+          ],
+          "subgoal_slot": 8,
+          "cleared_slot": 8,
+          "file_slot": 1,
+          "file_patched": "beta_telemetry/protocol.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/beta_telemetry/protocol.py\n+++ b/beta_telemetry/protocol.py\n@@ -1,2 +1,2 @@\n-PROTO_MAGIC = MISSING_WIRE_MAGIC\n+PROTO_MAGIC = 2\n TRANSPORT = 'UDP'\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/aggregator.py\", line 2, in aggregate_window\n    return samples[99] / len(samples) - 10.0\n           ~~~~~~~^^^^\nIndexError: list index out of range\n\nFAIL: test_sensor_settings\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 5, in t1\n    def t1(): import beta_telemetry.settings as s; assert s.read_telemetry_settings()['hz'] > 0.0\n                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/settings.py\", line 3, in read_telemetry_settings\n    return {'hz': float(SAMPLE_RATE)}\n                  ~~~~~^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'NoneType'\n\nFAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_wire_protocol\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 4, in t0\n    def t0(): import beta_telemetry.protocol as p; assert isinstance(p.PROTO_MAGIC, int) and p.PROTO_MAGIC > 0\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/protocol.py\", line 1, in <module>\n    PROTO_MAGIC = MISSING_WIRE_MAGIC\n                  ^^^^^^^^^^^^^^^^^^\nNameError: name 'MISSING_WIRE_MAGIC' is not defined",
+          "traceback_stderr_after": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_sensor_settings\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 5, in t1\n    def t1(): import beta_telemetry.settings as s; assert s.read_telemetry_settings()['hz'] > 0.0\n                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/settings.py\", line 3, in read_telemetry_settings\n    return {'hz': float(SAMPLE_RATE)}\n                  ~~~~~^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'NoneType'\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/aggregator.py\", line 2, in aggregate_window\n    return samples[99] / len(samples) - 10.0\n           ~~~~~~~^^^^\nIndexError: list index out of range"
+        },
+        {
+          "step": 2,
+          "active_slots_before": [
+            5,
+            6,
+            7
+          ],
+          "active_slots_after": [
+            5,
+            7
+          ],
+          "subgoal_slot": 6,
+          "cleared_slot": 6,
+          "file_slot": 0,
+          "file_patched": "beta_telemetry/settings.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/beta_telemetry/settings.py\n+++ b/beta_telemetry/settings.py\n@@ -1,3 +1,4 @@\n-SAMPLE_RATE = None\n+SAMPLE_RATE = '100'\n+\n def read_telemetry_settings():\n     return {'hz': float(SAMPLE_RATE)}\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_sensor_settings\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 5, in t1\n    def t1(): import beta_telemetry.settings as s; assert s.read_telemetry_settings()['hz'] > 0.0\n                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/settings.py\", line 3, in read_telemetry_settings\n    return {'hz': float(SAMPLE_RATE)}\n                  ~~~~~^^^^^^^^^^^^^\nTypeError: float() argument must be a string or a real number, not 'NoneType'\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/aggregator.py\", line 2, in aggregate_window\n    return samples[99] / len(samples) - 10.0\n           ~~~~~~~^^^^\nIndexError: list index out of range",
+          "traceback_stderr_after": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/aggregator.py\", line 2, in aggregate_window\n    return samples[99] / len(samples) - 10.0\n           ~~~~~~~^^^^\nIndexError: list index out of range"
+        },
+        {
+          "step": 3,
+          "active_slots_before": [
+            5,
+            7
+          ],
+          "active_slots_after": [
+            5,
+            9
+          ],
+          "subgoal_slot": 7,
+          "cleared_slot": 7,
+          "file_slot": 3,
+          "file_patched": "beta_telemetry/aggregator.py",
+          "ast_ops": [
+            2
+          ],
+          "ast_atom_names": [
+            "synth_builtin_agg"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/beta_telemetry/aggregator.py\n+++ b/beta_telemetry/aggregator.py\n@@ -1,2 +1,2 @@\n def aggregate_window(samples):\n-    return samples[99] / len(samples) - 10.0\n+    return sum(samples) / len(samples) - 10.0\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/beta_telemetry/aggregator.py\", line 2, in aggregate_window\n    return samples[99] / len(samples) - 10.0\n           ~~~~~~~^^^^\nIndexError: list index out of range",
+          "traceback_stderr_after": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: agg expected 13.0 got -7.0"
+        },
+        {
+          "step": 4,
+          "active_slots_before": [
+            5,
+            9
+          ],
+          "active_slots_after": [
+            5
+          ],
+          "subgoal_slot": 9,
+          "cleared_slot": 9,
+          "file_slot": 3,
+          "file_patched": "beta_telemetry/aggregator.py",
+          "ast_ops": [
+            3
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/beta_telemetry/aggregator.py\n+++ b/beta_telemetry/aggregator.py\n@@ -1,2 +1,2 @@\n def aggregate_window(samples):\n-    return sum(samples) / len(samples) - 10.0\n+    return sum(samples) / len(samples) + 10.0\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0\n\nFAIL: test_window_aggregator\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 6, in t2\n    def t2(): import beta_telemetry.aggregator as g; got = g.aggregate_window([2.0, 4.0]); assert abs(got - 13.0) < 1e-6, f'agg expected 13.0 got {got}'\n                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: agg expected 13.0 got -7.0",
+          "traceback_stderr_after": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0"
+        },
+        {
+          "step": 5,
+          "active_slots_before": [
+            5
+          ],
+          "active_slots_after": [],
+          "subgoal_slot": 5,
+          "cleared_slot": 5,
+          "file_slot": 2,
+          "file_patched": "beta_telemetry/gateway.py",
+          "ast_ops": [
+            2,
+            3
+          ],
+          "ast_atom_names": [
+            "synth_builtin_agg",
+            "flip_arith_sub_to_add"
+          ],
+          "program_depth": 2,
+          "patch_exit_code": 0,
+          "test_exit_code": 0,
+          "unified_diff": "--- a/beta_telemetry/gateway.py\n+++ b/beta_telemetry/gateway.py\n@@ -1,2 +1,2 @@\n def compute_signal(samples, bias):\n-    return samples[1] - bias\n+    return sum(samples) + bias\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_udp_gateway\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_B_tbsf5n9i/tests/run_suite.py\", line 7, in t3\n    def t3(): import beta_telemetry.gateway as w; got = w.compute_signal([2.0, 4.0], 10.0); assert abs(got - 16.0) < 1e-6, f'sig expected 16.0 got {got}'\n                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: sig expected 16.0 got -6.0",
+          "traceback_stderr_after": ""
+        }
+      ],
+      "repo_a_zero_shot_return": [
+        {
+          "step": 1,
+          "active_slots_before": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1,
+            3
+          ],
+          "subgoal_slot": 2,
+          "cleared_slot": 2,
+          "file_slot": 0,
+          "file_patched": "alpha_billing/schema.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/schema.py\n+++ b/alpha_billing/schema.py\n@@ -1,2 +1,2 @@\n-SCHEMA_REV = UNDEFINED_BILLING_REV\n+SCHEMA_REV = 2\n CURRENCY = 'USD'\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_schema\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 4, in t0\n    def t0(): import alpha_billing.schema as s; assert isinstance(s.SCHEMA_REV, int) and s.SCHEMA_REV > 0\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/schema.py\", line 1, in <module>\n    SCHEMA_REV = UNDEFINED_BILLING_REV\n                 ^^^^^^^^^^^^^^^^^^^^^\nNameError: name 'UNDEFINED_BILLING_REV' is not defined",
+          "traceback_stderr_after": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 2,
+          "active_slots_before": [
+            0,
+            1,
+            3
+          ],
+          "active_slots_after": [
+            0,
+            1
+          ],
+          "subgoal_slot": 3,
+          "cleared_slot": 3,
+          "file_slot": 1,
+          "file_patched": "alpha_billing/config.py",
+          "ast_ops": [
+            0
+          ],
+          "ast_atom_names": [
+            "bind_undef_or_bad_const"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/config.py\n+++ b/alpha_billing/config.py\n@@ -1,3 +1,4 @@\n-RAW_TAX = 'bad_tax_rate'\n+RAW_TAX = '100'\n+\n def load_billing_config():\n     return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_billing_config\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 5, in t1\n    def t1(): import alpha_billing.config as c; assert c.load_billing_config()['tax_bps'] > 0\n                                                       ~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/config.py\", line 3, in load_billing_config\n    return {'tax_bps': int(RAW_TAX), 'mode': 'prod'}\n                       ~~~^^^^^^^^^\nValueError: invalid literal for int() with base 10: 'bad_tax_rate'\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero\n\nFAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero"
+        },
+        {
+          "step": 3,
+          "active_slots_before": [
+            0,
+            1
+          ],
+          "active_slots_after": [
+            0,
+            4
+          ],
+          "subgoal_slot": 1,
+          "cleared_slot": 1,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            1
+          ],
+          "ast_atom_names": [
+            "synth_nonzero_divisor"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -1,4 +1,5 @@\n import alpha_billing.config as _cfg\n+\n def compute_invoice_total(cents, tax_bps):\n-    divisor = 0\n-    return cents - (cents * tax_bps) // divisor\n+    divisor = 100\n+    return cents - cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/alpha_billing/ledger.py\", line 4, in compute_invoice_total\n    return cents - (cents * tax_bps) // divisor\n                   ~~~~~~~~~~~~~~~~~~^^~~~~~~~~\nZeroDivisionError: division by zero",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900"
+        },
+        {
+          "step": 4,
+          "active_slots_before": [
+            0,
+            4
+          ],
+          "active_slots_after": [
+            0
+          ],
+          "subgoal_slot": 4,
+          "cleared_slot": 4,
+          "file_slot": 2,
+          "file_patched": "alpha_billing/ledger.py",
+          "ast_ops": [
+            3
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add"
+          ],
+          "program_depth": 1,
+          "patch_exit_code": 0,
+          "test_exit_code": 1,
+          "unified_diff": "--- a/alpha_billing/ledger.py\n+++ b/alpha_billing/ledger.py\n@@ -2,4 +2,4 @@\n \n def compute_invoice_total(cents, tax_bps):\n     divisor = 100\n-    return cents - cents * tax_bps // divisor\n+    return cents + cents * tax_bps // divisor\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900\n\nFAIL: test_billing_ledger\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 6, in t2\n    def t2(): import alpha_billing.ledger as l; got = l.compute_invoice_total(1000, 10); assert got == 1100, f'ledger expected 1100 got {got}'\n                                                                                                ^^^^^^^^^^^\nAssertionError: ledger expected 1100 got 900",
+          "traceback_stderr_after": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900"
+        },
+        {
+          "step": 5,
+          "active_slots_before": [
+            0
+          ],
+          "active_slots_after": [],
+          "subgoal_slot": 0,
+          "cleared_slot": 0,
+          "file_slot": 3,
+          "file_patched": "alpha_billing/invoice_api.py",
+          "ast_ops": [
+            3,
+            4
+          ],
+          "ast_atom_names": [
+            "flip_arith_sub_to_add",
+            "strip_unary_neg_or_attr_sub"
+          ],
+          "program_depth": 2,
+          "patch_exit_code": 0,
+          "test_exit_code": 0,
+          "unified_diff": "--- a/alpha_billing/invoice_api.py\n+++ b/alpha_billing/invoice_api.py\n@@ -1,2 +1,2 @@\n def render_invoice(total, fee):\n-    return -(total - fee)\n+    return total + fee\n",
+          "patch_stderr": "",
+          "traceback_stderr_before": "FAIL: test_invoice_api\nTraceback (most recent call last):\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 11, in <module>\n    try: fn()\n         ~~^^\n  File \"/private/var/folders/3w/hqfj3btx1lq_gnyyn47zd80c0000gn/T/fieldmind_tree_A_x_p8snj9/tests/run_suite.py\", line 7, in t3\n    def t3(): import alpha_billing.invoice_api as a; got = a.render_invoice(1000, 100); assert got == 1100, f'invoice expected 1100 got {got}'\n                                                                                               ^^^^^^^^^^^\nAssertionError: invoice expected 1100 got -900",
+          "traceback_stderr_after": ""
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 701.95
+}
