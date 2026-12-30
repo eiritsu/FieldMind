@@ -1,0 +1,453 @@
+{
+  "benchmark": "Level 15: Autonomous Historical Git Commit Mining (Zero Toy Pairs)",
+  "elapsed_s": 76.09,
+  "temporal_cutoff_iso": "2025-01-01T00:00:00Z",
+  "mining_full": {
+    "repos_scanned": 2,
+    "commits_seen": 24,
+    "commits_skipped_non_py": 2,
+    "commits_skipped_no_ast_change": 4,
+    "commits_skipped_not_f2p": 1,
+    "slices_harvested": 17,
+    "clusters_tested": 8,
+    "rejected_specificity": 1,
+    "rejected_uncoupled": 0,
+    "rejected_duplicate": 0,
+    "n_mined_factors": 7,
+    "swr_stats": {
+      "field_slow_norm_before": 0.0,
+      "field_slow_norm_after": 0.0298,
+      "bridge_slow_norm_before": 3.6574,
+      "bridge_slow_norm_after": 4.1583
+    },
+    "provenance": [
+      {
+        "factor_id": "mined_anchor_else_fill_0",
+        "topology": "ANCHOR_ELSE_FILL",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 16,
+          "concrete_ratio": 0.727
+        },
+        "source_commits": [
+          "ledgerkit@5e10a662:AccountMap.drop",
+          "flowcore@49d6ccd2:NodeIndex.detach"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -2.34
+          ],
+          [
+            -2.34,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "CRASH:ValueError",
+          "10": "CRASH:ValueError",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "CRASH:ValueError",
+          "10": "CRASH:ValueError",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_anchor_else_fill_0 | ANCHOR_ELSE_FILL]\n  ANCHOR: if ?V1 is None:\n    ?V1 = self.?A1(?V2)\n  TARGET: if ?V2 is None:\n    ?V2 = self.?A2(?V1)  ==>  _r1 = self.?A2(?V1) ; _r2 = self.?A1(?V2) ; if _r1 is not None and _r1 is not ?V2 or (_r2 is not None and _r2 != ?V1):\n    raise ValueError('mismatch')\n  J = [[+0.00, -2.34], [-2.34, +2.60]] | probes={(0, 0): 'CRASH:ValueError', (1, 0): 'CRASH:ValueError', (0, 1): 'UNGROUNDED_EDIT', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_cross_class_filter_1",
+        "topology": "CROSS_CLASS_FILTER",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 4,
+          "concrete_ratio": 0.667
+        },
+        "source_commits": [
+          "ledgerkit@84c52bec:audit_book",
+          "flowcore@2ae36c3c:resolve_steps"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -2.34
+          ],
+          [
+            -2.34,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_cross_class_filter_1 | CROSS_CLASS_FILTER]\n  ANCHOR: NONE\n  TARGET: hasattr(?V_EL, ?V1)  ==>  ?V_EL in {_e.?A_FLD for _e in ?V_OBJ.?A_COLL}\n  J = [[+0.00, -2.34], [-2.34, +2.60]] | probes={(0, 0): 'FAIL_ASSERT', (1, 0): 'FAIL_ASSERT', (0, 1): 'UNGROUNDED_EDIT', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_anchor_stmt_edit_2",
+        "topology": "ANCHOR_STMT_EDIT",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 4,
+          "concrete_ratio": 0.667
+        },
+        "source_commits": [
+          "ledgerkit@212b25fe:parse_wire_token",
+          "flowcore@783664f4:unpack_label"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -2.34
+          ],
+          [
+            -2.34,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_anchor_stmt_edit_2 | ANCHOR_STMT_EDIT]\n  ANCHOR: NONE\n  TARGET: ?V1 = ?V2.decode('punycode')  ==>  ?V1 = ?V2.decode('punycode') ; if ?V1.encode('punycode') != ?V2:\n    raise ?V_EXC('non-canonical')\n  J = [[+0.00, -2.34], [-2.34, +2.60]] | probes={(0, 0): 'FAIL_ASSERT', (1, 0): 'FAIL_ASSERT', (0, 1): 'UNGROUNDED_EDIT', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_def_use_pair_3",
+        "topology": "DEF_USE_PAIR",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 6,
+          "concrete_ratio": 0.6
+        },
+        "source_commits": [
+          "ledgerkit@6cb5e8d5:prune_queue_ids",
+          "flowcore@fb6665ad:clean_workers"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -4.16
+          ],
+          [
+            -4.16,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "FAIL_ASSERT",
+          "01": "CRASH:TypeError",
+          "10": "CRASH:AttributeError",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "FAIL_ASSERT",
+          "01": "CRASH:TypeError",
+          "10": "CRASH:AttributeError",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_def_use_pair_3 | DEF_USE_PAIR]\n  ANCHOR: ?V0 = set(?V1) ==> ?V0 = dict.fromkeys(?V1)\n  TARGET: ?V0.discard(?V1)  ==>  ?V0.pop(?V1, None)\n  J = [[+0.00, -4.16], [-4.16, +2.60]] | probes={(0, 0): 'FAIL_ASSERT', (0, 1): 'CRASH:TypeError', (1, 0): 'CRASH:AttributeError', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_def_use_pair_4",
+        "topology": "DEF_USE_PAIR",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 6,
+          "concrete_ratio": 0.6
+        },
+        "source_commits": [
+          "ledgerkit@e628c39d:select_active_tags",
+          "flowcore@9e314729:filter_stages"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -4.16
+          ],
+          [
+            -4.16,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "FAIL_ASSERT",
+          "01": "CRASH:TypeError",
+          "10": "CRASH:AttributeError",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "FAIL_ASSERT",
+          "01": "CRASH:TypeError",
+          "10": "CRASH:AttributeError",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_def_use_pair_4 | DEF_USE_PAIR]\n  ANCHOR: ?V0 = set(?V1) ==> ?V0 = dict.fromkeys(?V1)\n  TARGET: ?V0.difference_update(?V1)  ==>  for ?V2 in ?V1:\n    ?V0.pop(?V2, None)\n  J = [[+0.00, -4.16], [-4.16, +2.60]] | probes={(0, 0): 'FAIL_ASSERT', (0, 1): 'CRASH:TypeError', (1, 0): 'CRASH:AttributeError', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_anchor_expr_edit_5",
+        "topology": "ANCHOR_EXPR_EDIT",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 7,
+          "concrete_ratio": 0.467
+        },
+        "source_commits": [
+          "ledgerkit@81964c92:format_badge_expr",
+          "flowcore@2987145e:wrap_token"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -2.34
+          ],
+          [
+            -2.34,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "FAIL_ASSERT",
+          "10": "FAIL_ASSERT",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_anchor_expr_edit_5 | ANCHOR_EXPR_EDIT]\n  ANCHOR: if ?V1:\n    ?V2 += '?E1'\n  TARGET: if ?E2:\n    ?V2 = f'?E3{?V2}?E4'  ==>  ?E2 and (not (?V2.startswith(?E3) and ?V2.removesuffix(?E1).endswith(?E4)))\n  J = [[+0.00, -2.34], [-2.34, +2.60]] | probes={(0, 0): 'FAIL_ASSERT', (1, 0): 'FAIL_ASSERT', (0, 1): 'UNGROUNDED_EDIT', (1, 1): 'PASS'}"
+      },
+      {
+        "factor_id": "mined_anchor_expr_edit_6",
+        "topology": "ANCHOR_EXPR_EDIT",
+        "specificity": {
+          "passed": true,
+          "reason": "ok",
+          "concrete_nodes": 6,
+          "concrete_ratio": 0.545
+        },
+        "source_commits": [
+          "ledgerkit@f7d770d7:check_rows_blank",
+          "flowcore@19899deb:all_nodes_ready"
+        ],
+        "j_mat": [
+          [
+            0.0,
+            -2.34
+          ],
+          [
+            -2.34,
+            2.6
+          ]
+        ],
+        "probe_s0": {
+          "00": "CRASH:AttributeError",
+          "10": "CRASH:AttributeError",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "probe_s1": {
+          "00": "CRASH:AttributeError",
+          "10": "CRASH:AttributeError",
+          "01": "UNGROUNDED_EDIT",
+          "11": "PASS"
+        },
+        "summary": "Factor[mined_anchor_expr_edit_6 | ANCHOR_EXPR_EDIT]\n  ANCHOR: NONE\n  TARGET: all((?E1 for ?V1 in ?V2 for ?V3 in ?V1.?A1))  ==>  all((hasattr(?V1, '?A1') and all((?E1 for ?V3 in ?V1.?A1)) for ?V1 in ?V2))\n  J = [[+0.00, -2.34], [-2.34, +2.60]] | probes={(0, 0): 'CRASH:AttributeError', (1, 0): 'CRASH:AttributeError', (0, 1): 'UNGROUNDED_EDIT', (1, 1): 'PASS'}"
+      }
+    ]
+  },
+  "arms": {
+    "l15_mined_full": {
+      "n_cases": 8,
+      "n_solved": 8,
+      "solve_rate": 1.0,
+      "total_probes": 8,
+      "all_1_minimal": true,
+      "rows": [
+        {
+          "case_id": "click#help_order",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -6.5
+        },
+        {
+          "case_id": "click#3578",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -2.6
+        },
+        {
+          "case_id": "jinja2#1858",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -2.6
+        },
+        {
+          "case_id": "idna#noncanon",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -2.6
+        },
+        {
+          "case_id": "pluggy#specname",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -2.6
+        },
+        {
+          "case_id": "pluggy#unreg_check",
+          "suite": "L11_github_blind",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -2.6
+        },
+        {
+          "case_id": "filelock#claim_order",
+          "suite": "L14_unseen_open",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -6.5
+        },
+        {
+          "case_id": "docstring_parser#section_order",
+          "suite": "L14_unseen_open",
+          "solved": true,
+          "heldout_ok": true,
+          "is_1_minimal": true,
+          "probes": 1,
+          "coupled_energy": -11.7
+        }
+      ]
+    },
+    "l15_mined_no_coupling": {
+      "n_cases": 8,
+      "n_solved": 0,
+      "solve_rate": 0.0,
+      "total_probes": 3,
+      "all_1_minimal": true,
+      "rows": [
+        {
+          "case_id": "click#help_order",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 1,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "click#3578",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 0,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "jinja2#1858",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 0,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "idna#noncanon",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 0,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "pluggy#specname",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 0,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "pluggy#unreg_check",
+          "suite": "L11_github_blind",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 0,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "filelock#claim_order",
+          "suite": "L14_unseen_open",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 1,
+          "coupled_energy": 0.0
+        },
+        {
+          "case_id": "docstring_parser#section_order",
+          "suite": "L14_unseen_open",
+          "solved": false,
+          "heldout_ok": false,
+          "is_1_minimal": false,
+          "probes": 1,
+          "coupled_energy": 0.0
+        }
+      ]
+    },
+    "l15_no_specificity_gate_audit": {
+      "n_accepted_without_gates": 8,
+      "n_spurious_degenerate_factors": 1
+    }
+  }
+}

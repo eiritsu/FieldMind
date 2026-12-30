@@ -1,6 +1,6 @@
 # FieldMind System Architecture & Engineering Specification
 
-**Version**: Level 14 (Non-Ordered Energy-Field Intelligence + Zero-Hardcoding Factor Induction + Isolated Self-Bootstrap)  
+**Version**: Level 15 (Non-Ordered Energy-Field Intelligence + Autonomous Git Commit Mining + Conflict-Graph Audit + Isolated Self-Bootstrap)  
 **Runtime Environment**: Python 3.14.11, NumPy 2.5.4, PyTorch 2.14.1 (MPS batch support), pytest 9.2.0, macOS Apple Silicon (`arm64`)  
 **Core Invariants**: Zero LLM, Zero Backpropagation / Autograd, Zero 1D Autoregressive Token Decoding, Zero Task-Specific Hardcoding, Immutable OS `0o444`/`0o555` SHA-256 Verification Gates.
 
@@ -161,13 +161,15 @@ sequenceDiagram
 | Level 13/13.5 Universal Factor Induction | [factor_induction.py](../fieldmind/factor_induction.py), [universal_factor_induction.py](../fieldmind/universal_factor_induction.py) | [test_factor_induction.py](../fieldmind/tests/test_factor_induction.py), [test_universal_factor_induction.py](../fieldmind/tests/test_universal_factor_induction.py) | Live audited |
 | Level 12 Isolated Self-Bootstrap | [living_bootstrap_sandbox.py](../fieldmind/living_bootstrap_sandbox.py) | [test_living_bootstrap_sandbox.py](../fieldmind/tests/test_living_bootstrap_sandbox.py) | [living_bootstrap_sandbox_results.json](../fieldmind/living_bootstrap_sandbox_results.json) |
 | Level 14 Non-Saturating Open Stream | [living_open_stream_l14.py](../fieldmind/living_open_stream_l14.py) | [test_living_open_stream_l14.py](../fieldmind/tests/test_living_open_stream_l14.py) | [living_open_stream_l14_results.json](../fieldmind/living_open_stream_l14_results.json) |
+| Level 15 Historical Git Commit Mining | [commit_factor_miner.py](../fieldmind/commit_factor_miner.py) | [test_commit_factor_miner.py](../fieldmind/tests/test_commit_factor_miner.py) | [commit_factor_miner_results.json](../fieldmind/commit_factor_miner_results.json) |
+| Competitive Conflict Baseline Audit | [competitive_relaxation_audit.py](../fieldmind/competitive_relaxation_audit.py) | [test_competitive_relaxation_audit.py](../fieldmind/tests/test_competitive_relaxation_audit.py) | [competitive_relaxation_audit_results.json](../fieldmind/competitive_relaxation_audit_results.json) |
 
 ---
 
 ## 6. Quick Reproduction Commands
 
 ```bash
-# Run full Level 10-14 regression & physics phase-transition test suite (16 tests, ~35s)
+# Run full Level 10-15 regression, commit-mining & conflict-audit test suite (21 tests)
 PYTHONDONTWRITEBYTECODE=1 python -m pytest -q \
   fieldmind/tests/test_code_energy_field.py \
   fieldmind/tests/test_living_git_energy_field_sandbox.py \
@@ -175,7 +177,9 @@ PYTHONDONTWRITEBYTECODE=1 python -m pytest -q \
   fieldmind/tests/test_factor_induction.py \
   fieldmind/tests/test_universal_factor_induction.py \
   fieldmind/tests/test_living_bootstrap_sandbox.py \
-  fieldmind/tests/test_living_open_stream_l14.py
+  fieldmind/tests/test_living_open_stream_l14.py \
+  fieldmind/tests/test_commit_factor_miner.py \
+  fieldmind/tests/test_competitive_relaxation_audit.py
 
 # Verify zero leaked temporary sandboxes
 python3 -c "import glob, tempfile; d=glob.glob(tempfile.gettempdir()+'/fm_*'); print('TEMP_DIRS=' + ('CLEAN' if not d else str(d)))"

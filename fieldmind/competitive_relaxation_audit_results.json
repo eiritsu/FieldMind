@@ -1,0 +1,155 @@
+{
+  "benchmark": "Honest Competitive Multi-Candidate & Conflict Baseline Audit",
+  "elapsed_s": 14.17,
+  "n_cases": 6,
+  "regime_1_clean_graph": {
+    "apply_all_solved": 6,
+    "relax_no_coupling_solved": 0,
+    "relax_ef_solved": 6,
+    "rows": [
+      {
+        "case_id": "click#help_order",
+        "nodes": 3,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      },
+      {
+        "case_id": "click#3578",
+        "nodes": 2,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      },
+      {
+        "case_id": "jinja2#1858",
+        "nodes": 2,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      },
+      {
+        "case_id": "idna#noncanon",
+        "nodes": 2,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      },
+      {
+        "case_id": "pluggy#specname",
+        "nodes": 2,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      },
+      {
+        "case_id": "pluggy#unreg_check",
+        "nodes": 2,
+        "span_conflicts": 0,
+        "apply_all_pub_ok": true,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_pub_ok": true
+      }
+    ]
+  },
+  "regime_2_competitive_conflict_graph": {
+    "apply_all_solved": 0,
+    "greedy_local_drive_solved": 0,
+    "relax_no_coupling_solved": 0,
+    "relax_ef_single_shot_solved": 5,
+    "relax_ef_solved": 6,
+    "relax_ef_total_probes": 7,
+    "all_1_minimal": true,
+    "rows": [
+      {
+        "case_id": "click#help_order",
+        "nodes": 8,
+        "span_conflicts": 3,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": false,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 2,
+        "relax_ef_hunks": 3,
+        "coupled_energy": -6.5
+      },
+      {
+        "case_id": "click#3578",
+        "nodes": 5,
+        "span_conflicts": 1,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": true,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 1,
+        "relax_ef_hunks": 1,
+        "coupled_energy": -2.6
+      },
+      {
+        "case_id": "jinja2#1858",
+        "nodes": 5,
+        "span_conflicts": 1,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": true,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 1,
+        "relax_ef_hunks": 1,
+        "coupled_energy": -2.6
+      },
+      {
+        "case_id": "idna#noncanon",
+        "nodes": 5,
+        "span_conflicts": 1,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": true,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 1,
+        "relax_ef_hunks": 1,
+        "coupled_energy": -2.6
+      },
+      {
+        "case_id": "pluggy#specname",
+        "nodes": 5,
+        "span_conflicts": 1,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": true,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 1,
+        "relax_ef_hunks": 1,
+        "coupled_energy": -2.6
+      },
+      {
+        "case_id": "pluggy#unreg_check",
+        "nodes": 5,
+        "span_conflicts": 1,
+        "apply_all_pub_ok": false,
+        "greedy_local_drive_pub_ok": false,
+        "relax_no_coupling_pub_ok": false,
+        "relax_ef_single_shot_ok": true,
+        "relax_ef_solved": true,
+        "relax_ef_1_minimal": true,
+        "relax_ef_probes": 1,
+        "relax_ef_hunks": 1,
+        "coupled_energy": -2.6
+      }
+    ]
+  }
+}

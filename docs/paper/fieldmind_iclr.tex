@@ -230,16 +230,39 @@ To prevent benchmark saturation and evaluate continual adaptation inspired by op
   \end{tabular}
 \end{table}
 
+\subsection{Experiment 5: Competitive Multi-Candidate Conflict Baseline Audit}
+
+An independent audit of Experiments~1--2 revealed a critical confound: on clean, zero-distractor graphs built solely from sharp induced templates (2--3 nodes, 0 span conflicts), skipping relaxation and blindly applying all candidate edit nodes (\texttt{apply\_ALL}) reproduces the exact same 6/6 patches. Comparing $J_{ij} \neq 0$ only against $J_{ij} \equiv 0$ therefore cannot isolate relaxation disambiguation from template precision. Table~\ref{tab:conflict_audit} reports a transparent two-regime audit (\texttt{competitive\_relaxation\_audit.py}) comparing \texttt{apply\_ALL}, \texttt{greedy\_local\_drive}, $J_{ij}\equiv 0$, single-shot relaxation, and \texttt{CodeEnergyField} with fatigue basin-switching on all 6 real GitHub PRs. Under realistic competing conflict graphs (overlapping higher-local-drive decoys coupled via \texttt{SPAN\_CONFLICT} repulsion $-8.0$ plus nearby uncoupled distractors), \texttt{apply\_ALL}, \texttt{greedy\_local\_drive}, and $J_{ij}\equiv 0$ all collapse to \textbf{0/6}, whereas \texttt{CodeEnergyField} solves \textbf{5/6} single-shot and \textbf{6/6 (1.000)} in 7 total probes (1-minimal) once fatigue escapes the 8-node/3-conflict decoy local minimum on \texttt{click\#help\_order} ($E_c=-6.5$).
+
+\begin{table}[t]
+  \centering
+  \caption{Transparent 2-regime $\times$ 4-strategy conflict baseline audit across all 6 real public GitHub coupled PRs.}
+  \label{tab:conflict_audit}
+  \small
+  \begin{tabular}{lccccc}
+    \toprule
+    Graph Regime & \texttt{apply\_ALL} & \texttt{greedy\_local} & \texttt{relax} ($J\equiv 0$) & \texttt{EF} (1-shot) & \textbf{\texttt{EF} + Fatigue} \\
+    \midrule
+    Regime 1: Clean Graph (0 conflicts) & 6/6 & --- & 0/6 & 6/6 & \textbf{6/6} \\
+    Regime 2: Competitive Conflict Graph & \textbf{0/6} & \textbf{0/6} & \textbf{0/6} & 5/6 & \textbf{6/6 (7p, 1-min)} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Experiment 6: Level 15 Autonomous Historical Git Commit Mining (Zero Toy Pairs)}
+
+Eliminating synthetic toy episodes altogether, \texttt{commit\_factor\_miner.py} (audited via AST for \textbf{0/31} domain keywords across \texttt{Constant}, \texttt{Name}, and \texttt{Attribute} nodes) scans 24 noisy mixed commits across two disjoint multi-file Git repositories under a strict \texttt{--before=2025-01-01} temporal fence (blocking a \texttt{2025-12-01} future decoy). Fail-to-Pass (F2P) worktree harvesting filters non-Python, formatting/no-AST, and pure-refactor noise (\texttt{non\_py=2}, \texttt{no\_ast=4}, \texttt{not\_f2p=1}), maximum-specificity LGG clustering + MDL specificity gating rejects degenerate wildcard noise clusters, and OS-locked \texttt{0o444} worktree 4-corner probing grows 7 coupled factors consolidated via SWR sleep (\texttt{W\_s}: $0.0\to 0.0298$, \texttt{bridge\_s}: $3.6574\to 4.1583$). Without any synthetic toy pairs, these 7 git-mined factors achieve \textbf{8/8 (1.000)} zero-shot transfer (8 probes, all 1-minimal) across all 6 real GitHub coupled PRs plus both Level~14 unseen coupled tasks (\texttt{filelock}, \texttt{docstring\_parser}), versus \textbf{0/8} at $J_{\text{mined}}\equiv 0$.
+
 \section{Limitations and Open Frontiers}
 
 We explicitly document three limitations to keep evaluation honest:
-(1) \textbf{15-PR Suite Saturation}: Solving $15/15$ saturates our initial 5-package benchmark; our Level 14 open stream ($5/10$) restores honest headroom and reveals concrete blind spots (missing unary \texttt{not} and \texttt{in}/\texttt{not in} toggles in single-line enumeration, SBFL blindness when tests directly invoke module constants without executing an enclosing package function, and multi-line stateful protocol/parser synthesis).
-(2) \textbf{Contrast Episode Acquisition}: Although factor induction is zero-hardcoding, it currently consumes $\ge 2$ aligned \texttt{(buggy, fixed)} pairs; autonomous open-ended RSI requires mining contrast pairs directly from commit histories or fuzzing trajectories.
-(3) \textbf{Structural Topology Coverage}: Our three current AST/DFG topologies do not yet encompass arbitrary cross-file API migrations or open-ended algorithm invention from scratch.
+(1) \textbf{Clean-Graph vs.\ Conflict-Graph Attribution}: As disclosed in Experiment~5, continuous relaxation only yields an independent algorithmic gain over \texttt{apply\_ALL} when candidate graphs contain competing or conflicting hypotheses; on already-isolated 2-node graphs, template precision carries the load.
+(2) \textbf{15-PR Suite Saturation \& Level 14 Blind Spots}: Solving $15/15$ saturates our initial 5-package benchmark; Level~14 ($5/10$) restores honest headroom and reveals concrete blind spots (missing unary \texttt{not} and \texttt{in}/\texttt{not in} toggles, SBFL blindness on direct module-constant assertions without an enclosing package function, and multi-line stateful protocol/parser synthesis).
+(3) \textbf{Domain Binding to Typed ASTs}: Levels 10--15 remain tied to typed Python AST graphs. Generalizing beyond software repair toward an open-world foundation architecture requires a domain-agnostic continuous neural energy field benchmarked fairly at matched parameter count and compute against Autoregressive, Masked Diffusion, and Looped Transformer baselines (Level~16+).
 
 \section{Conclusion and Reproducibility Statement}
 
-FieldMind demonstrates that non-ordered coupled energy-field relaxation, paired with zero-backpropagation error-orthogonal plasticity and zero-hardcoding AST anti-unification, provides a fast, transparent, and causally verifiable alternative to 1D autoregressive LLM pipelines for coupled software repair, online skill growth, and safe isolated self-bootstrapping. All 16 regression and physics phase-transition tests across Levels 10--14 pass in 35.2\,s (\texttt{TEMP\_DIRS=CLEAN}) using deterministic \texttt{PYTHONHASHSEED=0} execution.
+FieldMind demonstrates that non-ordered coupled energy-field relaxation, paired with zero-backpropagation error-orthogonal plasticity, zero-hardcoding AST anti-unification, and autonomous historical Git commit mining, provides a fast, transparent, and safety-auditable paradigm for coupled software repair and bounded self-bootstrapping. All 21 regression, commit-mining, and conflict-audit tests across Levels 10--15 pass (\texttt{TEMP\_DIRS=CLEAN}) under deterministic \texttt{PYTHONHASHSEED=0} execution.
 
 \bibliographystyle{plainnat}
 \bibliography{references}

@@ -183,23 +183,42 @@ To avoid benchmark saturation, [living_open_stream_l14.py](../fieldmind/living_o
 | `l14_frozen_no_growth` | `3/10 (0.300)` | `0/2` | `0/2` | `0.00` | `398` | — |
 | `l14_no_coupling_ablation` ($J \equiv 0$) | `3/10 (0.300)` | `0/2` | `0/2` | `0.00` | `400` | `W_s: 0.0 -> 0.0137`; `br_s: 1.4581 -> 2.1733` |
 
+### 4.5 Experiment 5: Competitive Multi-Candidate Conflict Baseline Audit (Addressing Clean-Graph Confound)
+
+An important methodological caveat emerged during independent auditing of Experiment 1–2: on the **clean, zero-distractor** factor graphs produced by sharp induced templates (`2–3` nodes, `0` span conflicts), blindly applying all editable candidate nodes (`apply_all_candidates`) reproduces the exact same `6/6` patches without executing `CodeEnergyField.relax()`. Consequently, comparing $J_{ij} \neq 0$ only against $J_{ij} \equiv 0$ (which stays silent under parsimony) cannot by itself isolate relaxation disambiguation from template precision.
+
+To isolate the independent algorithmic advantage of continuous energy-field relaxation and fatigue basin-switching, [competitive_relaxation_audit.py](../fieldmind/competitive_relaxation_audit.py) evaluates all 6 real GitHub coupled PRs under **both** clean graphs (Regime 1) and realistic competitive conflict graphs (Regime 2) where every target span simultaneously hosts an overlapping higher-local-drive decoy (`SPAN_CONFLICT`, $J_{\text{conf}} = -8.0$) plus nearby uncoupled SBFL distractors:
+
+**Table 5: Transparent 2-Regime × 4-Strategy Relaxation Audit (6 Real Public GitHub Coupled PRs)**
+
+| Regime / Strategy | `apply_ALL` | `greedy_local_drive` | `relax(J ≡ 0)` | `CodeEnergyField` (1-shot) | **`CodeEnergyField` + Fatigue** |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| **Regime 1: Clean Graph** (`0` conflicts, confound disclosure) | `6/6` | — | `0/6` | `6/6` | **`6/6`** |
+| **Regime 2: Competitive Conflict Graph** (`1–3` `SPAN_CONFLICT` + distractors) | **`0/6`** | **`0/6`** | **`0/6`** | `5/6` | **`6/6 (7 probes, 1-minimal)`** |
+
+Under genuine hypothesis competition, `apply_ALL` crashes due to byte-span conflicts and distractors (`0/6`), `greedy_local_drive` is systematically fooled by higher-local-drive decoys (`0/6`), and $J \equiv 0$ fails (`0/6`). Single-shot `CodeEnergyField.relax()` resolves `5/6` immediately and encounters a spin-glass decoy local minimum on the 8-node/3-conflict `click#help_order` graph; configurational fatigue (`apply_attractor_fatigue`) escapes the rejected basin on probe #2 directly into the coupled ground state ($E_c = -6.5$), yielding **`6/6 (1.000)`** with strictly `1-minimal` patches.
+
+### 4.6 Experiment 6: Level 15 Autonomous Historical Git Commit Mining (Zero Synthetic Toy Pairs)
+
+To eliminate hand-crafted toy contrast episodes altogether, [commit_factor_miner.py](../fieldmind/commit_factor_miner.py) mines unlabeled factors directly from raw noisy Git histories (`24` mixed commits across 2 disjoint multi-file repositories `ledgerkit` and `flowcore` with `--before=2025-01-01T00:00:00Z` excluding a `2025-12-01` future decoy commit). Audited to contain `0` of `31` domain keywords across all AST `Constant`, `Name`, and `Attribute` nodes, the pipeline executes: (1) Fail-to-Pass (F2P) worktree harvesting (`non_py=2`, `no_ast=4`, `not_f2p=1` filtered out; `17` F2P slices retained), (2) maximum-specificity pairwise LGG clustering + MDL specificity gating (blocking degenerate `?E1 ==> ?E2` noise clusters), (3) OS-locked `0o444` worktree subprocess 4-corner probing, and (4) offline SWR sleep consolidation (`W_s: 0.0 -> 0.0298`, `bridge_s: 3.6574 -> 4.1583`). Loaded simultaneously into `CodeEnergyField`, the `7` purely git-mined factors achieve **`8/8 (1.000)`** zero-shot transfer across all 6 real GitHub coupled PRs plus both Level 14 unseen coupled tasks (`filelock`, `docstring_parser`) in `8` total probes (`all_1_minimal = True`), versus **`0/8`** at $J_{\text{mined}} \equiv 0$.
+
 ---
 
 ## 5. Honest Limitations & Open Frontiers
 
 Scientific rigor demands stating precisely what FieldMind **cannot yet do**:
-1. **15-PR Suite Saturation**: Reaching `15/15` saturates our original 5-package benchmark. Our Level 14 open stream (`5/10`) intentionally restores honest headroom and exposes three concrete blind spots: missing unary `not` and `in`/`not in` toggles in single-line enumeration (`iniconfig`, `mdurl`), SBFL blindness when a test accesses a module constant directly without invoking an enclosing package function (`mdurl#port_newline`), and multi-line stateful protocol/parser refactors (`h11#frontier_header_merge`, `docstring_parser#frontier_alias_section`).
-2. **Episode Provision for Factor Induction**: While `UniversalAntiUnifier` induces coupled factors with zero domain hardcoding, it currently requires $\ge 2$ aligned `(buggy, fixed)` contrast episodes. Fully autonomous open-ended RSI (Level 15+) requires discovering such contrast pairs automatically from public commit histories or fuzzing/search trajectories.
-3. **Bounded Structural Topologies**: The 3 current AST/DFG topologies cover coupled variable protocols, anchor-conditioned rewrites, and cross-class typed filters, but do not yet span arbitrary multi-file API migrations or open-ended algorithm synthesis from scratch.
+1. **Clean-Graph Relaxation Confound & Conflict Dependency**: As disclosed in Experiment 5, energy-field relaxation only delivers an independent algorithmic gain over `apply_ALL` when the candidate graph contains competing/conflicting hypotheses (`SPAN_CONFLICT > 0` or mutually incompatible factors); on already-isolated 2-node graphs, template precision carries the load.
+2. **15-PR Suite Saturation & Level 14 Blind Spots**: Reaching `15/15` saturates our original 5-package benchmark. Our Level 14 open stream (`5/10`) intentionally restores honest headroom and exposes three concrete blind spots: missing unary `not` and `in`/`not in` toggles in single-line enumeration (`iniconfig`, `mdurl`), SBFL blindness when a test accesses a module constant directly without invoking an enclosing package function (`mdurl#port_newline`), and multi-line stateful protocol/parser refactors (`h11#frontier_header_merge`, `docstring_parser#frontier_alias_section`).
+3. **Domain Binding to Typed ASTs**: Levels 10–15 remain specialized to typed Python AST graphs. Generalizing beyond software repair toward an open-world, LLM-competitive foundation architecture requires moving to a domain-agnostic **Continuous Neural Energy Field** benchmarked fairly against Autoregressive Transformer, Masked Diffusion Transformer, and Looped Transformer baselines at matched parameter count and compute (Level 16+).
 
 ---
 
 ## 6. Conclusion & Reproducibility Checklist
 
-FieldMind provides empirical proof that **non-ordered coupled energy-field relaxation**, combined with **zero-backpropagation error-orthogonal plasticity** and **zero-hardcoding AST anti-unification**, is a viable, fast, and mathematically transparent alternative paradigm for autonomous software repair and safe self-bootstrapping.
+FieldMind provides empirical proof that **non-ordered coupled energy-field relaxation**, combined with **zero-backpropagation error-orthogonal plasticity**, **zero-hardcoding AST anti-unification**, and **autonomous historical Git commit mining**, is a fast, transparent, and safety-auditable paradigm for coupled software repair and bounded self-bootstrapping.
 
-- **Test Suite Status**: `16 passed in 35.24s` across Levels 10–14 (`test_code_energy_field.py`, `test_living_git_energy_field_sandbox.py`, `test_living_git_context_ast_sandbox.py`, `test_factor_induction.py`, `test_universal_factor_induction.py`, `test_living_bootstrap_sandbox.py`, `test_living_open_stream_l14.py`), `TEMP_DIRS=CLEAN`.
-- **Primary Code & Data Artifacts**: [ARCHITECTURE.md](./ARCHITECTURE.md), [code_energy_field.py](../fieldmind/code_energy_field.py), [universal_factor_induction.py](../fieldmind/universal_factor_induction.py), [living_bootstrap_sandbox.py](../fieldmind/living_bootstrap_sandbox.py), [living_open_stream_l14.py](../fieldmind/living_open_stream_l14.py).
+- **Test Suite Status**: `21 passed` across Levels 10–15 + competitive conflict audit (`test_code_energy_field.py`, `test_living_git_energy_field_sandbox.py`, `test_living_git_context_ast_sandbox.py`, `test_factor_induction.py`, `test_universal_factor_induction.py`, `test_living_bootstrap_sandbox.py`, `test_living_open_stream_l14.py`, `test_commit_factor_miner.py`, `test_competitive_relaxation_audit.py`), `TEMP_DIRS=CLEAN`.
+- **Primary Code & Data Artifacts**: [ARCHITECTURE.md](./ARCHITECTURE.md), [code_energy_field.py](../fieldmind/code_energy_field.py), [universal_factor_induction.py](../fieldmind/universal_factor_induction.py), [commit_factor_miner.py](../fieldmind/commit_factor_miner.py), [competitive_relaxation_audit.py](../fieldmind/competitive_relaxation_audit.py), [living_bootstrap_sandbox.py](../fieldmind/living_bootstrap_sandbox.py), [living_open_stream_l14.py](../fieldmind/living_open_stream_l14.py).
 
 ---
 
